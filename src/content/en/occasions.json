@@ -1,0 +1,191 @@
+[
+  {
+    "slug": "new-home",
+    "name": "New home",
+    "pageTitle": "New home pujas, from bhoomi puja to Gruhapravesam",
+    "card": "From the first dig on the plot to the day you boil milk in your own kitchen.",
+    "intro": "These are the pujas families do when they build, buy or move into a house. Some belong to the empty plot and some to the finished flat. You will not need all of them. Most people do one main puja on the day they move in, and add one more if they wish.",
+    "help": [
+      "If you are building on a plot, start with Bhoomi Puja and keep Gruhapravesam for the finished house.",
+      "For a flat, Gruhapravesam with Satyanarayana Vratam is enough for most families. In a rented house, boil milk and do a short Ganesha puja.",
+      "Add a homam only if you have good air, enough space and permission."
+    ],
+    "pujas": [
+      "gruhapravesam",
+      "satyanarayana-vratam",
+      "bhoomi-puja",
+      "ganapathi-puja",
+      "lakshmi-ganapathi-homam",
+      "navagraha-homam",
+      "udakashanthi",
+      "sudarshana-homam"
+    ],
+    "image": "gruhapravesam",
+    "photo": "real-modern-home"
+  },
+  {
+    "slug": "marriage",
+    "name": "Marriage",
+    "pageTitle": "Marriage pujas and blessings, step by step",
+    "card": "The wedding day, the pujas before and after it, and the 60th birthday function years later.",
+    "intro": "A Telugu wedding is one long day with smaller pujas before and after it. Some families ask the pandits to bless water for them the evening before. Most new couples sit for a vratam the next day. Many years later, at sixty, the same couple may sit together again, and this time their children plan the day.",
+    "help": [
+      "Read the Vivaham page first, and talk about the order with both families.",
+      "Keep the day after the wedding free for Satyanarayana Vratam.",
+      "For parents who are turning sixty, open the Shashtipoorthi page."
+    ],
+    "pujas": [
+      "vivaham",
+      "satyanarayana-vratam",
+      "udakashanthi",
+      "garbhadhanam",
+      "veda-aseervachanam",
+      "shashtipoorthi"
+    ],
+    "image": "vivaham",
+    "photo": "real-sari-silk"
+  },
+  {
+    "slug": "baby-and-child",
+    "name": "Baby and child",
+    "pageTitle": "Baby ceremonies: naming day, first rice, first letters",
+    "card": "From the mother's bangle function to the first rice, first letters and the sacred thread.",
+    "intro": "Each of these belongs to a certain age. The first is for the mother before the birth, and the last is for a boy of about eight or more. Babies tire quickly, so keep every function short. Your doctor's advice on food, visitors and travel comes before any custom.",
+    "help": [
+      "Before the birth there is Seemantham, and in the first weeks there is Namakaranam.",
+      "Around six months do Annaprasana, and at one year many families do Ayushya Homam.",
+      "Aksharabhyasam comes just before school starts."
+    ],
+    "pujas": [
+      "seemantham",
+      "namakaranam",
+      "annaprasana",
+      "ayushya-homam",
+      "aksharabhyasam",
+      "upanayanam"
+    ],
+    "image": "namakaranam",
+    "photo": "real-bangles"
+  },
+  {
+    "slug": "business-and-vehicle",
+    "name": "Business and vehicle",
+    "pageTitle": "Shop opening puja and vehicle puja",
+    "card": "For a new shop, office or factory, and for the car or bike you just bought.",
+    "intro": "People do these before the first customer, the first day of work or the first long drive. A bike needs only twenty minutes, and a big office can take a full morning. The prayer is for safe work and an honest living. It does not promise profit.",
+    "help": [
+      "For a car or bike, Vahana Puja is enough.",
+      "For a shop or office, choose the Business Opening Puja, and add a homam only if you want one.",
+      "If you are building the place yourself, begin with Bhoomi Puja."
+    ],
+    "pujas": [
+      "business-opening-puja",
+      "vahana-puja",
+      "ganapathi-puja",
+      "lakshmi-ganapathi-homam",
+      "mahalakshmi-homam",
+      "bhoomi-puja"
+    ],
+    "image": "business-opening-puja",
+    "photo": "vahana-puja"
+  },
+  {
+    "slug": "peace-and-wellbeing",
+    "name": "Peace and wellbeing",
+    "pageTitle": "Homams and pujas for peace and good health",
+    "card": "Prayers for health, courage and a calm mind when there is trouble at home.",
+    "intro": "Families do these pujas during an illness, after an accident, on a birthday, or when many small troubles come together. The whole family sits and prays together. A puja does not take the place of a doctor or a lawyer.",
+    "help": [
+      "Rudrabhishekam or Udakashanthi suits a flat, because neither needs a fire.",
+      "For a birthday, look at Ayushya Homam or Veda Aseervachanam.",
+      "The bigger homams need an open place, more pandits and a full morning."
+    ],
+    "pujas": [
+      "rudrabhishekam",
+      "navagraha-homam",
+      "ayushya-homam",
+      "udakashanthi",
+      "veda-aseervachanam",
+      "sudarshana-homam",
+      "mahalakshmi-homam",
+      "durga-sahasranama-puja",
+      "rudra-homam",
+      "chandi-homam",
+      "maha-lingarchana",
+      "sahasra-lingarchana",
+      "shashtipoorthi",
+      "kavacha-parayanam"
+    ],
+    "image": "rudrabhishekam",
+    "photo": "homam-balcony"
+  },
+  {
+    "slug": "vratam-and-festivals",
+    "name": "Vratam and festivals",
+    "pageTitle": "Vratam and festival pujas at home",
+    "card": "Pujas for Shravanam, Navaratri, Deepavali, Karthika Masam and other special days.",
+    "intro": "A vratam is a puja you keep on a fixed day with a story, a thread or a fast. Each month of the Telugu year has its own. Shravanam is for Varalakshmi, the nine days before Dasara are for Durga, and Karthika Masam is for Shiva and Vishnu. Keep the ones your family already follows.",
+    "help": [
+      "Shravanam has the Varalakshmi puja, and Bhadrapadam has the one for Ganesha.",
+      "For the nine days of Navaratri, read the thousand names of Durga at home, or join a Chandi Homam.",
+      "Karthika Masam is for lamps, for abhishekam to Shiva and for the puja to Satyanarayana Swamy."
+    ],
+    "pujas": [
+      "satyanarayana-vratam",
+      "varalakshmi-vratam",
+      "ganapathi-puja",
+      "kedareswara-vratam",
+      "durga-sahasranama-puja",
+      "rudrabhishekam",
+      "deepa-danam",
+      "maha-lingarchana",
+      "sahasra-lingarchana",
+      "chandi-homam",
+      "saligrama-danam",
+      "swayampakam"
+    ],
+    "image": "varalakshmi-vratam",
+    "photo": "real-kalasham"
+  },
+  {
+    "slug": "remembrance",
+    "name": "Remembrance",
+    "pageTitle": "Aabdhikam, masikam and remembrance rites",
+    "card": "Quiet rites for parents and elders who have passed away, on their lunar day.",
+    "intro": "These rites follow the tithi, the lunar day on which the person died, and not the English date. In the first year there is one each month. After that there is one each year. If the full rite is not possible, a gift of uncooked food in that person's name is also accepted.",
+    "help": [
+      "In the first year after a death, read the Masikam page.",
+      "From the second year on, the yearly day is called Aabdhikam or taddinam.",
+      "Swayampakam is a good choice when you cannot cook and serve a meal."
+    ],
+    "pujas": [
+      "aabdhikam",
+      "masikam",
+      "swayampakam"
+    ],
+    "image": "aabdhikam",
+    "photo": "real-river-sunrise"
+  },
+  {
+    "slug": "daily-worship",
+    "name": "Daily worship",
+    "pageTitle": "Daily puja at home: six short pujas",
+    "card": "Short pujas you can do at home, from five minutes to one hour, on any day.",
+    "intro": "You can do these pujas yourself with a lamp, some flowers and one fruit. Pick one, and keep the same time each day. If you are new to it, start with the morning Ganesha puja for a week. Then add the evening lamp or the Friday puja when you feel ready.",
+    "help": [
+      "Mornings are for Ganesha or Lakshmi, and sunset is for the evening lamp.",
+      "If you have one free hour in the week, keep it for the Friday puja.",
+      "Try Kavacha Parayanam if you like reading aloud more than arranging flowers."
+    ],
+    "pujas": [
+      "daily-ganesha-puja",
+      "evening-lakshmi-puja",
+      "daily-lakshmi-puja",
+      "friday-lakshmi-puja",
+      "daily-dhoopa-puja",
+      "kavacha-parayanam"
+    ],
+    "image": "daily-ganesha-puja",
+    "photo": "real-puja-corner"
+  }
+]

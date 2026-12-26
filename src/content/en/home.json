@@ -1,0 +1,274 @@
+{
+  "title": "Mister Pandit: Telugu pujas, Panchangam and free Kundali",
+  "description": "Learn what each puja means, what to keep ready and which day is good. See today's Panchangam and make a free Kundali. Pandit booking opens soon.",
+  "hero": {
+    "title": "Plan any puja, from the muhurtham to the last aarti.",
+    "text": "See what each puja means, what to keep ready, and which day is good for your family.",
+    "find": "Find a puja",
+    "today": "See today's Panchangam",
+    "note": "Booking a pandit on this website opens soon. The guides, the Panchangam and the Kundali work today and are free.",
+    "now": {
+      "dawn": "Good morning, {place}. The Sun rises at {sunrise}.",
+      "morning": "Good morning, {place}. The Sun rose at {sunrise}.",
+      "noon": "Good afternoon, {place}. The Sun sets at {sunset}.",
+      "late": "Good evening, {place}. The Sun sets at {sunset}.",
+      "dusk": "Good evening, {place}. It is time to light the lamp.",
+      "night": "Good evening, {place}. The Sun rises at {sunrise} tomorrow."
+    },
+    "light": "Light the evening lamp",
+    "day": "Show the morning"
+  },
+  "almanac": {
+    "title": "Today's Panchangam",
+    "place": "Place",
+    "change": "Change",
+    "tithi": "Tithi",
+    "nakshatra": "Nakshatram",
+    "yoga": "Yogam",
+    "karana": "Karanam",
+    "sunrise": "Sunrise",
+    "sunset": "Sunset",
+    "avoid": "Better to avoid",
+    "good": "Good time",
+    "open": "Open the full Panchangam",
+    "calendar": "See the whole month",
+    "off": "This part needs JavaScript. Please turn it on in your browser.",
+    "week": "Choose a day of this week",
+    "special": "{day} is {names}."
+  },
+  "occasions": {
+    "title": "What is happening at home?",
+    "text": "Pick the occasion. We will show the pujas families do for it.",
+    "search": "Search a puja",
+    "searchLabel": "Search a puja",
+    "go": "Search",
+    "choose": "Occasions",
+    "open": "Help me choose"
+  },
+  "gallery": {
+    "title": "Pujas many families do",
+    "link": "See all 40 pujas",
+    "slugs": [
+      "vivaham",
+      "gruhapravesam",
+      "satyanarayana-vratam",
+      "namakaranam",
+      "varalakshmi-vratam",
+      "rudrabhishekam",
+      "annaprasana"
+    ]
+  },
+  "services": {
+    "title": "Six ways we can help",
+    "text": "Some are ready now. Others open soon. Each one is marked.",
+    "link": "See all services"
+  },
+  "sky": {
+    "title": "The sky above you, right now",
+    "text": "This is the real sky at this minute, with the nine grahas: the Sun, the Moon, five planets, Rahu and Ketu. Drag it to look around.",
+    "formTitle": "Now see the sky of the day you were born",
+    "formText": "Fill in the date, the time and the place. The grahas go back to where they were at that minute.",
+    "going": "Going back to {date}",
+    "born": "This is the sky of {date}. The Moon was in {rashi}, so {rashi} is your rashi. Your birth star is {star}.",
+    "bornDay": "This is the sky at noon on {date}. Add the time and the place to be sure of your rashi and your birth star.",
+    "go": "Open my full Kundali",
+    "back": "Back to today",
+    "map": "Open the big sky map"
+  },
+  "inside": {
+    "title": "What you get in your Kundali",
+    "chartNow": "The chart of this minute in {place}",
+    "chartMine": "The chart of the minute you were born",
+    "sample": "See a sample Kundali",
+    "make": "Make a free Kundali",
+    "items": [
+      "Birth chart in South or North Indian style",
+      "Positions of all nine grahas",
+      "16 divisional charts, such as the Navamsha for marriage",
+      "Nakshatram and pada, with the Panchangam of the day you were born",
+      "Yogas in your chart (special combinations of grahas)",
+      "Manglik, Kaal Sarp and Sade Sati check",
+      "Maha dasha and antar dasha, the periods of life, with dates",
+      "Gemstones people wear by tradition"
+    ]
+  },
+  "rashifal": {
+    "title": "Today's rashifal",
+    "text": "Tap your rashi to read the line for today. If you do not know your rashi, your free Kundali tells you.",
+    "link": "See all twelve",
+    "open": "Read the full day"
+  },
+  "story": {
+    "title": "How to plan a puja, step by step",
+    "text": "Most families follow the same order. Here is what to do, and when.",
+    "steps": [
+      {
+        "when": "One month before",
+        "title": "Choose the puja",
+        "text": "Read the guide, ask the elders at home, and decide who will come.",
+        "image": "service-ask"
+      },
+      {
+        "when": "Three weeks before",
+        "title": "Fix the muhurtham",
+        "text": "The muhurtham is the good time to begin. Find good days here, then confirm the time with your pandit.",
+        "image": "planning-table"
+      },
+      {
+        "when": "One week before",
+        "title": "Buy the samagri",
+        "text": "Samagri means the things for the puja. Tick them off on our list. Buy flowers, milk and fruit on the last day.",
+        "image": "real-flower-market"
+      },
+      {
+        "when": "On the day",
+        "title": "Sit with the pandit",
+        "text": "Bathe, light the lamp and keep your phone away. Ask when you do not understand a step.",
+        "image": "satyanarayana-vratam"
+      },
+      {
+        "when": "After the puja",
+        "title": "Share the prasadam",
+        "text": "Give prasadam to guests and neighbours. Save the date so you remember it next year.",
+        "image": "swayampakam"
+      }
+    ],
+    "link": "Plan your puja"
+  },
+  "status": {
+    "title": "What works today, and what comes next",
+    "nowTitle": "Ready now",
+    "soonTitle": "Coming soon",
+    "now": [
+      {
+        "text": "Guides for 40 pujas, with samagri lists",
+        "href": "/pujas"
+      },
+      {
+        "text": "Panchangam for any city and any date",
+        "href": "/panchangam"
+      },
+      {
+        "text": "Festival dates and a month calendar",
+        "href": "/festivals"
+      },
+      {
+        "text": "Free Kundali with 16 charts",
+        "href": "/kundali"
+      },
+      {
+        "text": "Kundali matching, with a score out of 36",
+        "href": "/kundali/matching"
+      },
+      {
+        "text": "Muhurtham finder",
+        "href": "/muhurtham"
+      },
+      {
+        "text": "Reminders for tithis and birthdays",
+        "href": "/reminders"
+      },
+      {
+        "text": "Japa counter and daily sloka",
+        "href": "/japa"
+      }
+    ],
+    "soon": [
+      {
+        "text": "Booking a pandit for your home",
+        "href": "/services/pandit-booking"
+      },
+      {
+        "text": "Daily puja visits",
+        "href": "/services/daily-puja"
+      },
+      {
+        "text": "Temple puja in your name",
+        "href": "/services/temple-puja"
+      },
+      {
+        "text": "Online puja by video",
+        "href": "/services/online-puja"
+      },
+      {
+        "text": "Talking to an astrologer",
+        "href": "/talk-to-an-astrologer"
+      },
+      {
+        "text": "Career and yearly reports in PDF",
+        "href": "/features/career-report"
+      },
+      {
+        "text": "Horoscope on WhatsApp every morning",
+        "href": "/features/morning-horoscope"
+      },
+      {
+        "text": "Mister Pandit apps for Android and iPhone",
+        "href": "/app"
+      }
+    ]
+  },
+  "guides": {
+    "title": "Read before you begin",
+    "link": "All articles",
+    "slugs": [
+      "gruhapravesam-checklist",
+      "questions-to-ask-a-pandit",
+      "how-to-read-a-panchangam",
+      "homam-in-an-apartment"
+    ]
+  },
+  "pandits": {
+    "title": "Are you a pandit?",
+    "text": "We are building an app where you set your own days, your own pujas and your own dakshina. Families nearby can then find you.",
+    "link": "Read how it works"
+  },
+  "app": {
+    "title": "The Mister Pandit app",
+    "text": "Our apps for families and pandits are being tested. Until they are in the stores, you can use everything here in your phone's browser.",
+    "link": "About the app"
+  },
+  "faq": {
+    "title": "Common questions",
+    "link": "All questions and answers",
+    "items": [
+      {
+        "q": "Can I book a pandit on this website today?",
+        "a": "Not yet. We are getting it ready. You can already choose the puja, find a good day and save your samagri list, so everything is ready when booking opens."
+      },
+      {
+        "q": "Is the Kundali really free?",
+        "a": "Yes. The full chart, the 16 divisional charts, the dashas and the dosha check are free. You do not need to sign up."
+      },
+      {
+        "q": "Do you keep my birth details?",
+        "a": "No. Your Kundali is worked out on your own phone or computer. Your name, birth time and place are not sent to us."
+      },
+      {
+        "q": "How exact is the Panchangam?",
+        "a": "It uses the position of the Sun and the Moon, and the sunrise of the place you choose. We checked it with the Swiss Ephemeris, which many astrologers use. Printed Panchangams can differ by a few minutes, because they use different rules or a different city."
+      },
+      {
+        "q": "My family does this puja in another way. Is that wrong?",
+        "a": "No. Customs change from family to family and from village to village. Our guides show the usual way. Follow your elders and your family pandit."
+      },
+      {
+        "q": "Who can I ask if my question is not here?",
+        "a": "Look at the questions and answers page first. It has 60 short answers. Our message box on the contact page opens soon."
+      }
+    ]
+  },
+  "bell": "Ring the bell",
+  "festival": {
+    "title": "The next festival",
+    "today": "It is today",
+    "tomorrow": "It is tomorrow",
+    "left": "days to go",
+    "leaves": "Each mango leaf is one day. Each string of marigolds is a Sunday.",
+    "label": "{n} days until {name}",
+    "after": "After that",
+    "in": "in {n} days",
+    "day": "Panchangam of that day",
+    "all": "All festival dates"
+  }
+}

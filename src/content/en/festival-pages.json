@@ -1,0 +1,2286 @@
+[
+  {
+    "id": "bhogi",
+    "slug": "bhogi",
+    "name": "Bhogi",
+    "also": "First day of Sankranti",
+    "search": "bogi bhogi mantalu bhogi pallu bhogi pandlu bogi panduga pongal first day",
+    "title": "Bhogi {year}: date, Bhogi pallu and the early fire",
+    "description": "Bhogi {year} is on {date}. How to light a small fire, pour Bhogi pallu for the children and keep the day in a city flat.",
+    "card": "The day before Sankranti. An early fire, an oil bath, and Bhogi pallu for small children.",
+    "intro": "Bhogi is the day before Makara Sankranti. Families wake up in the dark, burn old wood in a small fire outside and take an oil bath. In the evening they pour Bhogi pallu, a mix of regi fruits, petals and coins, over the heads of small children.",
+    "when": "Bhogi depends on Sankranti, which goes by the Sun. If the Sun enters Makara rashi (Capricorn) after midday, the Telugu Panchangam keeps Sankranti on the next day, and Bhogi moves with it. Some all-India calendars will then show both one day earlier.",
+    "meaning": [
+      "The cold month of Dhanurmasam ends here, and the new crop has come home. People clean the house and burn dry wood that nobody needs. Elders say we should drop old quarrels too.",
+      "Regi pallu are small jujube fruits, and elders call them the fruit of the Sun. One story says the gods poured them on Narayana while he sat in prayer in the Badari forest. Mothers do the same for their children, against the evil eye and for a long life."
+    ],
+    "day": [
+      {
+        "title": "Clear out old things a day early",
+        "text": "Clean one room together with the children. Keep aside dry branches, old baskets and broken wooden things for the fire. Clothes and toys that are still good should be given away, not burnt."
+      },
+      {
+        "title": "Light a small Bhogi fire",
+        "text": "Do this before sunrise, in open ground. Use dry wood and pidakalu, which are dried cow dung cakes. Never burn plastic, tyres, foam or painted wood, because that smoke is poison. Each child can put in one small stick with an adult."
+      },
+      {
+        "title": "Oil bath and new clothes",
+        "text": "Rub a little sesame oil on the children's heads and give everyone a head bath. In villages the water is heated on the fire. Then light the lamp in the puja place and offer some pulagam or a banana."
+      },
+      {
+        "title": "Pour the Bhogi pallu",
+        "text": "Do it in the evening, before dark. Seat the child on a low stool facing east and put kumkum on the forehead. The mother goes first, then the other women. Each one circles a handful around the child's head and lets it fall slowly."
+      },
+      {
+        "title": "Harathi and tambulam",
+        "text": "Show harathi, the camphor flame, to the child. Give the guests betel leaves, a fruit and some soaked chana. In many homes nobody eats the fruit that fell on the floor. It goes to a cow or to the birds."
+      }
+    ],
+    "ready": [
+      "Dry wood or pidakalu for one small fire",
+      "Buckets of water and sand",
+      "Regi pallu, half a kilo for one or two children",
+      "Flower petals, two handfuls",
+      "Sugarcane, cut into small bits",
+      "Soaked chana, one cup",
+      "A handful of small coins, washed",
+      "Sesame oil for the bath",
+      "Betel leaves and bananas for the guests"
+    ],
+    "food": [
+      {
+        "name": "Pulagam",
+        "text": "Rice and moong dal cooked soft together and eaten with ghee. Many Andhra homes make it on Bhogi morning."
+      },
+      {
+        "name": "Ariselu",
+        "text": "Flat sweets of new rice flour and jaggery, fried a few days early and kept in a steel tin."
+      },
+      {
+        "name": "Sakinalu",
+        "text": "Crisp rings of rice flour with sesame and ajwain. Telangana homes fry a big batch for Sankranti."
+      }
+    ],
+    "flat": "Do not light a fire on the balcony or in the corridor. Ask the association about one common fire in the open ground. If there is none, light a lamp at dawn. For Bhogi pallu, spread a bedsheet under the stool so that nothing rolls under the sofa. Keep babies and anyone with asthma away from the smoke.",
+    "faq": [
+      {
+        "q": "What is the right age for Bhogi pallu?",
+        "a": "Most families do it for babies and for children up to about five. Some go on till ten or twelve. The first Bhogi after a birth is a big evening for the family. Follow what your elders did for you."
+      },
+      {
+        "q": "Is Bhogi pallu safe for a small baby?",
+        "a": "Yes, with a few changes. Hold the baby on your lap and pour only soft petals on the head. Drop the fruits and coins to one side. Then pick up every coin, seed and bit of sugarcane, because babies put everything in the mouth."
+      },
+      {
+        "q": "Can we keep Bhogi without a fire?",
+        "a": "Yes. In cities many families do not light one at all. Clean the house, take the oil bath, light a lamp and pour Bhogi pallu in the evening."
+      }
+    ],
+    "puja": "",
+    "article": ""
+  },
+  {
+    "id": "makara-sankranti",
+    "slug": "makara-sankranti",
+    "name": "Makara Sankranti",
+    "also": "Pedda Panduga",
+    "search": "makar sankranti sankranthi pedda panduga pongal uttarayanam muggulu sankranti festival",
+    "title": "Makara Sankranti {year}: date and what to do at home",
+    "description": "Makara Sankranti {year} is on {date}. How Telugu homes draw muggulu, cook the new rice and remember their elders.",
+    "card": "The Sun turns north. Big muggulu, new rice, gifts for others and a prayer for the elders.",
+    "intro": "This is the biggest festival in a Telugu home, and people travel to their own village for it. Makara Sankranti is the day the Sun enters Makara and starts moving north. New rice has come from the fields, so it is cooked first for God and then for the family.",
+    "when": "Sankranti goes by the Sun and not by the Moon, so it comes at almost the same time every year. If the Sun enters Makara rashi (Capricorn) after midday, the Telugu Panchangam keeps the next day. Some all-India calendars will then show it one day earlier.",
+    "meaning": [
+      "The Sun now moves north for six months. This half of the year is called Uttarayanam, and elders call it the daytime of the gods. In the Mahabharata, old Bhishma lies on a bed of arrows and waits for these days before he leaves his body.",
+      "People also thank the Sun, the soil and the cattle for the crop. Daughters and sons-in-law are called home, and the first Sankranti after a wedding is a very big one."
+    ],
+    "day": [
+      {
+        "title": "Draw the biggest muggu",
+        "text": "Wash the front step early and draw a large muggu (rice flour pattern). Fill it with colours. Place gobbemmalu in it if you get them. They are small balls of cow dung with a flower on top, and girls sing around them."
+      },
+      {
+        "title": "Cook pongali with new rice",
+        "text": "Take a head bath first. Boil milk in a clean pot and let it rise. Add new rice and moong dal, and put in the jaggery only when they are soft. Finish with ghee and cashews. Offer it to the Sun and to your family god before anybody tastes it."
+      },
+      {
+        "title": "Remember the elders of the family",
+        "text": "Many families do tarpanam, which is water offered with black sesame in the names of their elders. Others place new clothes and a full meal in front of the photos. Lunch comes after this."
+      },
+      {
+        "title": "Give something away",
+        "text": "Give rice, dal, a pumpkin or a blanket to someone who needs it. In some streets a haridasu (a singer of Vishnu songs) still comes, with a pot on his head. Let the children put a handful of rice in it."
+      },
+      {
+        "title": "Fly kites after lunch",
+        "text": "Go to an open ground and use plain cotton thread. Nylon thread and glass-coated manja can cut people and birds badly, so do not buy them. Stay away from power lines and from the edge of a terrace."
+      }
+    ],
+    "ready": [
+      "Rice flour and colours for the muggu",
+      "New rice, one kilo, and a cup of moong dal",
+      "Jaggery, half a kilo, and ghee",
+      "Milk, one litre",
+      "Black sesame, a small packet",
+      "Two coconuts and flowers",
+      "A pumpkin and vegetables to give away",
+      "New clothes for the family and for the elders' puja"
+    ],
+    "food": [
+      {
+        "name": "Chakkera pongali",
+        "text": "New rice and moong dal cooked soft with jaggery, ghee and cashews. This is the first offering of the day."
+      },
+      {
+        "name": "Gummadikaya pulusu",
+        "text": "A sweet and sour pumpkin stew. Pumpkins are in season, and one is enough for a full house."
+      },
+      {
+        "name": "Jantikalu",
+        "text": "Crisp spirals of rice and gram flour, fried a few days before and kept for visitors."
+      }
+    ],
+    "flat": "A corridor is narrow, so draw one long muggu together with the neighbours on your floor. Boiling milk spills in a second. Use a tall vessel and do not leave the stove. Fly kites in a park, and not on the terrace. If you could not go to your village, call the grandparents on video while you offer the pongali.",
+    "faq": [
+      {
+        "q": "Why do two calendars show different days for Sankranti?",
+        "a": "The Sun enters Makara at one moment for all of India. The question is which day to keep when this happens late. Telugu Panchangams take the next day if it is after midday. Other regions have other rules, so the day can differ by one."
+      },
+      {
+        "q": "What should we give on Sankranti?",
+        "a": "Food comes first: rice, dal, vegetables, pumpkin, jaggery and sesame. It is the cold season, so blankets and sweaters are useful too. Give things that you would use yourself. An old age home is a good place to start."
+      },
+      {
+        "q": "Can we do a wedding or Gruhapravesam on Sankranti?",
+        "a": "Most pandits do not give a muhurtham for the Sankranti day itself. Many families also avoid the month of Pushyam and wait for Magham, a few weeks later. Show the names and stars to your pandit before you pay for a hall."
+      }
+    ],
+    "puja": "swayampakam",
+    "article": ""
+  },
+  {
+    "id": "kanuma",
+    "slug": "kanuma",
+    "name": "Kanuma",
+    "also": "Pasuvula Panduga",
+    "search": "kanuma kanumu panduga pasuvula panduga mattu pongal mukkanuma day after sankranti",
+    "title": "Kanuma {year}: date, customs and a simple plan",
+    "description": "Kanuma {year} is on {date}. Why families thank their cattle, eat garelu and stay at home, with a simple plan for a city flat.",
+    "card": "The day after Sankranti. Cattle are bathed and fed, and the family sits for a long lunch.",
+    "intro": "On the day after Sankranti, farmers thank the animals that worked for them all year. Cows and bullocks are washed, decorated and fed well, and nobody puts them to work. In the city, Kanuma is mostly a day for a long family lunch.",
+    "when": "There is no tithi (lunar day) to check for Kanuma. It is always the day after Sankranti, so when the Telugu Panchangam keeps Sankranti a day later, Kanuma moves too. The day after it is called Mukkanuma.",
+    "meaning": [
+      "A farm once depended on its bullocks. They pulled the plough and the cart, and their dung fed the soil. So this day was kept only for them. Elders say that even a crow does not travel on Kanuma. One reason is easy to see: the bullocks were resting, so no cart could go.",
+      "Birds get their share as well. People hang ears of paddy at the door for the sparrows. In some villages, rice mixed with turmeric and kumkum is scattered in the fields with a prayer for the next crop."
+    ],
+    "day": [
+      {
+        "title": "Wash and decorate the cattle",
+        "text": "In villages, cows and bullocks are bathed in the morning. Their horns are cleaned and painted, and they get kumkum, bells and a garland. Children can help, but an adult should stand near, because an animal can turn its head suddenly."
+      },
+      {
+        "title": "Feed a cow",
+        "text": "In a city, go to a goshala, a home for cows. Take green grass or bananas, and ask the staff what the animals can eat. Too much cooked rice or sweets can make a cow very ill."
+      },
+      {
+        "title": "Fry garelu with black gram",
+        "text": "Minumulu, black gram, belongs to this day, and the old saying is that everyone should eat some on Kanuma. Soak it the night before, grind it with very little water, and fry the garelu just before lunch."
+      },
+      {
+        "title": "Sit down to a long lunch",
+        "text": "Many homes cook chicken or mutton on Kanuma. Others have only vegetables, garelu and a sweet. Both are normal, and it depends on the family. Eat together, and send a plate to a neighbour who is alone."
+      },
+      {
+        "title": "Draw a chariot muggu",
+        "text": "Some homes draw a ratham, a chariot, at the door on Kanuma or the day after. Its rope is joined to the muggu of the next house. One story says this chariot takes King Bali home after three days on earth."
+      }
+    ],
+    "ready": [
+      "Green grass or a bunch of bananas for a cow",
+      "Turmeric, kumkum and a garland",
+      "Black gram, half a kilo, soaked overnight",
+      "Ginger, green chillies and curry leaves",
+      "Oil for frying, one litre",
+      "Rice flour for the muggu",
+      "A bowl of grain and a bowl of water for birds",
+      "Meat or vegetables for lunch, as your family does"
+    ],
+    "food": [
+      {
+        "name": "Minapa garelu",
+        "text": "Black gram vadas, crisp outside and soft inside. They go with chicken curry, and equally well with ginger chutney."
+      },
+      {
+        "name": "Natu kodi pulusu",
+        "text": "Country chicken in a thin, hot gravy, for homes that eat meat."
+      },
+      {
+        "name": "Perugu garelu",
+        "text": "Leftover garelu soaked in salted curd. Many homes have this for dinner after the big lunch."
+      }
+    ],
+    "flat": "In a flat, one small thing is enough. Visit a goshala with the children in the morning, or keep grain and water for birds on the balcony. Check that the bowl cannot fall on someone below. Fry in small batches with the kitchen window open. If you cook meat, keep the main door closed for neighbours who do not eat it.",
+    "faq": [
+      {
+        "q": "Can we travel on Kanuma?",
+        "a": "Many elders ask the family to stay at home that day. It is a custom and not a strict rule. If office or school starts the next day, eat with everyone, take your elders' blessing and go."
+      },
+      {
+        "q": "Is meat eaten on Kanuma?",
+        "a": "In many Andhra and Telangana homes, yes. Some wait for Mukkanuma, the next day, and keep Kanuma vegetarian. Families who never eat meat make garelu and a sweet. Do what your home has always done."
+      },
+      {
+        "q": "What is Mukkanuma?",
+        "a": "It is the day after Kanuma and the end of the festival. Daughters and sisters who came home are given clothes or sweets before they leave. In cities many people are back at work by then, so it is often skipped."
+      }
+    ],
+    "puja": "",
+    "article": ""
+  },
+  {
+    "id": "vasanta-panchami",
+    "slug": "vasanta-panchami",
+    "name": "Vasanta Panchami",
+    "also": "Sri Panchami",
+    "search": "vasant panchami basant panchami sri panchami saraswati puja saraswathi aksharabhyasam",
+    "title": "Vasanta Panchami {year}: date and Saraswati puja at home",
+    "description": "Vasanta Panchami {year} is on {date}. A Saraswati puja with books and pens, a child's first letters, and what to cook.",
+    "card": "Saraswati's day. Books and pens are kept near her picture, and small children write their first letters.",
+    "intro": "Books and pens get a place beside the gods on this day. Saraswati, the goddess of learning, music and speech, is worshipped, and many small children write their first letters. Schools and music teachers keep the day too.",
+    "when": "Vasanta Panchami is Magham Shukla Panchami, the fifth day of the bright half of Magham. Panchami must be there in the forenoon, between sunrise and midday. If it is there on two days, the first is kept.",
+    "meaning": [
+      "One story says that Brahma had made the world, but it was silent. He sprinkled water from his pot, and Saraswati appeared with a veena in her hands. When she touched the strings, everything got a voice. That is why many people call this day her birthday.",
+      "Vasanta means spring. The cold is going, and the mango trees are in flower. Parents bring their children to Saraswati with a simple wish, to learn well and to speak well. Many families go to her temple at Basara for a child's first letters."
+    ],
+    "day": [
+      {
+        "title": "Make a place for Saraswati",
+        "text": "Spread a clean white cloth on a low stool and keep her picture on it. Put white flowers such as jasmine in front. Let the children draw a small muggu and choose where the books will go."
+      },
+      {
+        "title": "Bring the books and pens",
+        "text": "Each child brings two or three books, a pen and a notebook. A veena, a tabla or a keyboard can sit there too. For a library book, put the turmeric and kumkum on a paper strip and not on the cover."
+      },
+      {
+        "title": "Ganesha first, then Saraswati",
+        "text": "Light the lamp and pray to Ganesha. Then offer flowers and akshata (rice with turmeric) to Saraswati and say Om Aim Saraswatyai Namah eleven times. A child who has learnt Saraswati Namastubhyam at school can say it aloud."
+      },
+      {
+        "title": "Write the first letters",
+        "text": "If your child is about to start school, do Aksharabhyasam, the first writing, on this day. An elder holds the child's finger and writes in a plate of raw rice, and then on a slate. Keep it short, because a tired child will only cry."
+      },
+      {
+        "title": "Share the sweet and read",
+        "text": "Offer the sweet, show harathi and share it. Some families leave the books with the goddess till the next morning. If there is a test tomorrow, take them back sooner, and read one page aloud together."
+      }
+    ],
+    "ready": [
+      "Picture or small idol of Saraswati",
+      "White cloth for the stool",
+      "White flowers, two handfuls",
+      "Books, pens and musical instruments",
+      "Raw rice, one kilo, and a wide plate",
+      "Slate and chalk for a small child",
+      "Akshata, turmeric, kumkum and sandal paste",
+      "Lamp, oil, incense and camphor",
+      "Milk and sugar for paramannam"
+    ],
+    "food": [
+      {
+        "name": "Paramannam",
+        "text": "Rice cooked slowly in milk with sugar. Many homes offer a white sweet to Saraswati."
+      },
+      {
+        "name": "Pulihora",
+        "text": "Tamarind rice, yellow with turmeric. What is left goes into the school lunch box."
+      },
+      {
+        "name": "Rava kesari",
+        "text": "Rava, ghee and sugar with a little saffron. It is ready in fifteen minutes."
+      }
+    ],
+    "flat": "A study table can be the puja place for one morning. Set the lamp on a steel plate, away from notebooks and curtains, and put it out before everyone leaves. If both parents work, do a short puja early and keep the sweet for the evening. Temples are very full on this day. For a small child who dislikes crowds, first letters at home with the grandparents on a video call can be easier.",
+    "faq": [
+      {
+        "q": "Can a child write the first letters on Vasanta Panchami without a muhurtham?",
+        "a": "Many Telugu families treat the whole day as good for Aksharabhyasam and do not look for a separate time. Others ask a pandit for a time that suits the child's birth star. If you want him to come home, call him a week before."
+      },
+      {
+        "q": "Is Saraswati puja only for children?",
+        "a": "No. Teachers, singers, writers, nurses and people who are learning a new language do it too. Keep the thing you learn from near her picture, even if it is a laptop. A lamp, a flower and ten minutes are enough."
+      },
+      {
+        "q": "Which colour is worn on Vasanta Panchami?",
+        "a": "White is the colour of Saraswati, and yellow is linked with spring. Many people wear one of these. It is only a custom. A school uniform is fine if the puja has to finish before the bus comes."
+      }
+    ],
+    "puja": "aksharabhyasam",
+    "article": ""
+  },
+  {
+    "id": "ratha-saptami",
+    "slug": "ratha-saptami",
+    "name": "Ratha Saptami",
+    "also": "Surya Jayanti",
+    "search": "ratha sapthami rathasapthami surya jayanti jilledu aaku bath arasavalli sun festival",
+    "title": "Ratha Saptami {year}: date, bath time and puja",
+    "description": "Ratha Saptami {year} is on {date}. The early bath with jilledu leaves, milk pongali for the Sun, and how to do it in a flat.",
+    "card": "The Sun god's day. A bath at dawn with jilledu leaves, and rice cooked in milk.",
+    "intro": "Surya, the Sun, is the one god we can see every day, and Ratha Saptami is kept for him. People take a head bath at dawn with jilledu leaves on the head and shoulders. Then they cook new rice in milk and offer it, facing east.",
+    "when": "It is the seventh day of the bright half of Magham, called Magham Shukla Saptami. The bath ends as the Sun comes up, so the day that has Saptami at sunrise is kept. If there are two such days, take the first.",
+    "meaning": [
+      "Ratha means chariot. The Sun rides a chariot with seven horses, and elders say that from this day he turns it towards the north. Many people call it his birthday. The mornings get warmer after this day, and farmers thanked him for that.",
+      "At Arasavalli in north Andhra there is an old Sun temple. People stand in line from the night before to see the god on this day. At home, the prayer is for good health."
+    ],
+    "day": [
+      {
+        "title": "Pluck the leaves the evening before",
+        "text": "The white milk of the jilledu plant burns the skin and can harm the eyes. Cut the leaves in the evening, let the milk dry and wash your hands. For children use chikkudu (broad bean) leaves, which are safe."
+      },
+      {
+        "title": "Take the bath at dawn",
+        "text": "Stand facing east while the sky is getting light. Place one leaf on the head and the others on the shoulders, seven in all, and pour water so that they fall. Some families put a regi (jujube) fruit and a little rice on the leaf. Ask your elders how your family does it."
+      },
+      {
+        "title": "Give arghyam",
+        "text": "Arghyam is water offered with both hands. Fill a small copper pot, add red flowers and akshata (rice with turmeric), and pour it slowly towards the rising Sun. Say Om Suryaya Namah. Do not look straight at the Sun."
+      },
+      {
+        "title": "Boil milk in the sunlight",
+        "text": "Choose a sunny place near the tulasi plant. Boil milk till it rises and spills a little, then add new rice. Put in the jaggery when the rice is soft. In villages people cook it on cow dung cakes saved from Sankranti. A gas stove is also fine."
+      },
+      {
+        "title": "Make a chariot from beans",
+        "text": "This part is for the children. Push thin sticks through chikkudu pods to make a small chariot, and stand it near the tulasi plant. Serve the sweet rice on chikkudu leaves and offer it to the Sun."
+      }
+    ],
+    "ready": [
+      "Jilledu leaves, seven for each adult",
+      "Chikkudu leaves and pods, a small basket",
+      "Regi fruits, a handful",
+      "Thin clean sticks for the chariot",
+      "Milk, one litre",
+      "New rice, one cup, and jaggery",
+      "A new pot, clay or brass",
+      "Small copper pot for arghyam",
+      "Red flowers and akshata"
+    ],
+    "food": [
+      {
+        "name": "Pala pongali",
+        "text": "New rice cooked in milk with jaggery, ghee and cardamom. It is offered on chikkudu leaves."
+      },
+      {
+        "name": "Chikkudukaya kura",
+        "text": "A plain curry of broad beans. The pods that are left from the chariot go into lunch."
+      }
+    ],
+    "flat": "Find the place in your flat that gets the first sunlight. It may be a window, the balcony or the terrace. Cook in the kitchen and carry the pot there to offer it. Jilledu near a busy road is full of dust, so wash the leaves well. Afterwards, throw them where children and pets will not touch them. On an office day, the bath and the arghyam take only twenty minutes.",
+    "faq": [
+      {
+        "q": "What can we use if we do not find jilledu leaves?",
+        "a": "Chikkudu leaves are used by many people. You can also take the bath without any leaf and pray to the Sun. Flower sellers near temples often keep jilledu on the evening before, so ask them first."
+      },
+      {
+        "q": "Which prayer is said during the bath?",
+        "a": "There is a short verse that asks the Sun to wash away the sins of seven births. Your elders or your pandit can teach it. If nobody knows it, say the Sun's name seven times as you pour the water."
+      },
+      {
+        "q": "Can elders and children take this bath?",
+        "a": "Yes, with warm water, and a little later if the morning is cold. No jilledu on small children. Anyone with fever or weak health can just wash the face, offer water to the Sun and take the prasadam."
+      }
+    ],
+    "puja": "",
+    "article": ""
+  },
+  {
+    "id": "maha-shivaratri",
+    "slug": "maha-shivaratri",
+    "name": "Maha Shivaratri",
+    "also": "The night of Shiva",
+    "search": "mahashivratri maha shivratri sivaratri shivaratri upavasam jagaram lingodbhavam shiva abhishekam",
+    "title": "Maha Shivaratri {year}: date, fasting and night puja",
+    "description": "Maha Shivaratri {year} is on {date}. How to fast with care, do Shiva abhishekam at home and stay awake through the night.",
+    "card": "A fast, a night without sleep and abhishekam for Shiva, in a way a family can manage.",
+    "intro": "Once a year Shiva's devotees fast through the day and stay awake all night. They pour water and milk over the Shiva Lingam (abhishekam), offer bilva (maredu) leaves and say his name till morning. Some do all of this, and many do a part of it.",
+    "when": "The night decides this festival. Telugu families keep it on the day when Krishna Chaturdashi of Magham, the fourteenth day of the dark half, is running at midnight. North Indian calendars call the month Phalguna, but it is the same night.",
+    "meaning": [
+      "Brahma and Vishnu once argued about who was greater. A pillar of fire stood up between them, with no top and no bottom, and Shiva came out of it. Temples remember that moment around midnight and call it Lingodbhavam. Another story says Shiva and Parvati were married on this night.",
+      "Food and sleep take up most of our day. For one night people leave both and think only of Shiva. The fast is called upavasam, and staying awake is called jagaram."
+    ],
+    "day": [
+      {
+        "title": "Decide your fast in the morning",
+        "text": "Take a head bath and light the lamp. Then decide what you can really do. Some people take only water, some take milk and fruit, and some eat one light meal. Tell the family, so that nobody keeps lunch for you."
+      },
+      {
+        "title": "Eat light and drink water",
+        "text": "Fruit, milk, buttermilk, boiled sweet potato and groundnuts are common on this day. Rice, wheat, onion and garlic are left out. Keep drinking water. If you are pregnant, diabetic or on regular medicine, ask your doctor before you fast."
+      },
+      {
+        "title": "Abhishekam in a deep plate",
+        "text": "Place a small Shiva Lingam in a deep plate. Pour water, then a spoon each of milk, curd, ghee, honey and sugar, and water again. Wipe it, put vibhuti (holy ash) and offer bilva leaves one by one with Om Namah Shivaya."
+      },
+      {
+        "title": "Pass the night together",
+        "text": "The night has four parts, called yamams, and temples do a puja in each. At home, do a short one in every part, or only one at midnight. In between, sing, read Shiva's stories aloud or listen to Rudram, an old prayer to Shiva. Elders say that watching films all night is not jagaram."
+      },
+      {
+        "title": "End the fast next morning",
+        "text": "After sunrise take a bath, do a small puja and offer cooked rice and dal. Then eat something soft, such as pulagam (rice with moong dal) or curd rice. Do not drive a long way that morning, because you have not slept."
+      }
+    ],
+    "ready": [
+      "Small Shiva Lingam, or a picture of Shiva",
+      "A deep plate to collect the water",
+      "Milk, half a litre",
+      "Curd, ghee, honey and sugar, a few spoons each",
+      "Bilva leaves, eleven or more, washed",
+      "Vibhuti and sandal paste",
+      "White flowers, such as tummi or jasmine",
+      "Oil and wicks for the whole night",
+      "Fruit, milk and sweet potatoes for those who fast"
+    ],
+    "food": [],
+    "flat": "Your neighbours will be asleep, so sing softly and keep the speaker off at night. Put one lamp in a glass cover, and let someone sit near it all the time. Pour the abhishekam water into a plant pot. If both of you work the next day, take turns: one stays up till midnight and the other wakes early. Children can pour a little water in the evening and go to bed.",
+    "faq": [
+      {
+        "q": "Do I have to stay awake the whole night?",
+        "a": "It is the custom, but health comes first. Stay up till midnight, offer bilva and a lamp, and sleep. Parents of small children and people who drive for work often do this. You can also get up before sunrise for one more prayer."
+      },
+      {
+        "q": "Can women do abhishekam at home?",
+        "a": "In most homes women pour water and offer bilva leaves without any question. Some families have rules for a Lingam that a pandit has set up for daily worship. If you have one like that, ask your elders or your pandit."
+      },
+      {
+        "q": "Is salt allowed during the Shivaratri fast?",
+        "a": "Homes differ. Some people take no salt at all, some use rock salt, and some eat one normal meal without onion and garlic. Choose in the morning and keep to it. A fast that makes you ill helps nobody, so stop if you feel giddy."
+      }
+    ],
+    "puja": "rudrabhishekam",
+    "article": ""
+  },
+  {
+    "id": "holi",
+    "slug": "holi",
+    "name": "Holi",
+    "also": "Kamuni Punnami",
+    "search": "holi kamuni punnami kama dahanam jajiri pata colours holika dahan rangula panduga",
+    "title": "Holi {year}: date, Kama Dahanam and safe colours",
+    "description": "Holi {year} is on {date}. Kama Dahanam the evening before, colours you can make at home, and how to play in an apartment.",
+    "card": "Colours in the morning, after the Kama Dahanam bonfire of the evening before.",
+    "intro": "People put colour on each other on the morning of Holi, when the winter is over. The evening before is called Kamuni Punnami in Telangana, and a bonfire is lit. Andhra homes used to keep the day quietly, but children now play everywhere.",
+    "when": "Two days go together. Kama Dahanam, the bonfire, is on the evening that has Phalgunam Pournami after sunset. Holi, the day of colours, is the day after it.",
+    "meaning": [
+      "In the Telugu story, Shiva sat with closed eyes after he lost Sati. The gods wanted him to marry Parvati, so they sent Kama, the god of love, who shot a flower arrow at him. Shiva opened his third eye and Kama turned to ash. When Kama's wife Rati wept, Shiva let him live on without a body.",
+      "In the north people tell the story of Prahlada. His aunt Holika carried him into a fire to kill him. She burned, and he came out safe."
+    ],
+    "day": [
+      {
+        "title": "Sing the Jajiri songs",
+        "text": "In Telangana villages children go from house to house for some nights before the full moon. They beat kolatam sticks and sing Jajiri songs, and people give them rice, coins or firewood. If your parents remember a verse, let them teach it."
+      },
+      {
+        "title": "Join one bonfire",
+        "text": "Go to the common fire in your colony on the evening before. Dry wood and cow dung cakes are enough. Offer a coconut or a little rice, walk around it and stand well back. No plastic or rubber should go in."
+      },
+      {
+        "title": "Make colour from flowers",
+        "text": "The moduga tree (flame of the forest) has orange flowers at this time. Boil them in water in the evening, leave them overnight and strain the water. Boiled beetroot gives pink. Turmeric mixed with gram flour makes a safe yellow powder."
+      },
+      {
+        "title": "Oil your skin and hair",
+        "text": "Rub coconut oil on the face, arms and hair before you go out. Wear old cotton clothes with long sleeves and take out contact lenses. The colour will come off later with much less soap."
+      },
+      {
+        "title": "Ask, then play",
+        "text": "Put a little colour at the elders' feet first, and then on your friends' cheeks. Ask before you touch anyone, and stop when someone says no. Keep colour away from eyes, mouths and animals. Finish before the sun gets strong, then bathe and eat together."
+      }
+    ],
+    "ready": [
+      "Herbal colours, one small packet for each person",
+      "Moduga flowers, a cloth bag full",
+      "Coconut oil",
+      "Old cotton clothes and a cap",
+      "Two buckets of water and a few mugs",
+      "Drinking water and buttermilk",
+      "Dry wood for the common fire"
+    ],
+    "food": [
+      {
+        "name": "Bobbatlu",
+        "text": "Soft flatbread with a filling of chana dal and jaggery. Telangana homes call it bhakshalu and make it on this day."
+      },
+      {
+        "name": "Kajjikayalu",
+        "text": "Fried half-moon sweets with coconut, sesame and sugar inside. They are close to the gujiya of North Indian homes."
+      },
+      {
+        "name": "Majjiga",
+        "text": "Thin buttermilk with salt, ginger and curry leaves. Keep a big jug in the shade for everyone who plays."
+      }
+    ],
+    "flat": "Fix one place and one end time with the association, so that lifts and corridors stay clean. Play on the ground, and not on a terrace or a staircase, because wet colour is slippery. Many buildings have little water in summer, so use only a few buckets. Do not knock on the doors of people who are ill, old or studying for exams.",
+    "faq": [
+      {
+        "q": "Is Holi a Telugu festival?",
+        "a": "Yes, mostly in Telangana, where Kamuni Punnami and Jajiri songs are old customs. In Andhra the full moon was kept in temples, and playing with colours came later through schools and cities. Some Krishna temples place the god on a swing, so it is also called Dola Pournami."
+      },
+      {
+        "q": "What should we do if colour gets into the eyes?",
+        "a": "Do not rub. Take out contact lenses and wash the eyes with plenty of clean water for some minutes. If there is still pain, redness or blurred sight, go to an eye doctor the same day."
+      },
+      {
+        "q": "How do we get Holi colour off the skin?",
+        "a": "Wash with plain water first and then with a mild soap. A paste of gram flour and curd takes off some more. Do not scrub hard, and never use kerosene or thinner. What is left will go in a day or two."
+      }
+    ],
+    "puja": "",
+    "article": ""
+  },
+  {
+    "id": "ugadi",
+    "slug": "ugadi",
+    "name": "Ugadi",
+    "also": "Telugu New Year",
+    "search": "yugadi ugaadi telugu new year chaitra padyami ugadi pachadi panchanga sravanam",
+    "title": "Ugadi {year}: date, pachadi and puja at home",
+    "description": "Ugadi {year} is on {date}. What goes into Ugadi pachadi, how to do the morning puja, and when the new Panchangam is read.",
+    "card": "Telugu New Year. Mango leaves at the door, pachadi with six tastes and a new Panchangam.",
+    "intro": "A new Telugu year begins on Ugadi. Every year has its own name from a list of sixty. Families take an oil bath, tie mango leaves at the door and eat Ugadi pachadi before any other food.",
+    "when": "Ugadi is Chaitram Shukla Padyami, the first day of the bright half of Chaitram. The day that has Padyami at sunrise is the new year. In some years Padyami begins after one sunrise and ends before the next, and then the earlier day is taken.",
+    "meaning": [
+      "The name comes from yuga and adi, the start of an age. One story says Brahma began to make the world on this day. The neem trees are in flower and the first raw mangoes are in the market, and both go into the pachadi.",
+      "The pachadi has six tastes: sweet jaggery, sour tamarind, salt, hot chilli, bitter neem flower and raw mango, which feels sharp and dry on the tongue. Elders say the year ahead will also have all of these. So children are told to eat the neem flowers too, and not to pick them out."
+    ],
+    "day": [
+      {
+        "title": "Start with an oil bath",
+        "text": "Rub sesame oil on everyone's head and take a warm head bath early in the morning. Wear new clothes. Draw a muggu (rice flour pattern) and tie a toram, a string of mango leaves, over the main door."
+      },
+      {
+        "title": "Mix the pachadi",
+        "text": "Cut the raw mango very small and clean the neem flowers. Mix them with tamarind water, jaggery, salt and a pinch of chilli powder. Some homes add banana, coconut or fried gram. Make it fresh, because it does not keep till night."
+      },
+      {
+        "title": "Puja with the new year's name",
+        "text": "Place the new Panchangam in the puja place with turmeric and kumkum. Pray to Ganesha and your family god. When you say the sankalpam, the wish at the start, use the new year's name. Then offer the pachadi and give everyone a spoonful."
+      },
+      {
+        "title": "Hear the Panchangam read",
+        "text": "This is called Panchanga Sravanam. A pandit reads the forecast for rain, crops and each rashi in a temple, a hall or on television. Listen to it as a tradition. If the words about your rashi are not good, do not worry."
+      },
+      {
+        "title": "Meet the elders",
+        "text": "Take the blessing of the oldest person at home, and call those who live far away. If there is no time in the morning, go to the temple in the evening."
+      }
+    ],
+    "ready": [
+      "Neem flowers, a small handful",
+      "Raw mango, one medium",
+      "New tamarind, the size of a lemon",
+      "Jaggery, 100 grams",
+      "Salt and chilli powder",
+      "Mango leaves, about twenty, and strong thread",
+      "The new year's Panchangam",
+      "Sesame oil for the bath",
+      "Flowers, coconut and bananas"
+    ],
+    "food": [
+      {
+        "name": "Ugadi pachadi",
+        "text": "Mango, neem flower, jaggery, tamarind, salt and chilli in one bowl. In Telangana it is often thin enough to drink."
+      },
+      {
+        "name": "Bobbatlu",
+        "text": "Flatbread with sweet chana dal inside. Eat it hot, with ghee."
+      },
+      {
+        "name": "Mamidikaya pulihora",
+        "text": "Rice with grated raw mango, mustard, chillies and groundnuts."
+      }
+    ],
+    "flat": "Neem trees are few near new buildings, so ask a gardener or a vegetable seller for the flowers a day early. Shake them well, because small insects hide inside. Hang the toram with tape if nails are not allowed. On an office day, the bath, the puja and the pachadi can be finished before you leave. Keep the Panchangam reading for the evening.",
+    "faq": [
+      {
+        "q": "Can we make Ugadi pachadi without neem flowers?",
+        "a": "First try a temple, a park or an online grocery shop, because the bitter taste belongs to this day. Dried neem flowers also work. Some families who live abroad use a small pinch of fried methi powder. If you have nothing bitter, make it anyway."
+      },
+      {
+        "q": "Is Ugadi a good day to start something new?",
+        "a": "Yes. Most Telugu families count it among the few days that need no separate muhurtham. People join a class, open an account book or pay an advance for a house. For a wedding or a Gruhapravesam, still ask your pandit."
+      },
+      {
+        "q": "Where do we find the name of the new year?",
+        "a": "It is on the first page of the new Panchangam, and the Panchangam page on this website shows it too. The sixty names come one after another, and then the list starts again."
+      }
+    ],
+    "puja": "",
+    "article": "how-to-read-a-panchangam"
+  },
+  {
+    "id": "sri-rama-navami",
+    "slug": "sri-rama-navami",
+    "name": "Sri Rama Navami",
+    "also": "Sita Rama Kalyanam",
+    "search": "sree rama navami srirama navami ram navami sita rama kalyanam panakam vadapappu bhadrachalam",
+    "title": "Sri Rama Navami {year}: date, panakam and puja",
+    "description": "Sri Rama Navami {year} is on {date}. A Rama puja before noon, panakam and vadapappu, and why the date can differ.",
+    "card": "Rama's birthday and his wedding with Sita. Panakam, vadapappu and a puja before noon.",
+    "intro": "Rama was born at midday on this day, and in the Telugu states it is also the day of his wedding with Sita. Many streets put up a pandiri, a shed of green leaves, and celebrate the Kalyanam there. At home people do a puja before noon and share panakam, a cool jaggery drink.",
+    "when": "The day is Chaitram Shukla Navami, the ninth day of the Telugu year. Telugu Panchangams and the Bhadrachalam temple want Navami to last for some time after sunrise. If two days have it, they take the second. All-India calendars look for Navami at midday, so they can be one day earlier.",
+    "meaning": [
+      "King Dasaratha of Ayodhya had no sons for many years. He did a great yagam (fire puja), and his three queens shared a bowl of sweet rice from it. Rama was born to Kausalya, and Bharata, Lakshmana and Shatrughna to the other two.",
+      "The wedding matters as much as the birth to Telugu people. At Bhadrachalam, on the bank of the Godavari, priests do the Sita Rama Kalyanam before a very large crowd. Rice and pearls, called mutyala talambralu, are poured over the couple."
+    ],
+    "day": [
+      {
+        "title": "Set up Rama with his family",
+        "text": "After a head bath, tie mango leaves at the door. Choose a picture that has Rama, Sita, Lakshmana and Hanuman together. Keep it on a clean cloth with a lamp at its side and tulasi leaves in front."
+      },
+      {
+        "title": "Finish the puja at midday",
+        "text": "Start about an hour before noon. Pray to Ganesha first, then offer flowers and tulasi to Rama and say his name 108 times. When it is midday, the hour of his birth, break a coconut and show harathi."
+      },
+      {
+        "title": "Keep a small Kalyanam",
+        "text": "Some homes tie a yellow thread to the idols or the picture and pour rice mixed with turmeric over the couple. Children like to do this."
+      },
+      {
+        "title": "Take panakam to the neighbours",
+        "text": "After everyone at home has had some, fill a jug for the neighbours, the watchman and the delivery riders at the gate. The day is hot, and this drink is made for such weather."
+      },
+      {
+        "title": "Tell one part of the story",
+        "text": "In the evening, read or tell a short part of the Ramayana. Children like the squirrel who helped to build the bridge, and Guha with his boat."
+      }
+    ],
+    "ready": [
+      "Picture of Rama, Sita, Lakshmana and Hanuman",
+      "Tulasi leaves and a garland",
+      "Jaggery, a quarter kilo, for two litres of panakam",
+      "Black pepper, cardamom and dry ginger",
+      "Moong dal, one cup, soaked for an hour",
+      "One cucumber or raw mango",
+      "Coconut, bananas and betel leaves",
+      "Steel or paper glasses to share panakam"
+    ],
+    "food": [
+      {
+        "name": "Panakam",
+        "text": "Jaggery in cool water with crushed pepper and cardamom. Strain it once, because jaggery often has bits in it."
+      },
+      {
+        "name": "Vadapappu",
+        "text": "Soaked moong dal with cucumber or raw mango, coconut and a little salt. Nothing is cooked."
+      },
+      {
+        "name": "Chalimidi",
+        "text": "A soft dough of damp rice flour and jaggery, rolled into small balls."
+      }
+    ],
+    "flat": "Panakam for a whole floor needs only one clean steel vessel and a ladle. Ask the association for a table in the lobby, and keep a picture of Rama on it. Many apartments hold a common Kalyanam, so give your name early. On an office day, do a short puja before you leave and share the panakam in the evening. Soaked dal spoils quickly in this heat, so make the vadapappu just before you serve it.",
+    "faq": [
+      {
+        "q": "Why is Sri Rama Navami on another day in some calendars?",
+        "a": "The tithi (lunar day) often begins on one date and ends on the next. Many North Indian calendars choose the day that has Navami at midday. Telugu Panchangams follow the custom of Bhadrachalam. For a puja at home, keep the day that your own temple keeps."
+      },
+      {
+        "q": "Do we have to fast on Sri Rama Navami?",
+        "a": "No. Many people eat nothing till the midday puja, and then take panakam, vadapappu and a meal without onion and garlic. Some fast till evening on fruit and milk. Children, elders and people on medicine should eat on time."
+      },
+      {
+        "q": "Can people with diabetes drink panakam?",
+        "a": "Panakam has a lot of jaggery, so it raises blood sugar like any sweet. Ask your doctor how much is safe for you. One spoonful is enough as prasadam, and vadapappu has no jaggery in it."
+      }
+    ],
+    "puja": "",
+    "article": ""
+  },
+  {
+    "id": "akshaya-tritiya",
+    "slug": "akshaya-tritiya",
+    "name": "Akshaya Tritiya",
+    "also": "Akshaya Tadiya",
+    "search": "akshaya trutiya akshaya thritiya akha teej akshaya tadiya gold chandanotsavam simhachalam",
+    "title": "Akshaya Tritiya {year}: date, what to give and buy",
+    "description": "Akshaya Tritiya {year} is on {date}. What to give in the summer heat, how to do a short puja, and why gold is not a must.",
+    "card": "A day for giving water, food and shade. Some families also buy a little gold.",
+    "intro": "Akshaya means something that never runs out. Families believe that a good thing done on this day stays with them, so they give water, food and clothes to others. Buying gold is also common, but that is a newer habit.",
+    "when": "It falls on Vaishakham Shukla Tadiya, the third day of the bright half of Vaishakham. Tadiya has to last for some time after sunrise. If it is there on two mornings, Telugu Panchangams keep the second day.",
+    "meaning": [
+      "Elders say that on this day Kuchela went to see his friend Krishna with a handful of beaten rice. When he came home, he was no longer poor. In another story the Sun gave the Pandavas the Akshaya Patra, a pot that gave food every day until Draupadi had eaten.",
+      "At the Simhachalam temple, Narasimha Swamy is covered with sandal paste all through the year. On this one day the paste is taken off, and people wait for hours to see his real form. Fresh paste is put on again that night."
+    ],
+    "day": [
+      {
+        "title": "Begin with a short puja",
+        "text": "Bathe early and light the lamp in front of Lakshmi and Narayana. Offer flowers, tulasi, fruit and a little beaten rice with jaggery, in memory of Kuchela. Say a prayer that no house on your street should go without food."
+      },
+      {
+        "title": "Give water first",
+        "text": "This is the hottest part of the year. Keep a clay pot of drinking water and a clean glass at the gate, or take buttermilk to people who work outside. Fill one more bowl for birds and street dogs."
+      },
+      {
+        "title": "Choose one useful gift",
+        "text": "People give umbrellas, slippers, hand fans, cotton clothes, rice and dal on this day. Ask the watchman or the sweeper what would really help. Give it quietly, and do not take photos."
+      },
+      {
+        "title": "Remember elders who have passed away",
+        "text": "Some families offer water and sesame, or give a pot of water, in the names of parents and grandparents. This is an old custom of the day. Ask your pandit if your family follows it, and what to bring."
+      },
+      {
+        "title": "Buy only what you planned",
+        "text": "If you want gold, keep to your budget and buy it as on any other day, with a hallmark and a bill. Many people buy a steel vessel, a book or a plant. Never take a loan for this day."
+      }
+    ],
+    "ready": [
+      "Picture of Lakshmi and Narayana",
+      "Flowers and tulasi leaves",
+      "Beaten rice (atukulu), one cup, and jaggery",
+      "A clay water pot with a lid",
+      "Buttermilk, two or three litres, to share",
+      "An umbrella, slippers or cotton cloth to give",
+      "Rice and dal for one family meal",
+      "Mangoes and bananas"
+    ],
+    "food": [
+      {
+        "name": "Atukulu with jaggery",
+        "text": "Beaten rice, jaggery and fresh coconut mixed by hand. Kuchela took atukulu to Krishna, so many homes offer it."
+      },
+      {
+        "name": "Daddojanam",
+        "text": "Curd rice with ginger, mustard and curry leaves. It is easy on the stomach in summer and easy to pack for others."
+      }
+    ],
+    "flat": "One water pot at the gate is enough for the whole building, if someone fills it every morning for the rest of the summer. Make a small list with your neighbours. One flat brings buttermilk, another brings glasses, and the children hand them out. The puja takes twenty minutes before office. Jewellery shops are very crowded that evening. If you go, leave small children at home with a grown-up.",
+    "faq": [
+      {
+        "q": "Do we have to buy gold on Akshaya Tritiya?",
+        "a": "No. The old books speak of giving, prayer and puja on this day. Buying gold became common later, and advertisements made it bigger. You lose nothing if you stay away from the shop."
+      },
+      {
+        "q": "Is it a good day for a wedding or a new house?",
+        "a": "Many families count the whole day as good, and weddings, house advances and shop openings are common. Still, show the date to your pandit. He will look at the birth stars of the people and at the hours to avoid."
+      },
+      {
+        "q": "What can we give if we have very little money?",
+        "a": "A pot of cool water, one cooked meal or an hour of your time. Sit with an old relative, feed a cow or teach a child. Elders say that the good wish counts more than the size of the gift."
+      }
+    ],
+    "puja": "daily-lakshmi-puja",
+    "article": ""
+  },
+  {
+    "id": "hanuman-jayanti",
+    "slug": "hanuman-jayanti",
+    "name": "Hanuman Jayanti",
+    "also": "Anjaneya Jayanti",
+    "search": "hanuman jayanthi hanumath jayanti anjaneya swamy jayanti anjaneya deeksha kondagattu bahula dashami",
+    "title": "Telugu Hanuman Jayanti {year}: date and puja at home",
+    "description": "Telugu Hanuman Jayanti {year} is on {date}. Betel leaf garland, sindhuram, Hanuman Chalisa, and why others keep a different day.",
+    "card": "The Telugu day for Anjaneya Swamy, with betel leaves, sindhuram and the Hanuman Chalisa.",
+    "intro": "Anjaneya Swamy, as Telugu people call Hanuman, has two birthdays in our calendars. This page is about the one in Vaishakham, which most Andhra homes and many in Telangana keep. The 41 day Hanuman deeksha also ends on this day.",
+    "when": "Telugu Hanuman Jayanti is on Vaishakham Krishna Dashami, the tenth day of the dark half, if Dashami is there at sunrise. It is the 41st day from Chaitra Pournami, the full moon of Chaitram. Many temples in Telangana and North India keep the full moon day.",
+    "meaning": [
+      "Hanuman was the son of Anjana, so he is called Anjaneya. As a baby he took the rising Sun for a fruit and jumped up to catch it. Later he crossed the sea, found Sita in Lanka and brought the news back to Rama.",
+      "Some pandits say he was born on this Dashami, and that Chaitra Pournami is the day of one of his victories. Families pray to him for courage, and many children are taught to say his name when they are afraid of the dark."
+    ],
+    "day": [
+      {
+        "title": "Remember Rama first",
+        "text": "After a head bath, keep a picture of Rama beside the picture of Hanuman. Light the lamp and say Sri Rama a few times before you start. Elders say that Hanuman comes where Rama's name is heard."
+      },
+      {
+        "title": "String the betel leaves",
+        "text": "Wash the leaves and wipe them dry. Pass a cotton thread through 11 or 21 of them to make a small garland. In aku puja, 108 leaves are placed one by one, with one of his names for each leaf."
+      },
+      {
+        "title": "Offer sindhuram",
+        "text": "Sindhuram is an orange powder. Mix a pinch with a little ghee or sesame oil and put a dot on the picture or idol. One story says he covered his whole body with it, because Sita told him it was for Rama's long life."
+      },
+      {
+        "title": "Read the Chalisa aloud",
+        "text": "Read the Hanuman Chalisa once, or eleven times. One reading takes less than ten minutes. Take turns, so that children also read a verse. On a free evening, read Sundarakanda, the part of the Ramayana about him."
+      },
+      {
+        "title": "Close the deeksha",
+        "text": "Those who wore orange clothes and a mala (bead chain) for 41, 21 or 11 days end the deeksha with the priest at a temple. Many people go to Kondagattu. At home, offer food and give it to children first."
+      }
+    ],
+    "ready": [
+      "Pictures of Hanuman and Rama",
+      "Betel leaves: 11, 21 or 108",
+      "Cotton thread and a needle",
+      "Sindhuram from a puja shop, a small packet",
+      "Sesame oil or ghee for the lamp",
+      "Bananas, one dozen",
+      "Orange or red flowers",
+      "Black gram for the vadas",
+      "Hanuman Chalisa in a script you can read"
+    ],
+    "food": [
+      {
+        "name": "Vada mala",
+        "text": "Small flat vadas of black gram and pepper on a string. Take the string out before children eat them."
+      },
+      {
+        "name": "Appalu",
+        "text": "Round sweets of flour and jaggery, fried in oil or ghee. Many Telugu homes keep them for Anjaneya Swamy."
+      }
+    ],
+    "flat": "A garland of wet leaves drips on the wall, so dry the leaves on a towel and keep a plate below the picture. Sindhuram stains paint and clothes. Use a small spoon and wash your hands at once. Keep it away from small children, who may put it in the mouth. On an office day, do the puja in the evening with everyone. Do not feed monkeys from your balcony, even on this day. They come back every day, and they bite.",
+    "faq": [
+      {
+        "q": "Which Hanuman Jayanti should our family keep?",
+        "a": "Keep the day your parents keep. Most Andhra families follow Vaishakham Krishna Dashami. In Telangana you will find both days, and some temples there have big crowds on both. You can read the Chalisa on the other day too."
+      },
+      {
+        "q": "Can women do this puja and read the Chalisa?",
+        "a": "Yes. Women read the Chalisa, offer flowers and betel leaves and cook the food for the puja. In some families and temples only men touch the idol. At home, follow your own custom."
+      },
+      {
+        "q": "What are the rules of Hanuman deeksha?",
+        "a": "People bathe early, wear orange clothes, eat vegetarian food, sleep on the floor and stay away from alcohol and smoking. The mala is taken from a guru or a temple priest. Tell him about your work and health before you begin."
+      }
+    ],
+    "puja": "kavacha-parayanam",
+    "article": ""
+  },
+  {
+    "id": "tholi-ekadashi",
+    "slug": "tholi-ekadashi",
+    "name": "Tholi Ekadashi",
+    "also": "Shayana Ekadashi",
+    "search": "toli ekadasi tholi ekadasi devshayani ekadashi shayana ekadashi ashadha ekadashi pelala pindi",
+    "title": "Tholi Ekadashi {year}: date, fasting and pelala pindi",
+    "description": "Tholi Ekadashi {year} is on {date}. What to eat on a fast, how to make pelala pindi, and a short puja for a working day.",
+    "card": "The first big festival after summer. A fast for Vishnu, and pelala pindi for everyone.",
+    "intro": "The festival season of the Telugu year opens with this Ekadashi, and tholi means first. Vishnu is said to go to sleep now for four months. Families fast, pray to him and make pelala pindi, a sweet powder of popped jowar and jaggery.",
+    "when": "It is the eleventh day of the bright half of Ashadham, and the day that begins with Ekadashi is kept. In some years the fast moves by a day, so that it can be ended in time on Dwadashi, the next morning. Vaishnava temples may also choose another day.",
+    "meaning": [
+      "Vishnu lies on the snake Adisesha in the sea of milk. He sleeps now and wakes on the Ekadashi in the bright half of Karthikam. These four months are called Chaturmasyam. Sanyasis (monks) stayed in one place through the rains, and many still do.",
+      "For farmers this was the time after the first sowing, with one free day before the heavy work. Elders also say that popped grain is dear to the ancestors, so they are remembered along with Vishnu."
+    ],
+    "day": [
+      {
+        "title": "Plan the fast a day before",
+        "text": "Eat a light dinner the evening before. Decide what you will take: only water, or milk and fruit, or one light meal. Pluck tulasi leaves before sunset, as many families do not pluck them on Ekadashi."
+      },
+      {
+        "title": "Morning puja for Vishnu",
+        "text": "After a head bath, light the lamp before Vishnu or Venkateswara Swamy. Offer tulasi, yellow flowers and fruit. Read the Vishnu Sahasranamam, or play it and follow in the book. It takes about half an hour."
+      },
+      {
+        "title": "Pop the jowar",
+        "text": "Heat a deep kadai, add a small handful of jowar and cover it. Remove the grains that did not open, because they are hard on the teeth. Grind the rest and mix it with jaggery and cardamom."
+      },
+      {
+        "title": "Evening at the temple",
+        "text": "Vishnu temples are full on this day. If the queue is too long, bow to the gopuram from outside and come home. Some families sing bhajans till late at night, and some keep awake till morning."
+      },
+      {
+        "title": "Eat on Dwadashi morning",
+        "text": "The next morning, bathe, pray and eat within the Dwadashi time in the Panchangam. If you can, first give rice and vegetables to someone. Begin with a small meal, because the stomach was empty."
+      }
+    ],
+    "ready": [
+      "Picture of Vishnu or Venkateswara Swamy",
+      "Tulasi leaves, plucked the day before",
+      "Yellow flowers",
+      "Jowar for popping, one cup",
+      "Jaggery and a few cardamoms",
+      "Fruit, milk and curd for the day",
+      "Sago or sweet potato for a light meal",
+      "Vishnu Sahasranamam book",
+      "Lamp oil, incense and camphor"
+    ],
+    "food": [
+      {
+        "name": "Pelala pindi",
+        "text": "Popped jowar ground with jaggery and cardamom. It stays good for some days in a dry box."
+      },
+      {
+        "name": "Saggubiyyam upma",
+        "text": "Sago with groundnuts, cumin and green chillies, for those who eat once. Soak the sago for a few hours first."
+      }
+    ],
+    "flat": "Popping jowar jumps out, so use a lid and keep children back. If you go to work, do the puja early and carry fruit, buttermilk and water. Tell one colleague that you are fasting. If you feel giddy, sit down and eat something. Elders at home may want a full fast. Ask them to take milk and their tablets on time. Keep the bhajans soft late at night.",
+    "faq": [
+      {
+        "q": "What can we eat on Tholi Ekadashi?",
+        "a": "Fruit, milk, curd, coconut, sago, sweet potato and groundnuts are common. Rice, wheat, dal, onion, garlic and meat are left out. Jowar is also a grain, so some strict fasters keep the pelala pindi for the next day."
+      },
+      {
+        "q": "Why is rice not eaten on Ekadashi?",
+        "a": "An old belief says that all sins hide in cooked rice on Ekadashi. There is a plain reason too. A rice meal makes us heavy and sleepy, and this day is meant for prayer. Many who do not fast still leave out rice."
+      },
+      {
+        "q": "Can a person with diabetes keep this fast?",
+        "a": "Ask your doctor before the day, and never stop a medicine on your own. A long gap without food can make the sugar drop too low. You can also keep Ekadashi by eating on time without onion, garlic and meat, and doing the puja."
+      }
+    ],
+    "puja": "satyanarayana-vratam",
+    "article": ""
+  },
+  {
+    "id": "guru-purnima",
+    "slug": "guru-pournami",
+    "name": "Guru Pournami",
+    "also": "Vyasa Pournami",
+    "search": "guru purnima guru poornima vyasa purnima vyasa pournami ashadha pournami teachers sai baba",
+    "title": "Guru Pournami {year}: date and ways to keep it at home",
+    "description": "Guru Pournami {year} is on {date}. Who Veda Vyasa was, a short puja at home, and simple ways to thank a teacher.",
+    "card": "The full moon of Ashadham. A day to thank teachers and to remember Veda Vyasa.",
+    "intro": "Every person has had a teacher, and on this full moon we say thank you. It is also the birthday of Veda Vyasa, who arranged the Vedas and gave us the Mahabharata. People visit their guru, a temple or a matham, the home of a line of gurus.",
+    "when": "This is the full moon day of Ashadham, which North Indian calendars call Guru Purnima. It is kept on the day that has Pournami at sunrise. In some years the Moon already looks full on the evening before, but the puja is still done the next morning.",
+    "meaning": [
+      "Vyasa was born on an island in the Yamuna, to Parasara and Satyavati. The Vedas were then one very large body of hymns. He divided them into four and taught each part to one student, so nothing would be lost. That is why the seat of a person who teaches holy books is called Vyasa Peetham.",
+      "In Telugu homes the mother and the father come first in the list of gurus. After them come the school teacher, the pandit and the spiritual guide. A person can have many gurus, and most of us do."
+    ],
+    "day": [
+      {
+        "title": "Bow to the first teachers",
+        "text": "After the morning bath, children bow to their parents and grandparents. The elders put a little akshata (rice with turmeric) on their heads and bless them. It takes two minutes, and small children remember it."
+      },
+      {
+        "title": "Offer flowers to Vyasa",
+        "text": "Place a picture of Vyasa, Dakshinamurthy or your own guru in the puja place. If you have none, keep the Bhagavad Gita there. Light a lamp, offer white flowers and fruit, and say Guru Brahma Guru Vishnu, which many children know."
+      },
+      {
+        "title": "Read one page aloud",
+        "text": "Sit together for ten minutes with one book. It can be the Gita, the verses of Vemana, Sumati Satakam or the life of a saint. Let the youngest person who can read go first."
+      },
+      {
+        "title": "Call or visit a teacher",
+        "text": "Take fruit, a shawl or a note written by hand to one old teacher. If the teacher lives far away, make a phone call. Say clearly what you learnt from them, because they may never have heard it."
+      },
+      {
+        "title": "At a matham or temple",
+        "text": "Temples of Sai Baba, Raghavendra Swamy and Dattatreya have pujas all day, and many serve a common meal. Go early if you have small children. You can also give an hour of help in the kitchen."
+      }
+    ],
+    "ready": [
+      "Picture of Vyasa, Dakshinamurthy or your guru",
+      "White or yellow flowers",
+      "Bananas or any fruit",
+      "Akshata for the elders to bless with",
+      "One book that your family reads",
+      "Fruit, a shawl or a note for a teacher",
+      "Lamp, oil, incense and camphor",
+      "Chickpeas, one cup, soaked overnight"
+    ],
+    "food": [
+      {
+        "name": "Senagalu",
+        "text": "Boiled chickpeas with mustard, red chillies and coconut. They are easy to carry to a temple or a class."
+      },
+      {
+        "name": "Kobbari undalu",
+        "text": "Grated coconut and jaggery cooked till thick and rolled into balls. Children can do the rolling once it is cool."
+      }
+    ],
+    "flat": "Nothing about this day needs a big house. One shelf, one picture and one lamp are enough, and there is no smoke or noise to worry the neighbours. Keep the phone calls for the evening if office hours are long. If a retired teacher lives in your building, invite them for tea and let the children ask about their school days. Put the lamp out before you leave for the temple.",
+    "faq": [
+      {
+        "q": "I do not have a guru. What can I do?",
+        "a": "Many people do not have one. Pray to Vyasa, to Dakshinamurthy, who is Shiva as a teacher, or to Krishna, who taught the Gita. Thank your parents and one school teacher. There is no need to find a guru in a hurry."
+      },
+      {
+        "q": "Is it the same as Teachers' Day?",
+        "a": "No. Teachers' Day in India is the birthday of Dr Sarvepalli Radhakrishnan and has a fixed date. Guru Pournami follows the full moon of Ashadham, and it is a day for spiritual teachers as well. Many schools mark both."
+      },
+      {
+        "q": "Can we do Satyanarayana Vratam on Guru Pournami?",
+        "a": "Yes. Full moon days are common for this vratam, and many temples do it for several families together. At home, keep the things ready in the morning and finish the story before dinner."
+      }
+    ],
+    "puja": "satyanarayana-vratam",
+    "article": ""
+  },
+  {
+    "id": "naga-panchami",
+    "slug": "naga-panchami",
+    "name": "Naga Panchami",
+    "also": "Nagula Panchami",
+    "search": "nag panchami nagula panchami nagapanchami shravana panchami naga puja snake festival telangana",
+    "title": "Naga Panchami {year}: date and a safe puja at home",
+    "description": "Naga Panchami {year} is on {date}. Puja with a Naga stone or image, the custom for brothers, and why live snakes are left alone.",
+    "card": "Prayers to the Naga gods in Shravanam, at a Naga stone or with an image at home.",
+    "intro": "Shravanam is a month of rain, and snakes come out of their flooded holes. On Naga Panchami people pray to the Naga gods, so that both sides stay safe. Telangana homes call it Nagula Panchami, while many Andhra homes do their Naga puja later, on Nagula Chavithi.",
+    "when": "The fifth day of the bright half of Shravanam is Naga Panchami, and the day that has Panchami at sunrise is kept. Some families keep the day before it, which is Chavithi.",
+    "meaning": [
+      "Nagas are old guardians in our stories. Vishnu rests on Adisesha, and Shiva wears Vasuki around his neck. King Janamejaya once began a yagam (fire ritual) to burn all the snakes in the world. A young sage called Astika stopped it, many people say on this day.",
+      "Farmers have their own reason. A snake in the field eats the rats that eat the grain. So the prayer has two parts: keep us safe from you, and may you be safe from us."
+    ],
+    "day": [
+      {
+        "title": "Choose where to pray",
+        "text": "Naga stones stand under peepal and neem trees and in many Shiva and Subrahmanya temples. At home, use a small silver or brass image, or draw a snake with turmeric on a wooden plank. Nobody has to look for a real snake."
+      },
+      {
+        "title": "Bathe the stone",
+        "text": "Pour a little water and one or two spoons of milk over the stone or image. Offer turmeric, kumkum, flowers and akshata (rice with turmeric). Light a lamp. Give the rest of the milk to a child."
+      },
+      {
+        "title": "Offer cold food",
+        "text": "Chalimidi, soaked moong dal and sesame sweets are the usual offerings. In some homes nothing is fried or cut with a knife till the puja is over. Ask your mother or mother-in-law what is done in yours."
+      },
+      {
+        "title": "Brothers and sisters",
+        "text": "In Telangana, a married daughter often visits her mother's house on this day. She touches her brother's eyes with a little cow's milk and prays for him. Use boiled and cooled milk, and touch only the closed eyelids."
+      },
+      {
+        "title": "Say no to the snake basket",
+        "text": "If a man brings a snake in a basket, do not pay him and do not feed it. Catching snakes for show is against the law, and milk makes a snake ill. Call the forest department or a snake rescue group."
+      }
+    ],
+    "ready": [
+      "Naga image, or turmeric to draw one",
+      "Milk, one small glass",
+      "Turmeric, kumkum and akshata",
+      "Flowers",
+      "Moong dal, half a cup, soaked",
+      "Rice flour and jaggery for chalimidi",
+      "Sesame seeds, 100 grams",
+      "Coconut, bananas and betel leaves",
+      "Lamp, wicks and oil"
+    ],
+    "food": [
+      {
+        "name": "Chalimidi",
+        "text": "Damp rice flour kneaded with jaggery and a little ghee. It needs no stove."
+      },
+      {
+        "name": "Nuvvula undalu",
+        "text": "Sesame seeds and jaggery rolled into small balls. Roast the sesame on the day before."
+      }
+    ],
+    "flat": "A turmeric drawing on a plank works in a flat, and you can wash it off in the evening. Pour the milk and water into a plant pot. If you pray at a tree near the building, do not leave plastic, glass or open milk there. In the rains a snake can come into the parking area. Teach children to stand still, step back and call an adult. Save the number of the local snake rescue team.",
+    "faq": [
+      {
+        "q": "Do snakes drink milk?",
+        "a": "No. A snake cannot digest milk, and it drinks milk only when it has been kept without water. It can fall ill or die after that. Pour the milk on a Naga stone or an image, and leave real snakes alone."
+      },
+      {
+        "q": "Is Naga Panchami the same as Nagula Chavithi?",
+        "a": "The gods are the same and the months are different. Naga Panchami is in Shravanam, and is kept in Telangana and many other states. Nagula Chavithi comes in Karthikam, soon after Deepavali, and is bigger in Andhra. Some families keep both."
+      },
+      {
+        "q": "Is this day only for people with Naga dosham?",
+        "a": "No. The simple prayer is for everyone. If a pandit finds Naga dosham, a problem linked to snakes, in a Kundali (birth chart), some families do a Naga puja. That is their belief. Be careful if anyone scares you to get money."
+      }
+    ],
+    "puja": "",
+    "article": ""
+  },
+  {
+    "id": "varalakshmi-vratam",
+    "slug": "varalakshmi-vratam",
+    "name": "Varalakshmi Vratam",
+    "also": "Varamahalakshmi Vratam",
+    "search": "varalaxmi vratham varalakshmi vratham varamahalakshmi sravana sukravaram lakshmi puja friday",
+    "title": "Varalakshmi Vratam {year}: date, puja steps and items",
+    "description": "Varalakshmi Vratam {year} is on {date}. The kalasham, the toram, what to cook, and a plan for women who work that day.",
+    "card": "Lakshmi's Friday in Shravanam, with a kalasham, a yellow thread, a story and vayanam.",
+    "intro": "Of all the Fridays in Shravanam, this one is the most loved. Women dress a pot as Lakshmi, tie a yellow thread on the wrist and cook the best food of the month. In the evening they visit each other's homes for tambulam, the gift of betel leaves and fruit.",
+    "when": "Varalakshmi Vratam is on the Friday before Shravana Pournami, the full moon of Shravanam. If Pournami itself is a Friday, Telugu Panchangams keep the Friday before it, while some all-India calendars show Pournami day.",
+    "meaning": [
+      "Shiva told this story to Parvati. Charumathi was a kind woman in a town called Kundinam. Lakshmi came in her dream and asked her to do this puja on the Friday before the full moon. Charumathi told all the women of the town. As they walked around the kalasham, bangles and anklets appeared on their hands and feet.",
+      "A varam is a blessing from a god. Women ask for health at home, enough food and a long married life. In the story they do it together, and many still do."
+    ],
+    "day": [
+      {
+        "title": "Set the pot the night before",
+        "text": "Fill a kalasham pot with rice, or water and a coin. Put mango leaves and a coconut on top, tie on Lakshmi's face and drape a blouse piece or small saree."
+      },
+      {
+        "title": "Welcome Lakshmi at the door",
+        "text": "Draw a muggu and put turmeric and kumkum on the doorstep. Some women carry the goddess in from the main door with a small lamp in front, as they would bring in a bride."
+      },
+      {
+        "title": "Puja and the yellow thread",
+        "text": "This page gives three good times, each named after a rashi (zodiac sign). Choose one. Pray to a turmeric Ganesha first, then say Lakshmi's 108 names with flowers or kumkum. The yellow thread, called toram, has nine strands and nine knots. It is tied on the right wrist after the puja."
+      },
+      {
+        "title": "Read the story, then eat",
+        "text": "One person reads Charumathi's story and the others hold akshata (rice with turmeric). Offer the food, break a coconut and show harathi. The woman who is fasting eats after this."
+      },
+      {
+        "title": "Invite women that evening",
+        "text": "Invite as many women as you can seat. Give each one kumkum, flowers, betel leaves, fruit, soaked senagalu and a blouse piece if you like. This gift is called vayanam."
+      }
+    ],
+    "ready": [
+      "Pot for the kalasham, and a Lakshmi face if you have one",
+      "Rice, one and a quarter kilos",
+      "Coconuts, two or three",
+      "Blouse piece or small saree for the goddess",
+      "Mango leaves, flowers and one garland",
+      "Yellow thread for torams",
+      "Turmeric, kumkum and akshata",
+      "Senagalu, one handful for each guest, soaked overnight",
+      "Betel leaves, nuts, bananas and blouse pieces for vayanam"
+    ],
+    "food": [
+      {
+        "name": "Poornam burelu",
+        "text": "Balls of chana dal and jaggery, dipped in batter and fried. Make the filling the day before."
+      },
+      {
+        "name": "Pulihora",
+        "text": "Tamarind rice that you can cook early and serve till night."
+      }
+    ],
+    "flat": "Ten guests do not fit in a small hall, so ask two or three at a time. Keep shoes on one side of the corridor, away from any lamp. If you work that day, do the puja early and leave the visits for the evening. Turn the fan away from the flame, and change out of the silk saree before you fry. Put the kalasham where a toddler cannot pull the cloth.",
+    "faq": [
+      {
+        "q": "Can unmarried girls do Varalakshmi Vratam?",
+        "a": "In many homes they sit with their mother, help to dress the kalasham and wear the toram. The full vratam with the promise to keep it every year is usually taken after marriage. Ask the older women in your family."
+      },
+      {
+        "q": "What if I get my period on that day?",
+        "a": "Most women keep it on another Friday of Shravanam, and nothing is lost. In some homes another woman does the puja and you listen to the story. A few women now do it themselves. Choose what feels right in your home."
+      },
+      {
+        "q": "Do I need a pandit for this vratam?",
+        "a": "No. Many women do it with a book or a recording, and that is accepted. A pandit helps if it is your first time, or if you want all the mantras. He is very busy on this day, so call him early."
+      }
+    ],
+    "puja": "varalakshmi-vratam",
+    "article": "varalakshmi-vratam-at-home"
+  },
+  {
+    "id": "raksha-bandhan",
+    "slug": "raksha-bandhan",
+    "name": "Raksha Bandhan",
+    "also": "Rakhi Pournami",
+    "search": "rakhi pournami rakhi purnima raksha bandhan jandhyala pournami rakhi time bhadra shravana pournami",
+    "title": "Raksha Bandhan {year}: date, rakhi time and customs",
+    "description": "Raksha Bandhan {year} is on {date}. When to tie the rakhi, what Bhadra time is, and why men change the sacred thread.",
+    "card": "The full moon of Shravanam. Sisters tie a rakhi, and many men change the sacred thread.",
+    "intro": "A sister ties a thread on her brother's wrist, gives him a sweet and prays for him. He gives a small gift and promises to help her. In Telugu homes the same day is also Jandhyala Pournami, when men who wear the sacred thread put on a new one.",
+    "when": "Both customs belong to Shravana Pournami, the full moon of Shravanam. The day that has Pournami at sunrise is kept. In some years Pournami ends early in the day, and then people like to tie the rakhi in the morning.",
+    "meaning": [
+      "Krishna once cut his finger. Draupadi tore a strip from her saree and tied it around the wound, and he promised to help her when she was in trouble. He kept that promise in the court of the Kauravas. Another story says Lakshmi tied a thread to King Bali and asked him to send Vishnu home.",
+      "The rakhi came to many Telugu homes from the north. Jandhyala Pournami is older here. Men say the Gayatri mantra and thank the rishis (sages) for the Vedas."
+    ],
+    "day": [
+      {
+        "title": "Change the jandhyam",
+        "text": "Men and boys who have had their upanayanam (thread ceremony) bathe early and face east. The new thread goes on before the old one comes off. They say the Gayatri 108 times or more. Many temples do this for a group."
+      },
+      {
+        "title": "Set the rakhi plate",
+        "text": "Put the rakhi, kumkum, akshata (rice with turmeric), a small lamp and a sweet on a steel plate. Keep the plate before God for a minute. This is a good job for the youngest sister."
+      },
+      {
+        "title": "Tie the thread",
+        "text": "Let your brother sit facing east. Put kumkum and akshata on his forehead, tie the rakhi on his right wrist and show harathi. Then give him the sweet. If he is older, take his blessing. If he is younger, bless him."
+      },
+      {
+        "title": "Keep the gifts small",
+        "text": "Clothes, a book or some money are the usual gifts. Agree on a limit in the family, so that nobody feels bad. Sisters can tie a rakhi to each other, and a cousin counts as a brother too."
+      },
+      {
+        "title": "When he lives far away",
+        "text": "Post the rakhi ten days early, with a little kumkum in a paper fold. On the day, make a video call and let his wife, child or friend tie it while you watch. Eat the same sweet on both sides."
+      }
+    ],
+    "ready": [
+      "Rakhis, and two extra",
+      "Kumkum and akshata",
+      "Small lamp or camphor for harathi",
+      "Clean steel plate",
+      "Sweets, a quarter kilo",
+      "New sacred threads for those who wear them",
+      "A kerchief to cover his head, if you do that",
+      "Small gifts or envelopes"
+    ],
+    "food": [
+      {
+        "name": "Semiya payasam",
+        "text": "Vermicelli cooked in milk with sugar, cashews and raisins. It takes about twenty minutes."
+      },
+      {
+        "name": "Sunnundalu",
+        "text": "Roasted black gram flour, jaggery and ghee rolled into balls. They keep for a week, so make them early and post some with the rakhi."
+      }
+    ],
+    "flat": "Brothers and sisters often live in different parts of the city, so fix one hour when everybody can come. If that is only possible after work, the evening is fine for most families. Children's rakhis have small beads and bits of sponge that come off. For a baby or a toddler, choose plain cotton thread. Take the rakhi off before you cook on the gas or work on a machine.",
+    "faq": [
+      {
+        "q": "What is Bhadra time for rakhi?",
+        "a": "Bhadra is the first half of the Pournami tithi (lunar day). It is also called Vishti karanam. People do not start anything good in it, so many tie the rakhi after it ends. The time on this page starts after Bhadra."
+      },
+      {
+        "q": "Which hand is the rakhi tied on?",
+        "a": "The right wrist, for boys and men. When a woman ties one to her brother's wife, some families use the left wrist. If your house does it in another way, follow that."
+      },
+      {
+        "q": "How long should he keep the rakhi on?",
+        "a": "Some take it off the next day, and some on Krishna Ashtami, about eight days later. Others wear it till it breaks. Remove it if it is wet or if the skin itches. A cotton rakhi can go into a plant pot."
+      }
+    ],
+    "puja": "",
+    "article": ""
+  },
+  {
+    "id": "krishna-ashtami",
+    "slug": "krishna-ashtami",
+    "name": "Krishna Ashtami",
+    "also": "Sri Krishna Janmashtami",
+    "search": "krishnashtami janmashtami gokulashtami sri krishna jayanti krishna jayanthi utti kottadam",
+    "title": "Krishna Ashtami {year}: date and puja with children",
+    "description": "Krishna Ashtami {year} is on {date}. Small footprints, butter and atukulu, the puja at night, and ideas for homes with children.",
+    "card": "Krishna's birthday. Rice flour footprints, butter, atukulu and a puja at night.",
+    "intro": "Krishna was born at midnight, in a prison in Mathura. Homes with small children enjoy his birthday the most. A child is dressed as Krishna, small feet are drawn from the door to the puja place, and fresh butter is offered.",
+    "when": "Families keep the day with Ashtami (eighth day of the dark half of Shravanam) at midnight. If the star Rohini joins Ashtami only on the next day, that day is kept, even if Ashtami ends before midnight. Vaishnava temples may keep another day.",
+    "meaning": [
+      "King Kamsa heard that the eighth child of his sister Devaki would kill him. So he locked up Devaki and her husband Vasudeva. On the night Krishna was born, the doors opened and the guards slept. Vasudeva put the baby in a basket, crossed the Yamuna in heavy rain and left him with Yashoda in Gokulam.",
+      "Telugu people know this boy well from the Bhagavatam of the poet Potana. He steals butter, breaks pots and says he did nothing. Mothers see their own child in him."
+    ],
+    "day": [
+      {
+        "title": "Draw the small footprints",
+        "text": "Mix rice flour with a little water. Make a fist, dip the side of it, press it on the floor and add five dots for the toes. Start at the main door and go to the puja place."
+      },
+      {
+        "title": "Dress up the child",
+        "text": "A yellow cloth, a paper crown, a flute and one peacock feather are enough. Girls can be Gopika or Krishna, as they like. Keep pins and small beads away from toddlers."
+      },
+      {
+        "title": "Bathe the little idol",
+        "text": "Keep a small Krishna in a bowl. Pour a spoon each of milk, curd, ghee, honey and sugar over him, and then clean water. Dry him, put sandal paste and tulasi, and lay him in a cradle. Everyone rocks it once and sings a lali, a lullaby."
+      },
+      {
+        "title": "Offer butter at night",
+        "text": "Temples do the main puja at midnight. At home you can do it earlier, while the children are awake. Offer butter, milk, curd and atukulu (beaten rice), and say Om Namo Bhagavate Vasudevaya."
+      },
+      {
+        "title": "Break the utti",
+        "text": "In many streets a pot is hung on a rope and boys try to break it. This is called utti kottadam. For small children, hang a paper pot with sweets at their height. Nobody should climb on another person without mats and trained adults."
+      }
+    ],
+    "ready": [
+      "Small Krishna idol or a picture",
+      "Rice flour for the footprints",
+      "Fresh butter without salt, 100 grams",
+      "Atukulu, one cup, and jaggery",
+      "Milk, curd, ghee, honey and sugar",
+      "Tulasi leaves and flowers",
+      "Small cradle, or a bowl lined with cloth",
+      "Yellow cloth, a flute and a peacock feather"
+    ],
+    "food": [
+      {
+        "name": "Fresh butter",
+        "text": "Collect cream for a few days, add a spoon of curd and shake it in a jar. Children can do the shaking."
+      },
+      {
+        "name": "Atukula payasam",
+        "text": "Beaten rice cooked for five minutes in milk with jaggery and cardamom. Add the jaggery after you turn off the stove."
+      }
+    ],
+    "flat": "Rice flour on tiles is slippery, so draw the feet close to the wall and wipe them off the next morning. Do not hang a pot from the ceiling fan. A curtain rod or a low doorway is better. If the building has a common utti, ask how high it is and who will stand below. Keep music down after dinner time, and let small children sleep at their usual hour.",
+    "faq": [
+      {
+        "q": "Should we fast on Krishna Ashtami?",
+        "a": "Many adults fast till the puja at night and take milk and fruit in between. It is your choice, and children do not fast. If you need food for your health, eat simple meals without onion and garlic, and do the puja."
+      },
+      {
+        "q": "Why do some temples keep the next day?",
+        "a": "Families keep the day that has Ashtami at midnight. Vaishnava temples leave out a day that begins with Saptami, the seventh day, and keep the next one. Both are accepted."
+      },
+      {
+        "q": "How can we keep it with a small baby?",
+        "a": "Dip the baby's foot in rice flour water, press it on a dark paper and wash it at once. That is your first footprint. Do not give honey before the first birthday, and ask your doctor before you give any new food."
+      }
+    ],
+    "puja": "",
+    "article": ""
+  },
+  {
+    "id": "vinayaka-chavithi",
+    "slug": "vinayaka-chavithi",
+    "name": "Vinayaka Chavithi",
+    "also": "Ganesh Chaturthi",
+    "search": "vinayaka chaturthi ganesh chaturthi ganesha chavithi vinayaka chavithi patri clay ganesha undrallu",
+    "title": "Vinayaka Chavithi {year}: date, patri and clay idol puja",
+    "description": "Vinayaka Chavithi {year} is on {date}. The 21 leaves, the story, undrallu, and how to melt a clay idol in a tub at home.",
+    "card": "A clay Ganesha, 21 kinds of leaves, undrallu, the story, and a tub of water at the end.",
+    "intro": "Families bring home a small clay Ganesha, worship him with 21 kinds of leaves and give him back to water after a day or more. The leaves are called patri. Children keep their school books near him, and everyone listens to the story at the end of the puja.",
+    "when": "Vinayaka Chavithi is the fourth day of the bright half of Bhadrapadam. Chavithi must be there at midday, which is the usual time for the puja. If two days have it at midday, the first one is kept.",
+    "meaning": [
+      "Parvati made a boy from turmeric and asked him to guard her door. He stopped even Shiva, who cut off his head and then gave him an elephant's head. Shiva made him the leader of his ganas (attendants). So we say his name before any work.",
+      "The story has one more part. The Moon laughed at Ganesha's full stomach and was cursed. Krishna saw the Moon on this night and was blamed for stealing a gem called Syamantaka. That is why people do not look at the Moon before they have heard the story."
+    ],
+    "day": [
+      {
+        "title": "Bring a small clay idol",
+        "text": "Choose plain clay without paint, about as tall as your hand. You can also make one with the children from a kilo of clay. Seat him on a wooden plank with rice below. Some homes hang a palavelli, a frame with fruits and leaves, above him."
+      },
+      {
+        "title": "Sort the leaves",
+        "text": "Open the patri bundle on a newspaper and let the children find mango, maredu, jammi, tulasi and garika. Ummetta, jilledu and ganneru are also in the bundle, and they are poisonous. Keep them away from toddlers and wash your hands after."
+      },
+      {
+        "title": "Worship him at midday",
+        "text": "Pray to a small turmeric Ganesha first and ask that the puja goes well. Then offer the clay idol water, cotton thread, flowers and the 21 leaves, one name for each leaf. Garika, the thin grass, is his favourite."
+      },
+      {
+        "title": "Listen to the story",
+        "text": "One person reads from the vratam book, and the others hold akshata (rice with turmeric). At the end everyone puts it on the head. Then hold your ears and do a few gunjillu, the small sit-ups that make children laugh."
+      },
+      {
+        "title": "Give him back to water",
+        "text": "Homes keep him for a day or more, with a lamp and food morning and evening. On the last evening show harathi and lower him slowly into a bucket of water. The clay melts in a day. Pour it into plant pots."
+      }
+    ],
+    "ready": [
+      "Small clay Ganesha, not painted",
+      "Patri, one mixed bundle",
+      "Garika, two small bundles",
+      "Turmeric, kumkum, akshata and sandal paste",
+      "Rice and a wooden plank for his seat",
+      "Rice rava and chana dal for undrallu",
+      "Two coconuts and bananas",
+      "The vratam story book",
+      "A clean bucket or tub"
+    ],
+    "food": [
+      {
+        "name": "Undrallu",
+        "text": "Steamed balls of rice rava and chana dal. Offer 21 if you can, and eat them with ginger chutney."
+      },
+      {
+        "name": "Kudumulu",
+        "text": "Steamed cakes of rice flour. Some homes fill them with coconut and jaggery."
+      }
+    ],
+    "flat": "An idol as tall as your hand sits well on a side table, and one bucket is enough for him. Buy the patri on the evening before, because the market is very crowded in the morning. If the building has a common Ganesha, do a short puja at home and join the others later. Drums and speakers should stop when the association says.",
+    "faq": [
+      {
+        "q": "How many days can we keep the idol at home?",
+        "a": "One day is common, and some keep him for three, five, nine or eleven days. Choose a number of days on which someone can light the lamp and offer food morning and evening. Do not leave him alone in a locked house."
+      },
+      {
+        "q": "What if we see the Moon by mistake?",
+        "a": "Do not worry. Read or listen to the Syamantaka story and put akshata on your head. Most people do this every year in any case, because it is part of the puja. The time when the Moon sets is on this page."
+      },
+      {
+        "q": "We cannot find all 21 leaves. What should we do?",
+        "a": "Use the ones you have, and offer akshata for the others. Do not break branches in a park, and do not pluck a plant that you do not know."
+      }
+    ],
+    "puja": "ganapathi-puja",
+    "article": ""
+  },
+  {
+    "id": "mahalaya-amavasya",
+    "slug": "mahalaya-amavasya",
+    "name": "Mahalaya Amavasya",
+    "also": "Pethara Amavasya",
+    "search": "mahalaya amavasya pitru amavasya pethara amavasya peddala amavasya pitru paksha tarpanam",
+    "title": "Mahalaya Amavasya {year}: date and what families do",
+    "description": "Mahalaya Amavasya {year} is on {date}. How families remember their elders with tarpanam, a plain meal and food for others.",
+    "card": "The day to remember all the elders who have passed away, with water, food and prayer.",
+    "intro": "The two weeks before Navaratri are kept for elders who have passed away. Mahalaya Amavasya is the last of these days. On it families remember all their elders together, even if nobody knows the day they passed away.",
+    "when": "It is the Amavasya, the new moon day, of Bhadrapadam. Rites for elders are done in the afternoon. If two days have Amavasya then, the longer one is kept. In Telangana it is called Pethara Amavasya, and Bathukamma begins that evening.",
+    "meaning": [
+      "The dark half of Bhadrapadam is called Mahalaya Paksham or Pitru Paksham. Elders say that parents and grandparents come near the house in these days and wait to be remembered. The offering is small: water, sesame seeds, a meal and their names.",
+      "Karna in the Mahabharata gave gold to everyone but never gave food in the name of his elders. After death he was served only gold. So he asked for some days on earth, came back and gave food and water. People say these weeks began this way."
+    ],
+    "day": [
+      {
+        "title": "Keep the morning quiet",
+        "text": "Bathe and wear simple, clean clothes. In many homes no muggu is drawn at the door until the rite is over. Keep the television off, and tell the children in a few words whom you are remembering."
+      },
+      {
+        "title": "Offer tarpanam",
+        "text": "The person who does the rite offers water with black sesame and darbha grass, usually facing south. The names and gotram (family line) of three generations are said on the father's and mother's sides. A pandit or temple can lead it."
+      },
+      {
+        "title": "Cook what they liked",
+        "text": "Make a plain meal without onion and garlic: rice, dal, a curry, garelu and payasam. Add one dish that they liked to eat. A portion is kept outside for crows, and some is given to a cow. The family eats after that."
+      },
+      {
+        "title": "Give food to someone",
+        "text": "If you cannot do a rite at home, give swayampakam to a pandit. That is raw rice, dal, vegetables, ghee and a little money for one full meal. You can also serve lunch at an old age home in your parents' names."
+      },
+      {
+        "title": "Sit with the old photos",
+        "text": "In the evening take out the photographs and tell the children who each person was, where they lived and what work they did. Light a small lamp near the pictures and stay with it till it goes out."
+      }
+    ],
+    "ready": [
+      "Names and gotram of three generations, written on paper",
+      "Black sesame, a small packet",
+      "Darbha grass, if the pandit does not bring it",
+      "Copper or brass pot and a wide plate",
+      "Rice, dal, vegetables and ghee to give",
+      "Banana leaves or plates for the meal",
+      "Photographs of the elders",
+      "Small lamp and sesame oil"
+    ],
+    "food": [],
+    "flat": "Tarpanam needs a clean corner, a plate to catch the water and about half an hour. Pour the water at the foot of a plant later. If crows do not come to your floor, keep the food on the terrace wall. River steps and temples are very crowded, so ask your pandit for a time in advance. If you must go to office, give food in the morning and sit with the family in the evening.",
+    "faq": [
+      {
+        "q": "Who can offer tarpanam?",
+        "a": "By custom it is a son whose father has passed away. When there is no son, a grandson, a brother or a son-in-law may do it, and some families now ask daughters. Ask your pandit early. Anyone can light a lamp and give food."
+      },
+      {
+        "q": "What if we do not know the tithi of the passing?",
+        "a": "This Amavasya is meant for that. One offering on this day is for everyone in the family line. Those who could not do the rite on the right tithi during the two weeks also do it now."
+      },
+      {
+        "q": "Can we buy something or start new work on this day?",
+        "a": "Most families wait for a day or two, until Navaratri begins. Medicine, school and office go on as usual. There is no reason to be afraid of the day. It is only kept free for the elders."
+      }
+    ],
+    "puja": "swayampakam",
+    "article": "first-year-remembrance"
+  },
+  {
+    "id": "bathukamma",
+    "slug": "bathukamma",
+    "name": "Bathukamma",
+    "also": "Telangana's flower festival",
+    "search": "batukamma bathukamma panduga saddula bathukamma engili pula telangana flower festival songs",
+    "title": "Bathukamma {year}: start date, nine days and flowers",
+    "description": "Bathukamma {year} begins on {date}. The names of the nine days, how to stack the flowers, and where to float them in a city.",
+    "card": "Nine evenings of flowers and songs in Telangana, from Engili Pula to Saddula Bathukamma.",
+    "intro": "For nine evenings the women of Telangana stack flowers into a small tower, put it on the ground and walk around it singing. The tower is worshipped as Gauri Devi. The last day, Saddula Bathukamma, is the biggest, and the flowers are then given to the water.",
+    "when": "Bathukamma starts on Bhadrapadam Amavasya, the same day as Mahalaya Amavasya. It goes on for nine days and ends with Saddula Bathukamma on Durgashtami. Some towns keep the last day one day earlier or later, so ask the women in your area.",
+    "meaning": [
+      "Bathuku means to live, and amma is mother. One story tells of a king and queen who lost all their children. They prayed to Lakshmi, a girl was born, and they named her Bathukamma so that she would live. Another story says the goddess slept after her long war, and women sang till she woke up.",
+      "The flowers are wild ones that open after the rains. Tangedu and gunugu grow on empty land, and nobody has to buy them in a village. Married daughters come home to their mothers for these days."
+    ],
+    "day": [
+      {
+        "title": "Collect the flowers",
+        "text": "The main ones are tangedu, gunugu, banthi (marigold) and chamanthi (chrysanthemum). Shake out insects and cut stems to one length. Many dip the white gunugu tips in colour. Keep them in the shade under a wet cloth."
+      },
+      {
+        "title": "Stack them in rings",
+        "text": "Spread big leaves on a brass plate. Place the flowers in a circle with the stems inside, and make each ring a little smaller than the one below. Fill the middle with cut stems and leaves, so that it does not fall."
+      },
+      {
+        "title": "Set Gauramma on top",
+        "text": "Make a small cone of turmeric paste. This is Gauramma. Place it on the top with a betel leaf, kumkum and a flower. Keep the tower in the puja place till evening."
+      },
+      {
+        "title": "Sing and go around",
+        "text": "Around sunset, women put their Bathukammas together in one open place. They clap, bend and move in a circle, and most lines of the songs end with uyyalo. If you do not know the words, follow the woman in front of you."
+      },
+      {
+        "title": "Float the flowers",
+        "text": "On the last evening, the towers are carried to a lake and set on the water. Many women keep a little of the turmeric from Gauramma. Then they sit together, open their boxes and share the food."
+      }
+    ],
+    "ready": [
+      "Tangedu and gunugu, one big bag",
+      "Banthi and chamanthi, one kilo",
+      "Brass plate or bamboo tray",
+      "Large leaves for the base",
+      "Turmeric, 100 grams, for Gauramma",
+      "Kumkum, betel leaves and incense",
+      "Colour for the gunugu, if you like it",
+      "Rice, sesame and jaggery for the offerings",
+      "A torch for the way back"
+    ],
+    "food": [
+      {
+        "name": "Saddulu",
+        "text": "Rice mixed in different ways for the last day: with curd, tamarind, lemon, coconut and sesame."
+      },
+      {
+        "name": "Malida",
+        "text": "Rotis crushed with jaggery and rolled into balls. Women share them after the flowers go into the water."
+      }
+    ],
+    "flat": "Market flowers dry up fast, so buy them the evening before and keep the bag open in a cool place. Ask the association for the open parking space and one big tub of water for the last evening. Petals on wet tiles are slippery, so sweep before and after. If you go to a lake, stay behind the railing and do not let children near the edge.",
+    "faq": [
+      {
+        "q": "What are the names of the nine days?",
+        "a": "Engili Pula, Atukula, Muddapappu, Nanabiyyam, Atla, Aligina, Vepakayala, Vennamuddala and Saddula. Most names tell you the food of the day, such as beaten rice, soft dal, soaked rice or dosas. On the sixth day, Aligina, there is no food offering."
+      },
+      {
+        "q": "Can we make Bathukamma with flowers from the market?",
+        "a": "Yes. Banthi and chamanthi hold their shape well. Add a few tangedu and gunugu if you can find them, because the old songs are about them. Do not use plastic flowers, foil or thermocol, as the tower goes into the water."
+      },
+      {
+        "q": "Can unmarried girls and women from other states join?",
+        "a": "Yes. The circle is open to every woman and girl. Bring a small plate of flowers, or just come and clap. Men usually bring the flowers, carry the big towers and look after the lights."
+      }
+    ],
+    "puja": "",
+    "article": ""
+  },
+  {
+    "id": "navaratri",
+    "slug": "sharan-navaratri",
+    "name": "Sharan Navaratri",
+    "also": "Dasara Navaratri",
+    "search": "navratri navarathri sharad navaratri sarannavaratri devi navaratrulu dasara navaratri kalasha sthapana nine days",
+    "title": "Sharan Navaratri {year}: start date and nine days at home",
+    "description": "Sharan Navaratri {year} begins on {date}. Placing the kalasham, a short puja for each day, and what working families can do.",
+    "card": "Nine days for Ammavaru. Place a kalasham, light a lamp daily and offer simple food.",
+    "intro": "Ammavaru, the Mother Goddess, is worshipped for nine nights in the month of Ashwayujam. A kalasham, a pot with a coconut on top, is placed on the first morning, and a lamp is lit before it every day. The tenth day is Vijaya Dashami, or Dasara.",
+    "when": "It begins on Ashwayujam Shukla Padyami, usually the day after Mahalaya Amavasya. Padyami, the first tithi (lunar day), should be there at sunrise. If no sunrise has it, the day it starts is taken. A tithi can be short or long, so in some years two of the nine days fall together.",
+    "meaning": [
+      "Mahishasura, a demon with the head of a buffalo, had a boon that no man could kill him. The gods gave their weapons to one goddess, Durga, and she fought him for nine days and won. The Devi Mahatmyam tells this story in 700 verses.",
+      "Temples dress the goddess in a new form every day. At the Kanaka Durga temple on Indrakeeladri people see her as Bala, Gayatri, Annapurna, Lalita, Saraswati and Durga. The order is not the same everywhere."
+    ],
+    "day": [
+      {
+        "title": "Place the kalasham",
+        "text": "On the first morning, clean the puja place and spread a red cloth. Fill a pot with water, put mango leaves and a coconut on it, and set it on rice. Say for how many days you will do the puja."
+      },
+      {
+        "title": "One short puja every day",
+        "text": "Choose one time, morning or evening, and keep to it. Light the lamp, offer red flowers and kumkum, and read one hymn, such as Lalita Sahasranamam or the 108 names of Durga."
+      },
+      {
+        "title": "Change the food daily",
+        "text": "Offer pongali one day, then pulihora, coconut rice, curd rice, payasam or garelu. Some homes follow a list with one dish for each form of the goddess. On office days, fruit and milk are enough."
+      },
+      {
+        "title": "Give one day to Saraswati",
+        "text": "On the day of the star Moola, temples dress the goddess as Saraswati. Keep the children's books near her. Many small children write their first letters on this day or on Vijaya Dashami."
+      },
+      {
+        "title": "Set up the dolls",
+        "text": "Some families keep a bommala koluvu, which is a set of steps with dolls on them. Gods go on the top step, and below them come people, animals and a small village. Neighbours visit in the evening to see it."
+      },
+      {
+        "title": "Finish on the tenth day",
+        "text": "After the last puja, move the kalasham a little and thank the goddess. Sprinkle some of the water in the house and pour the rest into a plant pot."
+      }
+    ],
+    "ready": [
+      "Kalasham pot, coconut and five mango leaves",
+      "Red cloth or a blouse piece",
+      "Rice, one kilo",
+      "Kumkum, 100 grams",
+      "Red flowers, fresh every second day",
+      "Lamp oil, one litre, and wicks",
+      "Picture of Durga or Lalita Devi",
+      "Book of the hymn you choose"
+    ],
+    "food": [
+      {
+        "name": "Katte pongali",
+        "text": "Rice and moong dal with pepper, cumin and ghee. Offer it hot, and then eat it for breakfast."
+      },
+      {
+        "name": "Kobbari annam",
+        "text": "Rice mixed with fresh coconut, green chillies and cashews."
+      }
+    ],
+    "flat": "Nine days is long when both of you work. Put a list on the fridge door: who lights the lamp, who buys the flowers and who cooks. If you will be away for some days, do not place a kalasham. Do a simple puja with a lamp on the days you are at home. A lamp that burns day and night needs a person awake beside it, so most flats should not try it.",
+    "faq": [
+      {
+        "q": "Can we do Navaratri for fewer than nine days?",
+        "a": "Yes. Some do it for seven, five or three days, and some only for one. Three days usually means Saptami, Ashtami and Navami. Say the number on the first day, and then keep to it."
+      },
+      {
+        "q": "What do people avoid during Navaratri?",
+        "a": "Many homes have no meat, alcohol, onion or garlic for nine days. Some people eat one meal a day. Others change their food only on Ashtami and Navami. Children, pregnant women and people on medicine should eat as usual."
+      },
+      {
+        "q": "The lamp went out in the middle. Is it a bad sign?",
+        "a": "No. A fan, a breeze or low oil puts a lamp out. Light it again and go on. Fill the oil before you begin, and keep the lamp away from the window."
+      }
+    ],
+    "puja": "durga-sahasranama-puja",
+    "article": ""
+  },
+  {
+    "id": "durga-ashtami",
+    "slug": "durga-ashtami",
+    "name": "Durgashtami",
+    "also": "Maha Ashtami",
+    "search": "durga ashtami durgashtami maha ashtami mahashtami kumari puja eighth day navaratri",
+    "title": "Durgashtami {year}: date and Durga puja at home",
+    "description": "Durgashtami {year} is on {date}. A simple Durga puja with kumkum, kumari puja for little girls, and what to offer at home.",
+    "card": "The eighth day of Navaratri, kept for Durga with red flowers, kumkum and good food.",
+    "intro": "Some families cannot keep all nine days of Navaratri, so they choose this one, the eighth. The goddess is worshipped as Durga, the fighter. In Telangana Bathukamma, the flower festival, usually ends on the same evening.",
+    "when": "The day that has Ashwayujam Shukla Ashtami at sunrise is Durgashtami. Maharnavami goes by the afternoon, so in some years both come on one day. The short time when Ashtami ends and Navami begins is called Sandhi, and many temples do a special puja then.",
+    "meaning": [
+      "One story says the demon Durgama stole the Vedas. No yagam (fire worship) could be done, and the rains stopped. The goddess killed him, brought back the Vedas and the rain, and got the name Durga. Families pray to her after a hard year.",
+      "Another story connects this day with iron. When the goddess killed the demon Loha, his body became iron, which is loham in Telugu. For this reason some families worship their tools on this day, and others a day later."
+    ],
+    "day": [
+      {
+        "title": "Dress the goddess in red",
+        "text": "Put a red cloth or blouse piece around the picture. Offer mandaram (hibiscus), roses or any red flower, and place a lamp on each side. Let small children hand you the flowers one at a time."
+      },
+      {
+        "title": "Do kumkum puja",
+        "text": "Say the 108 names of Durga. With each name, drop a pinch of kumkum on a small plate or a coin before her. Keep this kumkum in a box and use it at home in the coming months."
+      },
+      {
+        "title": "Honour a little girl",
+        "text": "In kumari puja a girl of about two to ten years is treated as the goddess. Give her flowers, bangles, a sweet and something useful, such as colour pencils. Ask her parents first. If she is shy, do not make her sit."
+      },
+      {
+        "title": "Offer lunch before you eat",
+        "text": "Serve a little of everything on a banana leaf or a clean plate and keep it before the goddess. Sprinkle water around it, ring the bell and wait for two minutes. Then call everyone to lunch."
+      },
+      {
+        "title": "Go out after sunset",
+        "text": "Visit a Durga temple or the pandal in your area. The crowds are big, so hold small children by the hand. Put a paper with your phone number in the child's pocket."
+      }
+    ],
+    "ready": [
+      "Picture or small idol of Durga",
+      "Red cloth for the goddess",
+      "Red flowers, two handfuls",
+      "Kumkum, 100 grams",
+      "Turmeric, sandal paste and akshata",
+      "Two lamps and sesame oil",
+      "Coconut, bananas and betel leaves",
+      "Black gram for garelu, soaked in the morning",
+      "Bangles, ribbons or pencils for little girls"
+    ],
+    "food": [
+      {
+        "name": "Garelu",
+        "text": "Black gram vadas, fried just before the puja and offered plain."
+      },
+      {
+        "name": "Pesarapappu payasam",
+        "text": "Moong dal, jaggery and coconut milk. Roast the dal lightly first, so that it smells good."
+      },
+      {
+        "name": "Kadambam",
+        "text": "Rice, dal and many vegetables cooked in one pot with tamarind. It is a full meal in one bowl."
+      }
+    ],
+    "flat": "Kumkum spreads easily, so put an old bedsheet under the plate. Frying and incense together can set off a smoke alarm. Open the kitchen window, fry first and light the incense later. If you come home late from office, do the puja then, because the evening of Ashtami is also a good time. When you invite girls from your floor, tell their mothers what you will serve, as some children have allergies.",
+    "faq": [
+      {
+        "q": "What if Ashtami and Navami come on the same day?",
+        "a": "Do the Durga puja in the morning and the puja for tools and vehicles in the afternoon. This is a normal thing in the Panchangam and not a mistake. Your temple will also do both on that day."
+      },
+      {
+        "q": "Can we light lemon lamps at home?",
+        "a": "Most elders say no. Lamps in lemon skins are lit at a Durga temple, often in Rahu Kalam. At home use a brass or clay lamp with sesame oil or ghee. Ask the priest before you light one there."
+      },
+      {
+        "q": "Is a Chandi homam needed on Durgashtami?",
+        "a": "No. Many temples do this fire puja for Durga, and you can join with your name and gotram. At home the kumkum puja is enough. A homam needs space, a pandit and permission from the building."
+      }
+    ],
+    "puja": "chandi-homam",
+    "article": ""
+  },
+  {
+    "id": "maharnavami",
+    "slug": "ayudha-puja",
+    "name": "Maharnavami and Ayudha Puja",
+    "also": "Mahanavami",
+    "search": "ayudha pooja mahanavami maharnavami ayudha puja vehicle puja tools machines ninth day navaratri",
+    "title": "Ayudha Puja {year}: Maharnavami date and how to do it",
+    "description": "Ayudha Puja {year} is on {date}, the day of Maharnavami. How to do the puja for vehicles, tools, books and laptops safely.",
+    "card": "The ninth day of Navaratri. Tools, vehicles, machines and books get kumkum and flowers.",
+    "intro": "Tools, vehicles and books get a holiday on Maharnavami, the ninth day of Navaratri. They are cleaned, given kumkum and flowers, and left to rest. This is Ayudha Puja, and it is done in homes, shops, garages, police stations and offices.",
+    "when": "Maharnavami is Ashwayujam Shukla Navami. The day that has Navami in the afternoon is kept, because Ayudha Puja is mostly done then. That is why it can fall on the same day as Durgashtami.",
+    "meaning": [
+      "An ayudham is a weapon or a tool. One story says the gods worshipped the weapons of Durga after her war with Mahishasura. In another, the Pandavas took their weapons down from the jammi tree after a year in hiding, and prayed to them.",
+      "Kings did this puja for their swords and horses. Now a tailor does it for the sewing machine, and a cook for the knives. These things feed the family, so once a year they are thanked."
+    ],
+    "day": [
+      {
+        "title": "Clean everything first",
+        "text": "Wash the car or the bike in the morning. Wipe the laptop, oil the sewing machine and sharpen the knives. Repair small things too, such as a loose screw. Give a cut wire to an electrician."
+      },
+      {
+        "title": "Bring the tools together",
+        "text": "Place small tools, keys, account books and school bags on a clean cloth before the goddess. Big machines stay where they are. Switch off the power, and draw a small muggu in front, away from the wires."
+      },
+      {
+        "title": "Put kumkum with care",
+        "text": "One small dry dot is enough. For a phone, a laptop or a camera, put the dot on a paper sticker or on the bag. Keep flowers beside a machine and never on top of a warm one."
+      },
+      {
+        "title": "Do the vehicle puja",
+        "text": "Put sandal paste and kumkum on the front, hang a small garland and show harathi from a distance. Break a coconut at the side. Then drive slowly over the lemons under the tyres, with nobody standing in front."
+      },
+      {
+        "title": "Let them rest",
+        "text": "Leave the tools and books before the goddess till evening, or till the next morning. On Vijaya Dashami each person takes back his or her own thing and uses it once. A child reads one page aloud."
+      }
+    ],
+    "ready": [
+      "Clean cloth to spread under the tools",
+      "Turmeric, kumkum and sandal paste",
+      "Paper stickers for phones and laptops",
+      "One small garland for each vehicle",
+      "Lemons, one for each tyre",
+      "Coconuts, one for each vehicle",
+      "Camphor, incense and a lamp",
+      "Fruit and sweets for the staff",
+      "Broom and bag for coconut pieces"
+    ],
+    "food": [
+      {
+        "name": "Puffed rice and putnalu",
+        "text": "Maramaralu, fried gram and bits of jaggery mixed in a big bowl. Shops and garages give it to everyone who comes."
+      },
+      {
+        "name": "Rava laddu",
+        "text": "Roasted rava, sugar, ghee and coconut. One batch is enough for a small office."
+      }
+    ],
+    "flat": "Many cars get their puja in the same basement, so agree on a time and one place for breaking coconuts. Camphor near petrol or a charging scooter is dangerous. Unplug the scooter, and show harathi in the open. Sweep up the coconut water and pieces, because people slip and tyres get cut. In an office, ask before you light anything. Flowers and a small electric lamp are fine under a smoke detector.",
+    "faq": [
+      {
+        "q": "Can I use my car or laptop on Ayudha Puja?",
+        "a": "Do the puja, let it rest for a few hours, and use it if you have to. Many families do not start a long drive that afternoon. Doctors, drivers and people on duty work as usual."
+      },
+      {
+        "q": "What is the right time for Ayudha Puja?",
+        "a": "Navami afternoon is the usual time. Many people like Vijaya Muhurtham, a short time in that afternoon, and this page gives it. Shops often do the puja in the evening before they close, and people who start work early do it in the morning. If you bought a new vehicle, ask your pandit for a time."
+      },
+      {
+        "q": "Is it done on Ashtami or on Navami?",
+        "a": "Most people do it on Navami. Some workshops and families who work with iron do it on Ashtami. Follow your workplace or your home. If both fall on one day, you do not have to choose."
+      }
+    ],
+    "puja": "vahana-puja",
+    "article": ""
+  },
+  {
+    "id": "vijaya-dashami",
+    "slug": "dasara",
+    "name": "Vijaya Dashami (Dasara)",
+    "also": "Dussehra",
+    "search": "dasara dussehra vijayadashami vijaya dasami jammi chettu shami puja palapitta dasara panduga",
+    "title": "Dasara {year}: Vijaya Dashami date, jammi puja and food",
+    "description": "Dasara {year} is on {date}. Jammi puja, giving the leaves as gold, starting new work, and what Telugu homes cook.",
+    "card": "The day after Navaratri. Jammi leaves, new clothes, a big meal and a good day to start work.",
+    "intro": "The nine days of prayer are over, and now everyone celebrates. Vijaya Dashami, or Dasara, is the day Durga won against the demon Mahishasura. Telugu families wear new clothes, worship the jammi tree in the evening and visit each other.",
+    "when": "Dasara is on Ashwayujam Shukla Dashami, and the afternoon decides the day, because jammi puja is done then. If the star Shravana joins Dashami only on the next day, the festival can move to that day. Two calendars may differ for this reason.",
+    "meaning": [
+      "The Pandavas had to live for one year without being found. Before they went into hiding, they wrapped their bows and swords and tied them high in a jammi tree. After a year they came back, bowed to the tree, took the weapons and won. So people bow to a jammi tree before new work.",
+      "In Telangana the leaves are called bangaram, which means gold. You give them to elders and friends. Friends who had stopped talking often use this day to talk again."
+    ],
+    "day": [
+      {
+        "title": "Take back your books and tools",
+        "text": "In the morning do a short puja to Durga. Then each person takes the book, keys or tool that was kept there on Navami and uses it once. If you placed a kalasham, move it now."
+      },
+      {
+        "title": "New clothes and a full lunch",
+        "text": "Put a little turmeric on a corner of the new clothes before you wear them. Give something new to the person who helps in your house as well. Hang mango leaves and marigold at the door."
+      },
+      {
+        "title": "Go to a jammi tree",
+        "text": "Late in the afternoon, find a jammi tree in a temple or a park. Offer kumkum and a lamp and walk around it three times. If you know the verse Shami Shamayate Papam, say it. Take a few leaves and do not break branches."
+      },
+      {
+        "title": "Give the leaves as gold",
+        "text": "Begin with the oldest person at home. Put some leaves in their hands, touch their feet and take their blessing. Then go to relatives and neighbours. Many people keep one leaf in the purse till the next Dasara."
+      },
+      {
+        "title": "Watch the sky for a palapitta",
+        "text": "In Telangana people hope to see this blue bird, the Indian roller, on Dasara. Look for one on wires near open fields. Do not pay to see one in a cage. The law protects it, and catching it is a crime."
+      }
+    ],
+    "ready": [
+      "Jammi leaves, a small bunch",
+      "New clothes",
+      "Mango leaves and marigold for the door",
+      "Turmeric, kumkum, akshata and camphor",
+      "Coconuts, two",
+      "Small lamp for the jammi tree",
+      "Sweets and snacks for visitors",
+      "Notebook and pen for a child who starts lessons"
+    ],
+    "food": [
+      {
+        "name": "Bagara annam",
+        "text": "Rice cooked with whole spices, mint and onions. Telangana homes serve it with mutton or brinjal curry."
+      },
+      {
+        "name": "Murukulu",
+        "text": "Crisp rings of rice and gram flour. Fry them a few days early, as visitors come all evening."
+      }
+    ],
+    "flat": "City parks have few jammi trees, so ask your temple where the nearest one is. You can also plant one with the association, because it needs very little water. Keep a bowl of leaves at your door, and every visitor can take some. If you go to see Ravana being burnt, stand far back and decide where to meet if someone gets lost. Elders can stay at home and let people come to them.",
+    "faq": [
+      {
+        "q": "Can we open a shop on Dasara without a muhurtham?",
+        "a": "Many families do. The whole day is counted as good for a shop, a course, music lessons or a new job. Vijaya Muhurtham, a short time in the afternoon, is liked best, and this page gives it. For a wedding or a Gruhapravesam, ask your pandit."
+      },
+      {
+        "q": "What if there is no jammi tree near us?",
+        "a": "Buy a few leaves from a flower seller and keep them in the puja place. Bow to them there, and then give them to your elders. If you get no leaves at all, the blessing of the elders is enough."
+      },
+      {
+        "q": "Is Dasara the same in Andhra and Telangana?",
+        "a": "The puja is the same, and the customs differ a little. In Telangana jammi leaves, palapitta and a meat lunch are a big part of the day. In Andhra more people go to Durga temples and do puja for vehicles."
+      }
+    ],
+    "puja": "business-opening-puja",
+    "article": ""
+  },
+  {
+    "id": "atla-taddi",
+    "slug": "atla-taddi",
+    "name": "Atla Taddi",
+    "also": "Atla Tadiya",
+    "search": "atla tadde atla taddi nomu atlataddi atla thadiya gorintaku gauri vratam telugu karva chauth",
+    "title": "Atla Taddi {year}: date, fasting and moon puja",
+    "description": "Atla Taddi {year} is on {date}. The meal before sunrise, swings and gorintaku, the evening Gauri puja and the vayanam of atlu.",
+    "card": "Women fast till the Moon rises, play on swings and offer atlu to Gauri Devi.",
+    "intro": "Girls and married women of Andhra wait for this day. They eat before sunrise, fast till the Moon comes up, and spend the day with swings, songs and friends. Atlu are thin dosas, and they are offered to Gauri Devi at night.",
+    "when": "Atla Taddi is on the third day after the full moon of Ashwayujam. The day that has Krishna Tadiya at sunrise is kept. Karva Chauth, the North Indian fast, comes on the next lunar day.",
+    "meaning": [
+      "Married women pray for a long life with their husbands, and girls pray for a good husband. They pray to Gauri, because she herself did a hard penance before she married Shiva.",
+      "The story is about a princess who fasted on this day. Her brothers could not bear to see her hungry. They lit a fire behind a tree, showed her the glow in a mirror and said the Moon had come. She ate, and troubles followed till she did the vratam again. So everyone waits for the real Moon."
+    ],
+    "day": [
+      {
+        "title": "Gorintaku the evening before",
+        "text": "Grind fresh gorintaku (henna) leaves and put the paste on hands and feet. Friends usually do this together. Do not buy black henna, because it can burn the skin."
+      },
+      {
+        "title": "Eat while it is still dark",
+        "text": "Get up well before sunrise and eat a full meal. Rice with curd and gongura pachadi is the old favourite. Drink enough water. In villages the girls then go out, sing and play till the Sun comes up."
+      },
+      {
+        "title": "Swings and songs",
+        "text": "Swings are tied to big trees and everyone gets a turn, grandmothers too. Check the rope and the branch first. If you are fasting, play in the morning and rest in the afternoon."
+      },
+      {
+        "title": "Gauri puja in the evening",
+        "text": "Make a small Ganesha and a small Gauri from turmeric. Offer flowers, kumkum and eleven atlu. Tie a thread with eleven knots on the wrist. One woman tells the story and the others hold akshata (rice with turmeric)."
+      },
+      {
+        "title": "See the Moon and give vayanam",
+        "text": "When the Moon rises, offer it water and flowers. Give a married woman the vayanam, a gift of eleven atlu, kumkum, betel leaves and a blouse piece. Then eat. If there are clouds, go by the moonrise time on this page."
+      }
+    ],
+    "ready": [
+      "Gorintaku leaves or pure henna powder",
+      "Batter for atlu, ground the day before",
+      "Turmeric for Ganesha and Gauri",
+      "Thread with eleven knots for each person",
+      "Kumkum, bangles and betel leaves",
+      "Blouse piece for the vayanam",
+      "Flowers, fruit and a coconut",
+      "Rope and plank for a swing, if you have a safe place"
+    ],
+    "food": [
+      {
+        "name": "Atlu",
+        "text": "Thin dosas of rice and black gram. Most homes make eleven for the goddess and eleven for the vayanam, and some count ten or thirteen."
+      },
+      {
+        "name": "Gongura pachadi",
+        "text": "Sour chutney of gongura leaves with red chillies. Make it the day before for the early meal."
+      }
+    ],
+    "flat": "Few buildings have a tree for a swing, but many have a play area. Ask for it early in the morning and check the chains. A hook in the balcony roof is not safe for a swing. The mixer wakes the whole floor, so do the grinding on the evening before. If you go to work, stay out of the sun and tell a friend that you are fasting. Break the fast if you feel faint.",
+    "faq": [
+      {
+        "q": "Can I drink water on Atla Taddi?",
+        "a": "Some women do not take even water till the Moon rises. Others drink water, milk or coconut water and eat fruit. If you are pregnant, feeding a baby or on medicine, do not do a dry fast. Ask your doctor."
+      },
+      {
+        "q": "Can unmarried girls keep Atla Taddi?",
+        "a": "Yes. Girls join the gorintaku, the games and the evening puja. Small girls do not fast. A teenager can skip one meal if she is well, but she should not go to school on an empty stomach."
+      },
+      {
+        "q": "For how many years is it done?",
+        "a": "Many women keep it for ten or eleven years after marriage. Then they close it with a puja called udyapana, and give atlu to ten or eleven women. The number is not the same in every family, so ask your elders."
+      }
+    ],
+    "puja": "",
+    "article": ""
+  },
+  {
+    "id": "dhana-trayodashi",
+    "slug": "dhana-trayodashi",
+    "name": "Dhana Trayodashi",
+    "also": "Dhanteras",
+    "search": "dhanteras dhana trayodasi dhantrayodashi yama deepam dhanvantari jayanti lakshmi puja gold",
+    "title": "Dhana Trayodashi {year}: date, lamps and Lakshmi puja",
+    "description": "Dhana Trayodashi {year} is on {date}. The lamp for Yama at the door, a short Lakshmi puja, and what is worth buying.",
+    "card": "The first lamps of Deepavali. One for Yama at the door, and a short puja for Lakshmi.",
+    "intro": "The lamps of Deepavali start on the evening of Dhana Trayodashi. Families worship Lakshmi and Dhanvantari, the doctor of the gods, and keep one lamp outside the door for Yama, the god of death. Some also buy a new vessel or a little gold.",
+    "when": "It falls on Krishna Trayodashi of Ashwayujam, the thirteenth day of the dark half. The puja is after sunset, so families look for Trayodashi in the evening. If two evenings have it, the longer one is kept. If neither has it, the later day is kept.",
+    "meaning": [
+      "Dhanam means wealth. When the gods and the demons churned the sea of milk, Lakshmi came out of it. Dhanvantari came too, with a pot of amrutam, the drink of the gods. Ayurveda doctors pray to him on this day, and elders say that health is the first wealth.",
+      "The horoscope of King Hima's son said that he would die of a snake bite soon after his wedding. On that night his wife kept lamps and a heap of gold at the door and sang till morning. Yama came as a snake, could not see in all that light, and went away."
+    ],
+    "day": [
+      {
+        "title": "Clean the money shelf",
+        "text": "Empty the locker, the cash box or the drawer where you keep bills. Throw away old papers and pay the small bills that are waiting. Wipe it clean and put a dot of turmeric and kumkum on it."
+      },
+      {
+        "title": "Shop early and buy little",
+        "text": "A steel or brass vessel, a lamp or a small silver coin is enough. Elders do not bring home an empty vessel, so put a little rice or sugar in it at the door. Do not borrow for this."
+      },
+      {
+        "title": "Light one lamp for Yama",
+        "text": "After sunset, make a lamp from wheat flour dough, or take a clay one. Fill it with sesame oil and place it outside the main door, with the flame towards the south. Pray for a long life for everyone in the house."
+      },
+      {
+        "title": "Worship Lakshmi inside",
+        "text": "Light another lamp in the puja place for Lakshmi. Offer flowers, kumkum, a sweet and a small bowl of coins. Read her 108 names or Kanakadhara Stotram. Half an hour is enough."
+      },
+      {
+        "title": "Fry the first sweets",
+        "text": "In many homes the cooking for Deepavali starts tonight. Make one sweet and one snack, and keep the first plate before God. Check the clay lamps, wicks and oil too, so that nobody runs to the shop at the last minute."
+      }
+    ],
+    "ready": [
+      "Wheat flour for one dough lamp, or a clay lamp",
+      "Sesame oil, a small bottle",
+      "Cotton wicks, one packet",
+      "Picture of Lakshmi",
+      "Flowers, and a lotus if you find one",
+      "A few clean coins in a bowl",
+      "Kumkum, turmeric and akshata",
+      "Milk, sugar and fruit for the offering"
+    ],
+    "food": [
+      {
+        "name": "Kobbari louz",
+        "text": "Fresh coconut and sugar cooked till thick and cut into squares."
+      },
+      {
+        "name": "Karappusa",
+        "text": "Thin, crisp sev of gram flour. Make enough for the Deepavali visitors, because it keeps well in a tin."
+      }
+    ],
+    "flat": "The corridor belongs to everyone, so keep the Yama lamp close to your own door, on a steel plate. Move shoes, mats and parcels away from it. Stay until it goes out, or put it out yourself after some time. Markets and roads are packed this evening. If both of you work, buy what you need a day early, and keep the evening for the lamp and the puja.",
+    "faq": [
+      {
+        "q": "What is good to buy on Dhana Trayodashi?",
+        "a": "Something you will use for years, such as a cooking pot, a lamp or a plate. A health check-up for an old parent also suits the day of Dhanvantari. You do not have to buy gold."
+      },
+      {
+        "q": "Which way should the Yama lamp face?",
+        "a": "South, because that is Yama's direction. Keep it outside the main door and not in the puja place. One lamp is enough for the whole family. If your door is on another side, just turn the wick to the south."
+      },
+      {
+        "q": "Is Dhana Trayodashi the same as Dhanteras?",
+        "a": "Yes. Dhanteras is the North Indian name, and the big shopping also came from there. Earlier, many Telugu homes only cleaned the house, lit the lamp and began the cooking. Keep the part that suits your family."
+      }
+    ],
+    "puja": "evening-lakshmi-puja",
+    "article": ""
+  },
+  {
+    "id": "naraka-chaturdashi",
+    "slug": "naraka-chaturdashi",
+    "name": "Naraka Chaturdashi",
+    "also": "Chinna Deepavali",
+    "search": "naraka chaturdasi narak chaturdashi choti diwali chinna deepavali abhyanga snanam oil bath satyabhama",
+    "title": "Naraka Chaturdashi {year}: date and the early oil bath",
+    "description": "Naraka Chaturdashi {year} is on {date}. The oil bath before sunrise, the story of Satyabhama, and what to keep ready.",
+    "card": "An oil bath before sunrise, a hot breakfast, and the story of Satyabhama and Narakasura.",
+    "intro": "Most festivals begin with a bath, but here the bath is the main thing. Before sunrise the mother or grandmother rubs sesame oil on everyone's head. People remember how Krishna and Satyabhama killed the demon Narakasura and freed his prisoners.",
+    "when": "This is Krishna Chaturdashi of Ashwayujam, and Chaturdashi must be there at dawn, before sunrise. It can be the day before Deepavali or the same day. If both are on one day, the oil bath is in the morning and Lakshmi puja after sunset.",
+    "meaning": [
+      "Narakasura was the son of Bhudevi, the Earth. He became cruel and kept sixteen thousand women in his prison. One story says that only his mother could kill him. In the war Krishna fell back as if he had fainted, and Satyabhama, who was Bhudevi born again, killed the demon. In another story Krishna does it with his chakram.",
+      "Telugu people are proud of Satyabhama. The poet Potana says her face was like the Moon to Krishna and like the hot Sun to the enemy."
+    ],
+    "day": [
+      {
+        "title": "Keep things ready at night",
+        "text": "Put out sesame oil, shikakai or shampoo, towels and new clothes before you sleep. In the morning, warm the oil by standing the bowl in hot water. Test a drop on your wrist before you touch a child's head."
+      },
+      {
+        "title": "Oil from the eldest woman",
+        "text": "Seat everyone in a row, facing east. The eldest woman puts kumkum on each forehead, rubs oil on the head and shows harathi. Grandfathers get their turn too."
+      },
+      {
+        "title": "Bathe before the Sun rises",
+        "text": "Take a head bath with warm water and sunnipindi, a bath powder of ground dal. In some homes a twig of uttareni, a wild plant, is first turned around the head three times. Then wear new clothes."
+      },
+      {
+        "title": "Offer water to Yama",
+        "text": "Some families face south and offer water with black sesame to Yama, the god of death, while they say his names. Not every home does this. Ask your pandit who should do it in your family."
+      },
+      {
+        "title": "Breakfast, and lamps at dusk",
+        "text": "Eat a hot breakfast together after the bath. In the evening place a few lamps at the door, near the tulasi plant and in the kitchen."
+      }
+    ],
+    "ready": [
+      "Sesame oil, about 50 ml for each grown-up",
+      "Sunnipindi, shikakai or a mild shampoo",
+      "Kumkum and a harathi plate",
+      "Uttareni twig, if your family uses one",
+      "New or clean clothes",
+      "Black sesame, a small packet",
+      "Clay lamps, five to ten, with oil and wicks",
+      "Old towels for the bathroom floor"
+    ],
+    "food": [
+      {
+        "name": "Idli and garelu",
+        "text": "A hot breakfast after the bath. Some elders say that something made with black gram should be eaten on this day."
+      },
+      {
+        "name": "Boondi laddu",
+        "text": "Fried drops of gram flour in sugar syrup, rolled into balls. Make them a day early and keep a few for Deepavali."
+      }
+    ],
+    "flat": "If many flats use water before sunrise, the tank can get empty, so fill two buckets at night. Oil makes bathroom tiles very slippery. Spread an old towel, hold elders and small children by the hand and wash the floor with soap after each bath. Keep voices low, because others are asleep. Wipe the oily bowl with paper, and do not pour oil down the drain.",
+    "faq": [
+      {
+        "q": "What if we cannot wake up so early?",
+        "a": "Take the oil bath as early in the morning as you can. Babies, new mothers, sick people and elders who catch cold easily can sleep. This custom is meant to be good for the body, so do not fall ill because of it."
+      },
+      {
+        "q": "My child does not like oil on the head. What can I do?",
+        "a": "One drop on top of the head is enough. Let the child put oil on your head first, and then it becomes a game. If there is a skin problem, a cold or an ear infection, skip the oil and ask your doctor."
+      },
+      {
+        "q": "Is it the same as Choti Diwali?",
+        "a": "Yes, the day is the same. North Indian homes call it Choti Diwali, which means small Diwali, and light lamps in the evening. In the south the oil bath before sunrise is the bigger part. Telugu homes often do both."
+      }
+    ],
+    "puja": "",
+    "article": ""
+  },
+  {
+    "id": "deepavali",
+    "slug": "deepavali",
+    "name": "Deepavali",
+    "also": "Diwali",
+    "search": "diwali deepawali dipavali deepavali amavasya lakshmi puja festival of lights crackers dibbu dibbu",
+    "title": "Deepavali {year}: date, Lakshmi puja and lamp safety",
+    "description": "Deepavali {year} is on {date}. Lakshmi puja after sunset, rows of lamps, the dibbu dibbu song, and how to keep children safe.",
+    "card": "Rows of lamps, Lakshmi puja after sunset, sweets for neighbours and care with crackers.",
+    "intro": "When the new moon night of Ashwayujam comes, Telugu homes light rows of small lamps. Lakshmi is worshipped after sunset, sweets go from door to door, and children wait for their sparklers.",
+    "when": "Deepavali is on Ashwayujam Amavasya, the new moon. Amavasya must be there after sunset, the time for lamps and Lakshmi puja. If two evenings have it, the longer one is kept. In such years some states may keep different days.",
+    "meaning": [
+      "The word means a row of lamps. Telugu families remember the end of Narakasura, and say that Lakshmi walks through the streets this night and enters homes that are clean and lit. In the north, the same lamps are for Rama, who came back to Ayodhya.",
+      "Shopkeepers close the old account book and open a new one. Some families also do Kedareswara Vratam in the evening, a puja for Shiva and Gauri with a thread of 21 strands."
+    ],
+    "day": [
+      {
+        "title": "Fill the lamps before sunset",
+        "text": "Soak new clay lamps in water for a few hours and dry them, so that they use less oil. Draw a muggu, hang marigold at the door and set the wicks before it gets dark."
+      },
+      {
+        "title": "Light the lamps",
+        "text": "Light the first lamp in the puja place then light the others with a small wick. Put them at the door, near the tulasi plant, in the kitchen and on the balcony floor. One grown-up stays with them till they go out."
+      },
+      {
+        "title": "Sing dibbu dibbu Deepavali",
+        "text": "In coastal Andhra, children hold a gogu stick with a burning cloth wick. They tap it on the ground at the door and sing this song. Then they wash their feet, come in and eat a sweet. Stand beside them all the time."
+      },
+      {
+        "title": "Lakshmi puja after sunset",
+        "text": "Place Lakshmi and Ganesha on a red cloth. Offer flowers, kumkum, coins and sweets, and read Lakshmi's 108 names. If you run a business, keep the account book or the laptop there too. After harathi, visit the neighbours with sweets."
+      },
+      {
+        "title": "Crackers, with rules",
+        "text": "Buy only what your state allows, and stop at the hour it has fixed. Wear cotton clothes and shoes. Light one at a time, at arm's length, in open ground. Never go back to one that did not burst. Children light them only with a grown-up."
+      }
+    ],
+    "ready": [
+      "Clay lamps, twenty to fifty",
+      "Sesame oil, one litre, and cotton wicks",
+      "Pictures of Lakshmi and Ganesha",
+      "Marigold, other flowers and mango leaves",
+      "Kumkum, akshata, coins and camphor",
+      "Sweets in small boxes for the neighbours",
+      "Gogu sticks and old cotton cloth, if you do dibbu dibbu",
+      "Water in one bucket and sand in another",
+      "Safety glasses for the children",
+      "First aid box, and the number of an eye hospital"
+    ],
+    "food": [
+      {
+        "name": "Mysore pak",
+        "text": "Gram flour, sugar and ghee. One person has to stir it without stopping."
+      },
+      {
+        "name": "Ribbon pakodi",
+        "text": "Flat, crisp strips of rice and gram flour. One batch lasts two weeks in a tin."
+      }
+    ],
+    "flat": "No crackers on a balcony, in a corridor or in the basement. Go to the open place that the association has marked. Shut your windows before the noise starts, as rockets can enter flats. Keep pets in an inner room with water and a person they know. Old people, babies and anyone with asthma should stay away from the smoke. Near a curtain or a smoke alarm, use electric lamps.",
+    "faq": [
+      {
+        "q": "What should we do for a burn or an eye injury?",
+        "a": "Keep a burn under cool running water for twenty minutes. Do not put ice, toothpaste or oil on it. If something hits the eye, do not rub it or press it. Cover it lightly and go to an eye hospital at once, even at night."
+      },
+      {
+        "q": "What is the best time for Lakshmi puja?",
+        "a": "After sunset, while Amavasya is still there. This page gives the time. It also gives Vrishabha lagnam, an evening time many people like, because they say Lakshmi then stays in the house. If you reach home late, do it then."
+      },
+      {
+        "q": "Can we keep Deepavali without crackers?",
+        "a": "Yes. The lamps, the puja, new clothes and sweets are the old parts of the day. Many families now light a few sparklers or none at all, for the sake of clean air, babies and animals."
+      }
+    ],
+    "puja": "kedareswara-vratam",
+    "article": ""
+  },
+  {
+    "id": "nagula-chavithi",
+    "slug": "nagula-chavithi",
+    "name": "Nagula Chavithi",
+    "also": "Naga puja in Karthikam",
+    "search": "nagula chaviti nagula chavithi putta puja nagula chaturthi karthika naga puja ant hill chimmili",
+    "title": "Nagula Chavithi {year}: date and a safe puja",
+    "description": "Nagula Chavithi {year} is on {date}. The puja at an ant hill or at home, chimmili and chalimidi, and why snakes need no milk.",
+    "card": "A few days after Deepavali. Naga puja at an ant hill or at home, with a prayer for children.",
+    "intro": "A few days after Deepavali, Andhra families go to a putta, an ant hill, or to a Naga stone with milk and uncooked sweets. They ask the Naga gods to look after their children. Many mothers fast until the puja is over.",
+    "when": "The day is Karthikam Shukla Chavithi, the fourth day of the bright half of Karthikam. Chavithi must be there at midday, and if two days have it, the later one is kept. Many Telangana families do their Naga puja earlier, on Naga Panchami in Shravanam.",
+    "meaning": [
+      "There is an old Telugu prayer for the ant hill. It tells the Naga: if I step on your hood by mistake, do not think I am an enemy. Farmers walked barefoot in the fields before sunrise, so they had a good reason to say it.",
+      "Families connect the Nagas with children, and with healthy ears and skin. After the puja people put a little mud from the ant hill on the ears. Take it as a blessing. For pain in the ear, go to a doctor."
+    ],
+    "day": [
+      {
+        "title": "Cook on the evening before",
+        "text": "In many homes the stove is not lit till the puja is over. So the day's food is cooked on the evening before and kept in the fridge. Soak rice for chalimidi and moong dal for vadapappu at night."
+      },
+      {
+        "title": "Go to a temple putta",
+        "text": "Choose a temple that has an ant hill or Naga stones. The puja time is around midday, but many people go early, before office. Wear shoes and look where you put your hands. Nobody should dig the hill, break it or push a stick into a hole."
+      },
+      {
+        "title": "Give a spoon of milk",
+        "text": "Place turmeric, kumkum and flowers at the side. Pour one or two spoons of milk on the Naga stone or at the foot of the hill, and not into the holes. Whole packets of milk kill the creatures that live inside."
+      },
+      {
+        "title": "Or do the puja at home",
+        "text": "Draw a Naga with turmeric on a plank, or use a small silver or brass image. Do the same puja with water, a little milk, flowers and the sweets. Say the name of each child in the family."
+      },
+      {
+        "title": "End the fast after the puja",
+        "text": "Take the prasadam first, and then the food from last evening. In some homes the stove is lit only for dinner. Ask your elders how long your family waits, because each house has its own rule for this day."
+      }
+    ],
+    "ready": [
+      "Cow's milk, half a glass",
+      "Turmeric, kumkum and akshata",
+      "Flowers",
+      "Sesame, 100 grams, and jaggery for chimmili",
+      "Rice, one cup, soaked for chalimidi",
+      "Moong dal, half a cup, soaked at night",
+      "Bananas and a coconut",
+      "Small lamp, incense and matches",
+      "Naga image or a plank, for the puja at home"
+    ],
+    "food": [
+      {
+        "name": "Chimmili",
+        "text": "Sesame and jaggery pounded together and rolled into balls, with no cooking at all."
+      },
+      {
+        "name": "Chalimidi",
+        "text": "Soaked rice, dried on a cloth, ground fine and kneaded with jaggery."
+      }
+    ],
+    "flat": "Temples with an ant hill are crowded before office hours, so go at sunrise or do the puja at home. Do not pour milk near a hole in the garden. It brings ants and rats, and the snakes come after the rats. Wash your hands well after touching the mud, and do not let toddlers taste it. If a snake comes into the parking area, keep away and call a snake rescue team.",
+    "faq": [
+      {
+        "q": "Who fasts on Nagula Chavithi?",
+        "a": "Usually the mother, and in some homes both parents. They take milk and fruit and eat after the puja. If you are pregnant or feeding a baby, do not stay hungry. Say the prayer and eat on time."
+      },
+      {
+        "q": "What is not done on this day?",
+        "a": "In many homes nobody digs the soil, cuts vegetables with a knife or fries food. They do not want to hurt any creature under the ground. City families usually skip the frying and do no work in the garden."
+      },
+      {
+        "q": "Does the snake drink the milk we pour?",
+        "a": "No. Snakes do not live on milk and cannot digest it. The offering is for the Naga god, so one spoon on a stone is enough. Do not pay anyone who brings a snake in a basket. Keeping one is against the law."
+      }
+    ],
+    "puja": "",
+    "article": "karthika-masam-at-home"
+  },
+  {
+    "id": "karthika-purnima",
+    "slug": "karthika-pournami",
+    "name": "Karthika Pournami",
+    "also": "Tripura Pournami",
+    "search": "kartika purnima karthika purnima kartik poornima 365 vattulu wicks jwala toranam karthika deepam",
+    "title": "Karthika Pournami {year}: date, 365 wicks and lamps",
+    "description": "Karthika Pournami {year} is on {date}. The early bath, how to light 365 wicks safely, the fast, and lamps for those in a flat.",
+    "card": "The full moon of Karthikam. An early bath, 365 wicks for Shiva and lamps on water.",
+    "intro": "People who miss all the other days of Karthika Masam still try to keep this full moon. They bathe before sunrise, fast, and light lamps in a Shiva temple at dusk. A bundle of 365 wicks is lit at one time, one wick for each day of the year.",
+    "when": "Karthika Pournami, called Kartik Purnima in the north, is the day of Karthikam with Pournami (full moon) at sunrise. The lamps are lit that evening. If Pournami is over before the evening, some temples light their big lamps one evening earlier, so ask your temple.",
+    "meaning": [
+      "Karthikam belongs to both Shiva and Vishnu. One story says that Shiva burnt the three flying cities of the Tripura demons with one arrow on this day, and the gods lit lamps. So the day is also called Tripura Pournami.",
+      "The 365 wicks have a simple reason. Nobody can light a lamp in a temple on every evening of the year. So people light a whole year of lamps together, and ask God to count them."
+    ],
+    "day": [
+      {
+        "title": "Bathe while it is dark",
+        "text": "A bucket of water at home is fine. Say the names of the rivers, such as Ganga and Godavari, as you pour. Then light a lamp near the tulasi plant, with a usiri (amla) fruit or a small branch beside it."
+      },
+      {
+        "title": "Fast in the way you can",
+        "text": "Some take only water or milk, and some eat fruit. Children, elders and people on medicine should eat. Many families do Satyanarayana Vratam, or Shiva abhishekam (bathing the lingam) with water, milk and bilva leaves."
+      },
+      {
+        "title": "Soak the wicks in ghee",
+        "text": "Buy the bundle of 365 wicks a few days early. Leave it in ghee from the morning, so that it is wet to the centre by evening. A dry bundle only smokes. Carry it to the temple in a steel box with a lid."
+      },
+      {
+        "title": "Light them at dusk",
+        "text": "Put the bundle in a wide clay or steel bowl in the temple yard. Tie back your hair and dupatta, light it and step away, because the flame can be knee high. Stay near until it goes out."
+      },
+      {
+        "title": "Eat after you see the Moon",
+        "text": "Come home, look at the full moon and end the fast. Many people begin with chalimidi, vadapappu or a little sweet rice, and then have dinner. Keep one lamp at the front door till you finish."
+      }
+    ],
+    "ready": [
+      "One bundle of 365 wicks",
+      "Cow ghee, about 150 ml",
+      "Wide clay or steel bowl",
+      "Clay lamps, five or more, with oil",
+      "Usiri fruits, two or three",
+      "Tulasi and bilva leaves",
+      "Milk and water for abhishekam",
+      "Leaf cups to float lamps",
+      "Matches, torch and a lid for the bowl"
+    ],
+    "food": [
+      {
+        "name": "Usirikaya pulihora",
+        "text": "Rice with grated amla, mustard and green chillies. Amla is in season now."
+      },
+      {
+        "name": "Chalimidi and vadapappu",
+        "text": "Rice flour with jaggery, and soaked moong dal. Both are light on an empty stomach."
+      }
+    ],
+    "flat": "Do not light the 365 wicks in a hall, on a balcony or under any roof. If you cannot reach a temple, ask the association for an open cement floor and do it with two or three other families. To float lamps at home, use a tub of water and small lamps in leaf cups. If you go to a river, stay on the dry steps. Put out every lamp before you sleep.",
+    "faq": [
+      {
+        "q": "Can the 365 wicks be lit on another day?",
+        "a": "Yes. People also light them on Ksheerabdi Dwadashi, on an Ekadashi or on any other evening of Karthika Masam. The full moon is only the most common day. If you are ill or travelling, a relative can light them for you."
+      },
+      {
+        "q": "What is Jwala Toranam?",
+        "a": "On this night some Shiva temples hang a rope of dry grass between two posts and light it. The idols of Shiva and Parvati are carried under the fire, and people walk below it after them. With small children, stand far away, because burning grass falls."
+      },
+      {
+        "q": "When do we end the Karthika Pournami fast?",
+        "a": "After the lamps are lit and you have seen the Moon. Take prasadam and water first, and then a normal dinner without onion, garlic or meat. If you feel weak in the afternoon, drink milk. That is allowed."
+      }
+    ],
+    "puja": "deepa-danam",
+    "article": "karthika-masam-at-home"
+  }
+]

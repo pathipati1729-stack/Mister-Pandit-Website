@@ -1,0 +1,515 @@
+{
+  "about": {
+    "title": "About Mister Pandit",
+    "pageTitle": "About us",
+    "description": "What Mister Pandit does, how we write our guides, and how the Panchangam and Kundali are worked out.",
+    "lede": "We help Telugu families plan a puja without running from person to person.",
+    "sections": [
+      {
+        "title": "Why we are building this",
+        "text": [
+          "Many families now live far from the pandit who did the pujas in their village. They ask a neighbour, call three numbers, and still do not know what to buy or how long it will take.",
+          "We want one place for all of it: read about the puja, find a good day and get the samagri list. Soon you can also ask here for a pandit who knows your customs."
+        ]
+      },
+      {
+        "title": "How we write the guides",
+        "text": [
+          "We write in simple words. We say what happens, in what order, and why. When customs are different, we say that too.",
+          "Our guides show the usual Telugu way. For your own puja, your elders and your family pandit decide."
+        ]
+      },
+      {
+        "title": "How the Panchangam and Kundali work",
+        "text": [
+          "Every time you open the Panchangam, your own phone works out where the Sun and the Moon are. It counts the rashis by Lahiri ayanamsa, the usual way in India, and uses the sunrise of your own town.",
+          "We checked these positions against the Swiss Ephemeris, which astrologers around the world trust. The page How we calculate lists the rules we follow."
+        ]
+      }
+    ],
+    "promiseTitle": "Our promises",
+    "promises": [
+      "We show the full cost before you say yes.",
+      "We never use fear to sell a remedy or a puja.",
+      "We do not sell your details to anyone.",
+      "We say clearly when something is not ready.",
+      "We do not show made-up reviews or ratings."
+    ],
+    "links": [
+      [
+        "How to do puja at home",
+        "/guides/how-to-do-puja-at-home"
+      ],
+      [
+        "See our services",
+        "/services"
+      ],
+      [
+        "For pandits",
+        "/for-pandits"
+      ]
+    ]
+  },
+  "forPandits": {
+    "title": "For pandits: your work, your days, your dakshina",
+    "name": "For pandits",
+    "description": "Joining Mister Pandit as a pandit opens soon. You set your own days, your pujas and your dakshina. See how joining will work and what to keep ready.",
+    "lede": "Families are looking for a pandit they can trust. We are building an app that helps them find you.",
+    "status": "The pandit app is being tested now. When joining opens, this page will show how to get the app.",
+    "youTitle": "You decide",
+    "you": [
+      [
+        "The pujas you do",
+        "Choose only the pujas you know well. You can add more later."
+      ],
+      [
+        "The days you work",
+        "Mark the days and hours when you are free. Block the days when you are not."
+      ],
+      [
+        "How far you travel",
+        "Set the distance you are ready to go from home."
+      ],
+      [
+        "Your dakshina",
+        "You set the amount for each puja. The family sees it before booking."
+      ],
+      [
+        "Your languages",
+        "Telugu, Hindi, Kannada, Tamil, English. Families choose a pandit who speaks their language."
+      ]
+    ],
+    "stepsTitle": "How joining will work",
+    "steps": [
+      {
+        "title": "Sign in with your phone number",
+        "text": "You get a code by SMS. There is no password to remember."
+      },
+      {
+        "title": "Tell us about your work",
+        "text": "Your name, your sampradayam, your years of practice and the pujas you do."
+      },
+      {
+        "title": "Show who you are",
+        "text": "We check your Aadhaar through DigiLocker, the government service."
+      },
+      {
+        "title": "Talk to us once",
+        "text": "A short call, so that we know you and you know us."
+      },
+      {
+        "title": "Start taking requests",
+        "text": "You see the puja, the place and the time first. Then you say yes or no."
+      }
+    ],
+    "readyTitle": "Keep these ready",
+    "ready": [
+      "A phone number that is linked to your Aadhaar",
+      "A clear photo of yourself",
+      "Names of the pujas you do most often",
+      "The usual time and dakshina for each puja",
+      "Your bank or UPI details, for later"
+    ],
+    "faq": [
+      {
+        "q": "Is there a joining fee?",
+        "a": "No. Please do not pay anyone who asks for money to join in our name."
+      },
+      {
+        "q": "I already have my own families. Can I still join?",
+        "a": "Yes. Go on doing pujas for them. Use the app only on the days when you are free."
+      },
+      {
+        "q": "Can I say no to a request?",
+        "a": "Yes. You are never forced to take a puja."
+      },
+      {
+        "q": "I am not used to apps. Can someone at home help me?",
+        "a": "Yes. The app is in Telugu, Hindi and English. A son, daughter or student can sit with you the first time."
+      }
+    ]
+  },
+  "app": {
+    "title": "The Mister Pandit app",
+    "pageTitle": "Our app for families and pandits",
+    "description": "The Mister Pandit apps for families and pandits are being tested. See what they will do, and how to keep this website on your phone until then.",
+    "lede": "One app for families and one for pandits. Both are being tested. They are not in the Play Store or the App Store yet.",
+    "warning": "If you see a Mister Pandit app in a store before we announce it here, it is not ours. Please do not install it.",
+    "willTitle": "What the family app will do",
+    "will": [
+      [
+        "Book a pandit",
+        "See the pandit, the time and the full cost before you confirm."
+      ],
+      [
+        "Keep your booking in one place",
+        "The puja, the pandit, the time and the address, all on one screen."
+      ],
+      [
+        "Get the samagri list",
+        "One list that shows what the pandit brings and what you buy."
+      ],
+      [
+        "Remember dates",
+        "Birthdays, tithis and festivals for your whole family."
+      ],
+      [
+        "Read your Kundali",
+        "Your saved chart, with today's dasha and where the grahas are now."
+      ]
+    ],
+    "homeTitle": "Until then, keep this website on your phone",
+    "homeText": "It opens like an app. It takes ten seconds and uses almost no space.",
+    "home": [
+      [
+        "On an Android phone",
+        [
+          "Open misterpandit.com in Chrome.",
+          "Tap the three dots at the top.",
+          "Tap Add to Home screen."
+        ]
+      ],
+      [
+        "On an iPhone",
+        [
+          "Open misterpandit.com in Safari.",
+          "Tap the Share button, the square with an arrow.",
+          "Tap Add to Home Screen."
+        ]
+      ]
+    ],
+    "links": [
+      [
+        "See all features",
+        "/features"
+      ],
+      [
+        "For pandits",
+        "/for-pandits"
+      ]
+    ]
+  },
+  "astrologer": {
+    "name": "Talk to an astrologer",
+    "title": "Talk to an astrologer by phone or video",
+    "card": "This opens after we have met and checked the astrologers.",
+    "description": "Talk to a Telugu astrologer about your Kundali, marriage or muhurtham. This service opens soon. See how it will work and what to keep ready.",
+    "lede": "Some questions need a person. You will be able to choose an astrologer, pick a time and talk on the phone or by video.",
+    "today": "This is not open yet. You can make your Kundali today and keep it ready for the call.",
+    "stepsTitle": "How it will work",
+    "steps": [
+      {
+        "title": "Make your Kundali",
+        "text": "Use the free Kundali here. Check the birth time with your parents."
+      },
+      {
+        "title": "Choose the astrologer",
+        "text": "See their language, their experience and their fee."
+      },
+      {
+        "title": "Pick a time",
+        "text": "Choose 15, 30 or 45 minutes."
+      },
+      {
+        "title": "Talk",
+        "text": "The astrologer has your chart open. Ask your questions one by one."
+      },
+      {
+        "title": "Get a short note",
+        "text": "You get the main points in writing, so you do not forget."
+      }
+    ],
+    "goodTitle": "Good questions to ask",
+    "good": [
+      "Which dasha am I in, and what does it usually bring?",
+      "Is this a good year to look at marriage proposals?",
+      "Two dates suit us for Gruhapravesam. Which one is better?",
+      "Our matching score is low. What should we look at?"
+    ],
+    "neverTitle": "What our astrologers will not do",
+    "never": [
+      "Frighten you",
+      "Push you to buy a stone or a costly puja",
+      "Tell you when someone will die",
+      "Tell you to stop a doctor's medicine"
+    ]
+  },
+  "contact": {
+    "title": "Contact us",
+    "description": "Questions about a puja, a correction or a request. Our message box opens soon. Until then, our guides and answers can help you.",
+    "lede": "For a question, a mistake you found, or a puja you want us to add.",
+    "closedTitle": "Our message box opens soon",
+    "closed": "We are setting it up now. Until then, these pages answer most questions.",
+    "formTitle": "Send a message",
+    "name": "Your name",
+    "reach": "Phone number or email",
+    "reachHint": "We use this only to answer you.",
+    "about": "What is it about?",
+    "topics": [
+      "A puja",
+      "Panchangam or Kundali",
+      "I am a pandit",
+      "I found a mistake",
+      "Something else"
+    ],
+    "message": "Your message",
+    "send": "Send message",
+    "sent": "Thank you. Your message has reached us.",
+    "failed": "Your message was not sent. Please check your internet and try again.",
+    "links": [
+      [
+        "Questions and answers",
+        "/ask"
+      ],
+      [
+        "Find a puja",
+        "/pujas"
+      ],
+      [
+        "For pandits",
+        "/for-pandits"
+      ],
+      [
+        "The app",
+        "/app"
+      ]
+    ]
+  },
+  "missing": {
+    "title": "This page is not here",
+    "text": "The address may be old, or it may have a small spelling mistake.",
+    "links": [
+      [
+        "Find a puja",
+        "/pujas"
+      ],
+      [
+        "Today's Panchangam",
+        "/panchangam"
+      ],
+      [
+        "Free Kundali",
+        "/kundali"
+      ],
+      [
+        "Home page",
+        "/"
+      ]
+    ]
+  },
+  "legal": {
+    "updated": "Last changed on 26 December 2026",
+    "contents": "On this page",
+    "privacy": {
+      "title": "Privacy",
+      "description": "What misterpandit.com stores, what it does not store, and what stays on your phone.",
+      "short": "In short: your birth details stay on your phone. We do not use advertising trackers. We do not sell your details.",
+      "sections": [
+        {
+          "title": "What stays on your phone",
+          "text": [
+            "The Panchangam, Kundali, matching, muhurtham and reminders are worked out by your own browser. The names, birth dates, birth times and places you type there are not sent to us.",
+            "Your browser keeps a few things so that you do not have to type them again. These are your town, your language, your chart style, the samagri you ticked, your puja plan, your reminders and your japa count. The muhurtham finder keeps the birth star and the rashi you chose. Your last Kundali is kept only if you choose to save it. You can remove all of this by clearing the data for this site in your browser settings."
+          ]
+        },
+        {
+          "title": "What we get when you visit",
+          "text": [
+            "This website is kept on the computers of a company called Cloudflare. Cloudflare sees which page you open, your IP address (the number of your internet connection), the kind of browser you use and the time. It uses this to send the page to you and to stop attacks.",
+            "We do not use Google Analytics, advertising cookies or tracking pixels."
+          ]
+        },
+        {
+          "title": "What you send us",
+          "text": [
+            "When our message box and booking requests open, we will receive only what you type in the form. That means your name, your phone number or email, your area, the puja, the date and your note. We will use it to answer you and to arrange the puja.",
+            "To stop misuse, the form also makes a short code from your IP address. We delete the code when the next request comes in after one hour.",
+            "We will share your name, phone number and address with the pandit only after you confirm the booking."
+          ]
+        },
+        {
+          "title": "How long we keep it",
+          "text": [
+            "After 12 months, we delete messages and requests that did not become a booking. We keep booking records for as long as Indian tax law asks us to."
+          ]
+        },
+        {
+          "title": "Children",
+          "text": [
+            "Parents may enter a child's birth details to see a Kundali. These stay on the phone. We do not knowingly collect details from anyone below 18."
+          ]
+        },
+        {
+          "title": "Your choices",
+          "text": [
+            "You can ask us what details we have about you, ask us to correct them, or ask us to delete them. Use the contact page. We will answer within 30 days."
+          ]
+        },
+        {
+          "title": "The apps",
+          "text": [
+            "The Mister Pandit apps have their own privacy notice, shown inside the app."
+          ]
+        },
+        {
+          "title": "Changes",
+          "text": [
+            "If we change how we use your details, we will change this page and the date at the top."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "title": "Terms of use",
+      "description": "The simple rules for using misterpandit.com: what our guides, Panchangam and Kundali are for, and what to check with your pandit.",
+      "short": "In short: use the site freely for your family. Treat the astrology as guidance. Check important dates with your pandit.",
+      "sections": [
+        {
+          "title": "Using this website",
+          "text": [
+            "You may read, print and share the pages for your own use. Please do not copy the site or its pictures for another business."
+          ]
+        },
+        {
+          "title": "What the guides are",
+          "text": [
+            "The puja guides describe common Telugu customs. They do not cover every family's way. For your own puja, follow your pandit and your elders."
+          ]
+        },
+        {
+          "title": "What the astrology is",
+          "text": [
+            "The Kundali, matching, rashifal, muhurtham and Panchangam are based on tradition. They are not a promise about the future. They are not medical, legal or money advice. Please do not decide a marriage, a treatment or a job only from this website."
+          ]
+        },
+        {
+          "title": "How exact it is",
+          "text": [
+            "We test our calculations with care, but mistakes can happen. Printed Panchangams use different rules and can show other times. Confirm an important muhurtham with your pandit."
+          ]
+        },
+        {
+          "title": "Safety",
+          "text": [
+            "Never leave a lamp or a homam fire alone. Keep children, loose clothes and curtains away from fire. Keep a window open for fresh air. Ask your building before a homam."
+          ]
+        },
+        {
+          "title": "Bookings",
+          "text": [
+            "This website does not take bookings or payments today. When bookings open, you will see the full terms, the cost and the cancellation rule before you pay."
+          ]
+        },
+        {
+          "title": "Links to other websites",
+          "text": [
+            "Some pages link to other websites. We do not control them."
+          ]
+        },
+        {
+          "title": "Law",
+          "text": [
+            "These terms follow the laws of India."
+          ]
+        }
+      ]
+    },
+    "shipping": {
+      "title": "Shipping",
+      "description": "Mister Pandit does not sell or ship products today. Read what will change when samagri kits and prasadam open.",
+      "short": "In short: we do not sell or send any product today.",
+      "sections": [
+        {
+          "title": "Today",
+          "text": [
+            "You cannot buy anything on this website now. If someone asks you to pay for a product in our name, please do not pay."
+          ]
+        },
+        {
+          "title": "Samagri kits and prasadam, later",
+          "text": [
+            "When we start sending samagri kits or temple prasadam, this page will say where we deliver, how long it takes and what it costs. It will also say what to do if a packet is late or damaged. You will see all of this before you pay."
+          ]
+        },
+        {
+          "title": "Kundali and reports",
+          "text": [
+            "The free Kundali opens on your screen at once. There is nothing to ship. Paid PDF reports, when they open, will come by download or email."
+          ]
+        }
+      ]
+    },
+    "cancellation": {
+      "title": "Cancellation and refund",
+      "description": "Mister Pandit does not take payments today. Read how cancellation and refunds will work when bookings open.",
+      "short": "In short: we take no payment today, so there is nothing to cancel or refund.",
+      "sections": [
+        {
+          "title": "Today",
+          "text": [
+            "The website does not take bookings or money now. The planner on this site only makes a list for you."
+          ]
+        },
+        {
+          "title": "When bookings open",
+          "text": [
+            "Before you pay, you will see the rule for that puja: the last day to cancel, how much money you get back and when. We will write the same rule here."
+          ]
+        },
+        {
+          "title": "If the pandit cannot come",
+          "text": [
+            "We will look for another pandit for the same muhurtham. If we cannot find one, you will get your full money back."
+          ]
+        },
+        {
+          "title": "If there is a death or an emergency at home",
+          "text": [
+            "Tell us. We will move the date or help you cancel. Families should not worry about money on such a day."
+          ]
+        }
+      ]
+    }
+  },
+  "method": {
+    "title": "How we calculate",
+    "pageTitle": "How we work out the Panchangam and Kundali",
+    "description": "The rules behind our Panchangam, Kundali and matching: zodiac, sunrise, months, houses and dasha, and how we checked them.",
+    "lede": "Panchangams differ because they follow different rules. These are the rules we follow.",
+    "items": [
+      [
+        "Zodiac",
+        "The rashis are measured from the fixed stars (sidereal), with Lahiri (Chitrapaksha) ayanamsa."
+      ],
+      [
+        "Sunrise",
+        "The moment the top edge of the Sun is seen on a flat horizon, for the town you choose."
+      ],
+      [
+        "Months",
+        "Amanta months: each month ends on Amavasya, as in Telugu Panchangams. The new year starts at Ugadi."
+      ],
+      [
+        "Houses",
+        "Each house is one full rashi, counted from the lagna (whole sign houses)."
+      ],
+      [
+        "Rahu and Ketu",
+        "We use their average position (mean nodes)."
+      ],
+      [
+        "Dasha",
+        "Vimshottari, the cycle of 120 years, with a year of 365.25 days."
+      ],
+      [
+        "Matching",
+        "Ashtakoota: eight parts with 36 points in all, and a Manglik check."
+      ]
+    ],
+    "checkTitle": "How we checked",
+    "check": "We compared 400 random dates between 1900 and 2100 with the Swiss Ephemeris. The Moon was never more than 0.02 degrees away. The Moon moves that far in about two minutes, so our tithi times can differ from other software by about two minutes.",
+    "differTitle": "If your family Panchangam says something else",
+    "differ": "Follow your family Panchangam and your pandit. Small differences are normal, because each printed Panchangam is made for one town and one set of rules.",
+    "towns": "The list of towns comes from GeoNames (CC BY 4.0) and was shortened."
+  }
+}

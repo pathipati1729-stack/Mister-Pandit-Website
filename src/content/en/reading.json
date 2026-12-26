@@ -1,0 +1,66 @@
+{
+  "guides": {
+    "title": "Guides",
+    "pageTitle": "Puja guides and articles in simple words",
+    "description": "Plain articles on planning a puja, samagri, homam at home, Panchangam, festivals and Kundali matching.",
+    "lede": "Read one before your next puja. Each takes about four minutes.",
+    "bigTitle": "How to do puja at home",
+    "bigText": "From lighting the lamp to the last aarti. Start with the five-step puja if you are new.",
+    "bigLink": "Open the guide",
+    "topics": {
+      "planning": "Planning a puja",
+      "home-puja": "Puja at home",
+      "festivals": "Festivals",
+      "astrology": "Panchangam and Kundali",
+      "remembrance": "Remembrance"
+    },
+    "next": "Read next",
+    "pujas": "Pujas in this article"
+  },
+  "features": {
+    "pageTitle": "{name}: when and how to use it",
+    "title": "All features",
+    "description": "All the features of Mister Pandit in one list: what works now on this website and what is coming soon.",
+    "lede": "Open the one you need. The label tells you if it is ready now or coming soon.",
+    "groups": {
+      "devotion": "For every day at home",
+      "astrology": "Panchangam and Kundali",
+      "booking": "Booking",
+      "guidance": "Learning and asking"
+    },
+    "when": "When it helps",
+    "how": "How to use it",
+    "howSoon": "How it will work",
+    "get": "What you get",
+    "open": "Open it now",
+    "soonNote": "We are still working on this one.",
+    "related": "Goes well with"
+  },
+  "ask": {
+    "title": "Ask Mister Pandit",
+    "pageTitle": "Puja questions and answers for Telugu families",
+    "description": "Short answers to the questions families ask about pujas, samagri, muhurtham, homam, naming days, weddings and Kundali.",
+    "lede": "Type a few words. We look through our written answers and show the closest ones.",
+    "label": "Your question",
+    "placeholder": "For example: homam in a flat",
+    "button": "Find answers",
+    "best": "Closest answers",
+    "none": "We do not have an answer for that yet. Try one or two simple words, or look through the list below.",
+    "all": "All questions",
+    "chat": "A chat that answers in Telugu, Hindi and English is coming later.",
+    "topics": {
+      "booking": "Booking a pandit",
+      "at-home": "Puja at home",
+      "samagri": "Samagri",
+      "muhurtham": "Muhurtham",
+      "homam": "Homam",
+      "baby": "Babies and children",
+      "marriage": "Marriage",
+      "new-home": "New home",
+      "remembrance": "Remembrance",
+      "panchangam": "Panchangam",
+      "kundali": "Kundali",
+      "website": "This website"
+    }
+  }
+}
