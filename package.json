@@ -1,0 +1,13 @@
+{
+  "name": "mister-pandit-website",
+  "private": true,
+  "type": "module",
+  "description": "misterpandit.com: static site generator, astrology tools and request form",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node tools/dev-server.mjs",
+    "test": "node --test \"tests/**/*.test.js\"",
+    "check": "node tools/check-site.mjs && node tools/check-words.mjs"
+  },
+  "engines": { "node": ">=22" }
+}
