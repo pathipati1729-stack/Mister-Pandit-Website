@@ -1,0 +1,7 @@
+# The same line ends everywhere, so that a build gives the same file names on every computer.
+* text=auto eol=lf
+*.webp binary
+*.jpg binary
+*.png binary
+*.ico binary
+*.woff2 binary
