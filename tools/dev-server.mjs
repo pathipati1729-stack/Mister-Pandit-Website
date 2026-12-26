@@ -1,6 +1,6 @@
 /**
  * Shows dist/ the way Cloudflare Pages does: addresses without .html, _headers, _redirects,
- * 404.html and the /api functions.
+ * 404.html and the functions.
  *   node tools/dev-server.mjs [port]            requests are closed (no database)
  *   node tools/dev-server.mjs [port] --open     requests go into a small in-memory database
  */
@@ -55,6 +55,13 @@ createServer(async (req, res) => {
     const request = new Request(`http://localhost:${port}${path}${search}`, { method: req.method, headers: { ...req.headers, "CF-Connecting-IP": "127.0.0.1" }, body: ["GET", "HEAD"].includes(req.method) ? undefined : Buffer.concat(chunks) });
     const handler = mod[`onRequest${req.method[0]}${req.method.slice(1).toLowerCase()}`] ?? mod.onRequest;
     const answer = handler ? await handler({ request, env: open ? { DB: db } : {} }) : new Response(null, { status: 405 });
+    res.writeHead(answer.status, Object.fromEntries(answer.headers)).end(Buffer.from(await answer.arrayBuffer()));
+    return;
+  }
+  if (path.startsWith("/a/") && !path.startsWith(`/a/${JSON.parse(readFileSync(join(dist, "version.json"), "utf8")).version}/`)) {
+    const { onRequestGet } = await import("../functions/a/[[path]].js");
+    const ASSETS = { fetch: async (url) => { const p = join(dist, decodeURIComponent(new URL(url).pathname)); return p.startsWith(dist) && file(p) ? new Response(readFileSync(p), { headers: { "Content-Type": TYPES[extname(p)] ?? "application/octet-stream" } }) : new Response(null, { status: 404 }); } };
+    const answer = await onRequestGet({ request: new Request(`http://localhost:${port}${path}`), params: { path: path.slice(3).split("/") }, env: { ASSETS } });
     res.writeHead(answer.status, Object.fromEntries(answer.headers)).end(Buffer.from(await answer.arrayBuffer()));
     return;
   }

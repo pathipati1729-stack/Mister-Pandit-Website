@@ -9,7 +9,7 @@ src/scripts  (browser code and calculation engines)    >  node build.mjs  >  dis
 src/styles   (CSS)                                    /
 src/images   (photographs)                           /
 src/art      (cut-out pictures for scripts)         /
-functions/   (one small server function for requests) ------------------------------------^
+functions/   (requests, and files of older versions) -------------------------------------^
 ```
 
 The way of one visit:
@@ -114,6 +114,7 @@ Every page is measured at 320, 360, 390, 768 and 1024 pixels: nothing may scroll
 | a script fails or is blocked | text, dates, lists and links are already in the page |
 | the database is not connected | the request form says "Opens soon" and sends nothing |
 | many people come at once, for example on Ugadi | they get finished files from Cloudflare; the calculations run on their own phones |
+| a page of an older version is still open, or a release is only half way round the world | `functions/a` gives the same file from the version that is live; normal requests never touch it (`dist/_routes.json`) |
 | a release has a fault | Cloudflare Pages keeps every older release and can bring it back with one click |
 | a second language comes | a new folder in `src/content`, one more entry in `locales` in `src/site.config.mjs` |
 

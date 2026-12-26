@@ -127,6 +127,9 @@ write("robots.txt", robots(config));
 write("site.webmanifest", manifest(config));
 write("_headers", headers());
 write("_redirects", redirects(config));
+/* Files of the live version come straight from the file server. Only other versions go to functions/a. */
+write("version.json", JSON.stringify({ version }));
+write("_routes.json", JSON.stringify({ version: 1, include: ["/api/*", "/a/*"], exclude: [`${base}/*`] }));
 
 const size = walk(dist).reduce((n, f) => n + statSync(f).size, 0);
 console.log(`${written.length} pages, ${Object.keys(images).length} photographs, ${(size / 1048576).toFixed(1)} MB, version ${version}, ${Date.now() - started} ms -> dist/`);
