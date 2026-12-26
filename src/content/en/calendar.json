@@ -1,0 +1,231 @@
+{
+  "wall": {
+    "yearTitle": "Telugu Calendar {year} with festivals, month by month",
+    "yearDescription": "Telugu calendar {year}: all 12 months with festivals, Ekadashi, Pournami and Amavasya dates, tithi and nakshatram for every day. Free to read and print.",
+    "yearName": "Telugu calendar {year}",
+    "yearLede": "Twelve months on one page. Open a month to see the tithi, the nakshatram and the festivals of each day.",
+    "yearSamvatsaram": "Until {before} the year is {old}. From Ugadi, {ugadi}, it is {new}.",
+    "yearList": "Festivals in {year}",
+    "keyFull": "Pournami (full Moon)",
+    "keyNew": "Amavasya (new Moon)",
+    "keyRed": "Sunday or festival",
+    "monthTitle": "Telugu Calendar {month} {year}: festivals and tithi",
+    "monthName": "Telugu calendar, {month} {year}",
+    "monthDescription": "Telugu calendar for {month} {year}. {feasts} Tithi and nakshatram for every day, Ekadashi, Pournami and Amavasya dates.",
+    "feastIn": "{name} on {day}",
+    "lunar": "{list}. The year is {year}.",
+    "lunarUntil": "{month} until {day}",
+    "lunarFrom": "{month} from {day}",
+    "print": "Print this calendar",
+    "town": "Show it for my town",
+    "note": "Tithi and nakshatram at sunrise in {place}, with the time they end. In another town the sunrise is a bit different.",
+    "until": "until {time}",
+    "tapDay": "Tap a day to open its full Panchangam.",
+    "feasts": "Festivals in {month}",
+    "fasts": "Fasting days and moon days",
+    "fastsText": "Ekadashi, Pradosham, Sankatahara Chaturthi, Pournami, Amavasya of the month.",
+    "suns": "Sunrise and sunset",
+    "sunsText": "In {place}, through the month.",
+    "day": "Day",
+    "rahu": "Rahu Kalam in {month}",
+    "rahuText": "Each weekday has its own time. These are the times for the middle of {month} in {place}.",
+    "weekday": "Weekday",
+    "questions": "Questions about {month} {year}",
+    "qFeasts": "Which Telugu festivals are in {month} {year}?",
+    "aFeasts": "{list}.",
+    "aNoFeasts": "There is no big festival in {month} {year}. Families still keep the Ekadashi, Pournami and Amavasya days.",
+    "qEkadashi": "When is Ekadashi in {month} {year}?",
+    "aEkadashi": "Ekadashi is on {list}.",
+    "qMoon": "When are Pournami and Amavasya in {month} {year}?",
+    "aMoon": "Pournami is on {full}. Amavasya is on {new}.",
+    "qLunar": "Which Telugu month is it in {month} {year}?",
+    "aLunar": "It is {list}. Telugu months begin on the day after Amavasya, so they do not follow the English months.",
+    "and": "and",
+    "before": "Previous month",
+    "after": "Next month",
+    "all": "The whole year {year}",
+    "festivalPage": "About this festival"
+  },
+  "festival": {
+    "crumb": "Festivals",
+    "days": "{n} days to go",
+    "tomorrow": "Tomorrow",
+    "today": "Today",
+    "over": "This day is over for this year",
+    "save": "Add to my calendar",
+    "share": "Send to family",
+    "shared": "Copied. Paste it in a message.",
+    "times": "Times for {place}",
+    "change": "Change town",
+    "timesNote": "Worked out for {place}. Your family pandit may give a time that suits your own custom.",
+    "begins": "{tithi} begins",
+    "ends": "{tithi} ends",
+    "sunrise": "Sunrise",
+    "sunset": "Sunset",
+    "when": "How the day is fixed",
+    "meaning": "Why families keep this day",
+    "home": "The day at home",
+    "ready": "Keep ready",
+    "food": "What is cooked",
+    "flat": "In a city flat",
+    "years": "{name} dates",
+    "year": "Year",
+    "date": "Date",
+    "guide": "Step by step",
+    "guideText": "The full guide, with the samagri list and the order of the puja.",
+    "article": "Read more",
+    "questions": "Common questions",
+    "before": "Previous festival",
+    "after": "Next festival",
+    "all": "All festival dates",
+    "labels": {
+      "dawn": "Before sunrise",
+      "firstThird": "Time to set the kalasham",
+      "forenoon": "Good time for the puja",
+      "midday": "Midday puja",
+      "elders": "Time for tarpanam",
+      "vijaya": "Vijaya Muhurtham",
+      "evening": "Puja after sunset",
+      "midnight": "Midnight puja",
+      "yama1": "First yamam",
+      "yama2": "Second yamam",
+      "yama3": "Third yamam",
+      "yama4": "Fourth yamam",
+      "entry": "The Sun enters Makara",
+      "breakFast": "End the fast next morning, after",
+      "beforeSunset": "The Sun sets",
+      "moonrise": "The Moon rises",
+      "moonset": "The Moon sets",
+      "sandhi": "Where Ashtami meets Navami",
+      "rakhi": "Good time to tie the rakhi",
+      "simha": "Morning, Simha lagnam",
+      "vrischika": "Midday, Vrischika lagnam",
+      "kumbha": "Evening, Kumbha lagnam",
+      "vrishabha": "Vrishabha lagnam"
+    },
+    "own": {
+      "bhogi": {
+        "dawn": "Bhogi fire, before sunrise"
+      },
+      "ratha-saptami": {
+        "dawn": "Bath before sunrise"
+      },
+      "naraka-chaturdashi": {
+        "dawn": "Oil bath before sunrise"
+      },
+      "karthika-purnima": {
+        "dawn": "Bath before sunrise",
+        "evening": "Lamps after sunset"
+      },
+      "maha-shivaratri": {
+        "midnight": "Lingodbhavam, at midnight"
+      },
+      "sri-rama-navami": {
+        "midday": "Sita Rama Kalyanam, at midday"
+      },
+      "vinayaka-chavithi": {
+        "midday": "Time for the puja"
+      },
+      "nagula-chavithi": {
+        "midday": "Time for the puja"
+      },
+      "deepavali": {
+        "evening": "Lakshmi Puja, after sunset"
+      }
+    }
+  },
+  "rahu": {
+    "title": "Rahu Kalam today",
+    "head": "Rahu Kalam today, Yamagandam and Gulika timings",
+    "description": "Rahu Kalam today for your town, with Yamagandam and Gulika Kalam. See today's time on a clock, and a table for all seven days of the week.",
+    "lede": "The hour and a half each day when families do not start anything new.",
+    "now": "Rahu Kalam is running now. It ends at {time}.",
+    "later": "Rahu Kalam is still to come. It begins at {time}.",
+    "over": "Rahu Kalam is over for today.",
+    "tableTitle": "All seven days",
+    "tableText": "The table is worked out for this week in {place}.",
+    "weekday": "Weekday",
+    "day": "Day",
+    "rahu": "Rahu Kalam",
+    "yama": "Yamagandam",
+    "gulika": "Gulika Kalam",
+    "sunrise": "Sunrise",
+    "sunset": "Sunset",
+    "change": "Change town",
+    "howTitle": "How it is worked out",
+    "howText": [
+      "Take the time from sunrise to sunset and cut it into eight equal parts. One part belongs to Rahu, one to Yama and one to Gulika. Which part it is depends only on the weekday.",
+      "On a day with exactly twelve hours of light, each part is an hour and a half. In summer it is longer and in winter it is shorter. So the times you learned by heart can be off by half an hour or more. That is why we use the real sunrise of your town."
+    ],
+    "faq": [
+      {
+        "q": "What should we not start in Rahu Kalam?",
+        "a": "Most families do not begin something new in it: a trip, a purchase, signing papers, a puja or a new job. Work that has begun can go on."
+      },
+      {
+        "q": "Is Rahu Kalam the same in every town?",
+        "a": "No. It follows the sunrise and sunset of the place. Two towns in the same state can differ by ten minutes. Choose your own town above."
+      },
+      {
+        "q": "Is there a Rahu Kalam at night?",
+        "a": "Most Telugu families look only at the one in the day. Some astrologers also count one at night, in the same way from sunset to sunrise."
+      },
+      {
+        "q": "What is good about Gulika Kalam?",
+        "a": "Many elders say that what is done in Gulika Kalam happens again. So they like it for things such as buying gold, and never use it for last rites."
+      }
+    ],
+    "links": "More for the day"
+  },
+  "stars": {
+    "title": "Birth stars",
+    "head": "Find your birth star, rashi and name letters",
+    "description": "Find your janma nakshatram, pada and rashi from your date of birth, with the name letters for a baby. Then read about all 27 stars. Free, no sign-up.",
+    "lede": "The birth star, or janma nakshatram, is the part of the sky where the Moon was when you were born. The pandit asks for it before every puja.",
+    "find": "Find my birth star",
+    "result": "{star}, pada {pada}",
+    "resultText": "The Moon was in {rashi}. The name letter for this pada is {letter}.",
+    "resultEdge": "The Moon moved on to {next} at {time} that day. If your birth time is not exact, please check it with your elders.",
+    "aboutStar": "Read about {star}",
+    "fullChart": "See the full Kundali",
+    "all": "All 27 stars",
+    "allText": "The Moon passes all of them in about 27 days, one a day.",
+    "pageTitle": "{star} nakshatram: baby name letters, rashi, pada",
+    "facts": "{star} at a glance",
+    "rashi": "Rashi",
+    "lord": "Graha",
+    "deity": "Deity",
+    "symbol": "Symbol",
+    "tree": "Tree",
+    "gana": "Gana",
+    "yoni": "Animal",
+    "nadi": "Nadi",
+    "names": "Name letters",
+    "namesText": "At Namakaranam many families choose a first name that begins with the letter of the pada. Here are some names for each.",
+    "pada": "Pada {n}",
+    "girls": "Girls",
+    "boys": "Boys",
+    "about": "What tradition says",
+    "sky": "In the sky",
+    "kept": "What the star is liked for",
+    "next": "When the Moon is in {star} next",
+    "nextText": "Families do a small puja on the days when the Moon comes back to the birth star.",
+    "nextLine": "{from} to {to}",
+    "before": "Previous star",
+    "after": "Next star",
+    "mooncheck": "The Moon is in {star} right now.",
+    "naming": "Namakaranam guide",
+    "questions": "Questions about birth stars",
+    "match": "Stars that match well with {star}",
+    "matchText": "The eight checks (kutas) of Kundali matching give points out of 36. Here are the best six stars for each side. Families also look at both full charts.",
+    "matchBride": "When the bride's star is {star}",
+    "matchGroom": "When the groom's star is {star}",
+    "points": "{n} of 36",
+    "matching": "Match two Kundalis",
+    "padas": "The four padas",
+    "letter": "Name letter",
+    "moonNow": "The Moon is now in",
+    "number": "Star {n} of 27",
+    "yours": "Your birth star"
+  }
+}

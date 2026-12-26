@@ -1,0 +1,535 @@
+[
+  {
+    "slug": "family-reminders",
+    "name": "Family reminders",
+    "group": "devotion",
+    "status": "web",
+    "href": "/reminders",
+    "card": "Birthdays by nakshatram and yearly tithis, with the right date for the next ten years.",
+    "when": "Your grandfather's yearly tithi is in Margashiram, but the date moves every year. Last year someone remembered it two days late. Your mother keeps her birthday by nakshatram, and only her sister knows how to find the day. Enter both here once, and you will not have to search again.",
+    "how": [
+      "Write a name, such as Amma's birthday.",
+      "Choose birthday by nakshatram, yearly tithi, or the same date each year.",
+      "Enter the date, the time and the place. For a remembrance day, use the time of passing.",
+      "Save the dates to your phone's calendar. It reminds you two days before."
+    ],
+    "get": "A list of the next ten dates. You can add one date or your whole list to the calendar. The list stays in your browser only, so if you change your phone, enter it again there.",
+    "related": [
+      "panchangam-and-festivals",
+      "deity-of-the-day",
+      "puja-planner"
+    ]
+  },
+  {
+    "slug": "japa-counter",
+    "name": "Japa counter",
+    "group": "devotion",
+    "status": "web",
+    "href": "/japa",
+    "card": "Count 27, 54, 108 or 1008 on your phone, and see today's total and the total of all days.",
+    "when": "Your mala is at home and you are on a train, with half an hour before your stop. Open this page and say the mantra 108 times. It also helps in a hospital waiting room, or at home when the doorbell rings and you forget your count.",
+    "how": [
+      "Choose a mantra from the list, or type your own.",
+      "Choose 27, 54, 108 or 1008 for one round.",
+      "Tap the big circle once for each time you say it.",
+      "If you tap by mistake, press Take back one."
+    ],
+    "get": "The count, the number of rounds, and your totals. Most Android phones give a soft buzz when a round is over. iPhones do not, so turn on the bell there. The mantra is shown in Telugu, Devanagari and English letters.",
+    "related": [
+      "deity-of-the-day",
+      "sloka-of-the-day",
+      "reading-room"
+    ]
+  },
+  {
+    "slug": "deity-of-the-day",
+    "name": "Deity of the day",
+    "group": "devotion",
+    "status": "web",
+    "href": "/today",
+    "card": "Which deity Telugu homes worship today, with one simple thing you can offer.",
+    "when": "Your child asks why Amma goes to the Hanuman temple on Tuesday and prays to Lakshmi on Friday. Or you have one flower and five minutes before work, and you are not sure whose puja to do. This page gives one deity for each weekday, the way many Telugu homes keep it.",
+    "how": [
+      "Open the page. It shows today by itself.",
+      "Read the few lines about the deity.",
+      "Offer something simple, such as water, a flower or a banana.",
+      "Say the short mantra. Look at the whole week if you like."
+    ],
+    "get": "The deity of the day, a few lines on the custom, one offering, and a short mantra with its meaning. Your family may keep a different deity on that day. If so, follow your family.",
+    "related": [
+      "sloka-of-the-day",
+      "japa-counter",
+      "panchangam-and-festivals"
+    ]
+  },
+  {
+    "slug": "sloka-of-the-day",
+    "name": "Sloka of the day",
+    "group": "devotion",
+    "status": "web",
+    "href": "/today",
+    "card": "One short sloka a day in Telugu, Devanagari and English letters, with its meaning.",
+    "when": "You know the tune of a sloka from childhood, but nobody told you what it says. Now your own children ask you the same question. Read one together at breakfast, or after the evening lamp. It takes about two minutes, and you do not need to buy a book.",
+    "how": [
+      "Open the page and go down to the sloka.",
+      "Read it aloud in the script you know best.",
+      "Read the meaning, and then the line to think about.",
+      "Go back a day if you missed one, or share it with your family group."
+    ],
+    "get": "One sloka, the book it comes from, what it means in simple words, and one small thing to think about or do. There are forty of them. Each one comes back after forty days, and that helps you learn it by heart.",
+    "related": [
+      "deity-of-the-day",
+      "japa-counter",
+      "reading-room"
+    ]
+  },
+  {
+    "slug": "panchangam-and-festivals",
+    "name": "Panchangam and festivals",
+    "group": "astrology",
+    "status": "web",
+    "href": "/panchangam",
+    "card": "Tithi, nakshatram, Rahu Kalam and festival dates, worked out for your own town.",
+    "when": "The calendar on your wall was printed for one city, and you live in another. You want to know when Ekadashi ends, or if you can sign a paper at ten in the morning. You also want next year's festival dates before you ask for leave at the office.",
+    "how": [
+      "Choose your town once. The page remembers it.",
+      "See today, or pick another date.",
+      "Look at the good hours and the hours to avoid.",
+      "Open the month calendar or the festival list to plan ahead."
+    ],
+    "get": "The tithi, weekday, nakshatram, yogam and karanam with their end times, sunrise and sunset, Rahu Kalam, Varjyam and Durmuhurtham. There is a month calendar that you can print, and a list of festivals for 2026, 2027 and 2028.",
+    "related": [
+      "muhurtham-finder",
+      "family-reminders",
+      "reading-room"
+    ]
+  },
+  {
+    "slug": "muhurtham-finder",
+    "name": "Muhurtham finder",
+    "group": "astrology",
+    "status": "web",
+    "href": "/muhurtham",
+    "card": "Good days and hours for a wedding, new home, naming day, shop or vehicle, with reasons.",
+    "when": "The builder gives the keys in May, and you want to know which days are good before the school holidays end. Or the baby is ten days old and everyone is asking about the naming day. Look here first, then take two or three dates to your pandit.",
+    "how": [
+      "Choose the occasion, the dates and your town.",
+      "Add your birth nakshatram and rashi if you know them.",
+      "See the good days, the good hours and the reason for each day.",
+      "Save a day to your calendar."
+    ],
+    "get": "A list of days marked first choice or second choice, with Rahu Kalam and Varjyam left out. In some months there is no day for a wedding or a new home. For a wedding, the pandit must also see the lagna and both charts.",
+    "related": [
+      "panchangam-and-festivals",
+      "puja-planner",
+      "pandit-booking"
+    ]
+  },
+  {
+    "slug": "free-kundali",
+    "name": "Free Kundali",
+    "group": "astrology",
+    "status": "web",
+    "href": "/kundali",
+    "card": "Your birth chart with 16 divisional charts, yogas and dasha dates, in plain words.",
+    "when": "The old handwritten jathakam is lost, or nobody at home can read it now. Make a new one here before you meet the astrologer. It also helps with a new baby, when you need the nakshatram and the first letter of the name. Keep the date, the time and the town of birth ready.",
+    "how": [
+      "Enter the date, time and town of birth.",
+      "Choose the South Indian or the North Indian style.",
+      "Tap a house to read what it stands for.",
+      "Print it, or save it as a PDF."
+    ],
+    "get": "The chart, the lagna, rashi and nakshatram, the place of each graha, the yogas, and the dashas with dates. Each part has a short note. Your own phone works it out, so the birth details do not come to us.",
+    "related": [
+      "kundali-matching",
+      "dosha-check",
+      "raja-yoga-check"
+    ]
+  },
+  {
+    "slug": "kundali-matching",
+    "name": "Kundali matching",
+    "group": "astrology",
+    "status": "web",
+    "href": "/kundali/matching",
+    "card": "The score out of 36 for two people, each of the eight parts, and a Manglik check.",
+    "when": "A proposal has come and both families are asking about the points. Your uncle says 22, and the other side says 19. Here you can see the number yourself, which part is low, and why. Then you know what to ask the astrologer.",
+    "how": [
+      "Enter the date, time and town of birth for both people.",
+      "See the total, and then the eight parts one by one.",
+      "Look at the exceptions and the Manglik check.",
+      "Print it and take it to your astrologer."
+    ],
+    "get": "One page with the score, the points for each part and what that part looks at. It tells you when a low part is usually excused by custom. The score does not know how two people treat each other, so let them meet and talk.",
+    "related": [
+      "chart-comparison",
+      "free-kundali",
+      "muhurtham-finder"
+    ]
+  },
+  {
+    "slug": "chart-comparison",
+    "name": "Chart comparison",
+    "group": "astrology",
+    "status": "web",
+    "href": "/kundali/compare",
+    "card": "Two birth charts side by side, for a couple, a parent and child, or business partners.",
+    "when": "You and your brother want to open a shop together, and your mother says to look at both charts first. This page puts them side by side and shows where one person's grahas fall for the other. A parent and a child can try it too. It is not a marriage score.",
+    "how": [
+      "Enter the birth details of both people.",
+      "Look at the two charts side by side.",
+      "Read which grahas are together or opposite.",
+      "Check which dasha each person is in now."
+    ],
+    "get": "Two charts, a list of the links that stand out, and the houses where one person's grahas fall in the other chart. If there is no close link, the page says so. That is common, and it is not bad.",
+    "related": [
+      "kundali-matching",
+      "free-kundali",
+      "sky-map"
+    ]
+  },
+  {
+    "slug": "daily-rashifal",
+    "name": "Daily rashifal",
+    "group": "astrology",
+    "status": "web",
+    "href": "/rashifal",
+    "card": "A short reading for your rashi each day, from the real place of the Moon.",
+    "when": "You read the horoscope in the newspaper every morning and wonder who writes it. Here the text depends on where the Moon and the slow grahas are that day. Read it with your coffee, as a small thought. Please do not cancel an interview because of it.",
+    "how": [
+      "Choose your rashi. It is the sign of your Moon.",
+      "Read today, or look at yesterday and tomorrow.",
+      "Read the reason, such as how far the Moon is from your rashi."
+    ],
+    "get": "A few lines on the day, work, money, home and health, with a colour, a number and good hours. It is the same for everyone with your rashi, which is about one in twelve people.",
+    "related": [
+      "free-kundali",
+      "morning-horoscope",
+      "panchangam-and-festivals"
+    ]
+  },
+  {
+    "slug": "raja-yoga-check",
+    "name": "Raja yoga check",
+    "group": "astrology",
+    "status": "web",
+    "href": "/kundali",
+    "card": "See which well-known yogas (combinations of grahas) your chart has, and how strong each one is.",
+    "when": "An uncle once told you that you have Gajakesari yoga, and you want to know if it is true. Or an app found ten rare yogas in your chart and asked for money to explain them. Your Kundali here lists the common yogas and says how strong each one is.",
+    "how": [
+      "Make your Kundali with the birth details.",
+      "Go down to the part called Yogas.",
+      "Read which grahas form each yoga, and what elders say about it."
+    ],
+    "get": "The names of the yogas in your chart, how each one is formed, and a mark: strong, medium or light. Many good charts have none of them. A yoga shows what tradition hopes for. It does not promise money or a high post.",
+    "related": [
+      "free-kundali",
+      "dosha-check",
+      "gemstone-guide"
+    ]
+  },
+  {
+    "slug": "gemstone-guide",
+    "name": "Gemstone guide",
+    "group": "astrology",
+    "status": "web",
+    "href": "/kundali",
+    "card": "The stones that tradition links with your lagna, and how they are worn.",
+    "when": "A shop says you must buy a costly blue sapphire this week. Before you pay, look at what tradition gives for your lagna. Elders have always said that a stone is worn with a prayer, and that it cannot do your work for you.",
+    "how": [
+      "Make your Kundali with an exact birth time. The stone depends on the lagna, the rashi that was rising when you were born.",
+      "Go to the part called Gemstones by tradition.",
+      "See the stone, the metal, the finger and the day.",
+      "Ask an astrologer you trust before you buy anything."
+    ],
+    "get": "The stones for your lagna, with the metal, the finger and the weekday on which each is first worn. There is nothing to buy on that page. Please do not spend much on a stone, and never take a loan for one.",
+    "related": [
+      "free-kundali",
+      "raja-yoga-check",
+      "dosha-check"
+    ]
+  },
+  {
+    "slug": "dosha-check",
+    "name": "Dosha check",
+    "group": "astrology",
+    "status": "web",
+    "href": "/kundali",
+    "card": "Manglik, Kaal Sarp and Sade Sati: what they mean, and if your chart has them.",
+    "when": "Someone looked at your chart for two minutes and said there is a big dosham. You did not sleep well that night. Check it here first. You will see if it is present, partly present or not there at all, and when custom says it is reduced.",
+    "how": [
+      "Make your Kundali with the birth details.",
+      "Go to the part called Dosha check.",
+      "Read the meaning, and the reasons that reduce it.",
+      "If you are still worried, talk to an astrologer who does not sell remedies."
+    ],
+    "get": "One line for each dosham: present, partly, or not present. Below it you see what families usually do, such as a prayer on a certain weekday. Half of all people are Manglik when it is counted from the lagna, so please do not be scared.",
+    "related": [
+      "free-kundali",
+      "kundali-matching",
+      "gemstone-guide"
+    ]
+  },
+  {
+    "slug": "sky-map",
+    "name": "Sky map",
+    "group": "astrology",
+    "status": "web",
+    "href": "/sky-map",
+    "card": "Turn a live map of the nine grahas, move the date, or see the sky of your birth.",
+    "when": "Your child asks what a graha is and where Shani lives. Show it here. You can also see why people say that Guru changes rashi this year, or how the sky looked in the hour you were born. A ten-year-old can use it without help.",
+    "how": [
+      "Drag the map with a finger to turn it.",
+      "Move the slider to go to another date.",
+      "Press Play, and choose a day, a week or a month at a time.",
+      "If you saved your Kundali in this browser, press Sky of my birth."
+    ],
+    "get": "The Sun, the Moon, five planets, Rahu and Ketu in the twelve rashis, as we see them from the Earth. The list beside the map gives the rashi and nakshatram of each one. It also marks those that seem to move backwards.",
+    "related": [
+      "free-kundali",
+      "panchangam-and-festivals",
+      "prashna-chart"
+    ]
+  },
+  {
+    "slug": "prashna-chart",
+    "name": "Prashna chart",
+    "group": "astrology",
+    "status": "web",
+    "href": "/prashna",
+    "card": "The chart of this very moment, for one question when the birth time is not known.",
+    "when": "You have lost a ring, and an elder tells you to ask a prashna. Your grandfather has a question too, but he never knew his birth time, so he has no full Kundali. In both cases astrologers read the chart of the moment when the question is asked.",
+    "how": [
+      "Think of one real question.",
+      "Check that your town is right, and press the button once.",
+      "Look at the lagna, the Moon and the hora, the graha of that hour.",
+      "Print the chart and show it to an astrologer."
+    ],
+    "get": "The correct chart for that minute and that place, with the tithi and the nakshatram. The written reading is not ready yet. By custom the first chart is the one that counts, so do not press again for the same question.",
+    "related": [
+      "free-kundali",
+      "talk-to-an-astrologer",
+      "sky-map"
+    ]
+  },
+  {
+    "slug": "morning-horoscope",
+    "name": "Morning horoscope",
+    "group": "astrology",
+    "status": "soon",
+    "card": "A short WhatsApp message each morning with your rashi, the tithi and the hours to avoid.",
+    "when": "You like to know the day before it starts, but you do not want to open a website at six in the morning. Your mother wants the tithi and Rahu Kalam in Telugu, in the app she already uses. One message would be enough for both of you.",
+    "how": [
+      "You give your rashi, or your birth details.",
+      "You choose the language and the time.",
+      "A short message comes each morning.",
+      "You can stop it whenever you want."
+    ],
+    "get": "A few lines for your rashi, the tithi and nakshatram of the day, and the hours to avoid for new work. Until it opens, the daily rashifal page and the Panchangam give you the same facts.",
+    "related": [
+      "daily-rashifal",
+      "panchangam-and-festivals",
+      "sloka-of-the-day"
+    ]
+  },
+  {
+    "slug": "career-report",
+    "name": "Career report",
+    "group": "astrology",
+    "status": "soon",
+    "card": "A longer written report on work and study from your birth chart, as a PDF.",
+    "when": "You are 28 and thinking of leaving your job, and everyone at home has an opinion. You want to read slowly what the chart says about work, with the dates of each dasha. Then you can sit down with your parents and talk about it.",
+    "how": [
+      "You enter the birth details.",
+      "You see what the report covers and what it costs.",
+      "You get the PDF, to read on the phone or to print."
+    ],
+    "get": "Pages on the 10th house, the grahas linked with work, and the dashas ahead, in plain words. It will not tell you which company to join. Marks, skills and advice from people in that field count for more.",
+    "related": [
+      "year-ahead-report",
+      "free-kundali",
+      "talk-to-an-astrologer"
+    ]
+  },
+  {
+    "slug": "year-ahead-report",
+    "name": "Year ahead and Kundali PDF",
+    "group": "astrology",
+    "status": "soon",
+    "card": "Your next twelve months, or your whole Kundali as a printed book, in a PDF.",
+    "when": "On Ugadi the new Panchangam is read out, and after that everyone wants to know about their own year. One report will cover your next twelve months. The other is for parents who want the full Kundali, with all 16 charts, in one book that they can keep.",
+    "how": [
+      "You choose the yearly report or the full Kundali.",
+      "You enter the birth details and see the cost.",
+      "You get the PDF to read, print or show to your astrologer."
+    ],
+    "get": "For the year: the dasha you are in, where Guru and Shani move, and a page for each month. For the full Kundali: every chart and table in one file. You can already print your free Kundali from this website.",
+    "related": [
+      "career-report",
+      "free-kundali",
+      "daily-rashifal"
+    ]
+  },
+  {
+    "slug": "puja-planner",
+    "name": "Puja planner",
+    "group": "booking",
+    "status": "web",
+    "href": "/book",
+    "card": "One page with the samagri list and what to do, from 30 days before your puja to the day itself.",
+    "when": "You are hosting a puja next month, and the work is on five bits of paper and in three WhatsApp groups. Choose the puja, the day and the place, and you get one page. Put it on the fridge, or send it to your sister who is buying the flowers.",
+    "how": [
+      "Choose the puja, or say that you are not sure yet.",
+      "Add the day, the place, the language and the number of people.",
+      "Write anything the pandit should know, such as a baby at home.",
+      "Print it, share it or add it to your calendar."
+    ],
+    "get": "A plan with the samagri list and small jobs for each stage, from a month before until the morning itself. It is saved in your browser. When booking opens, you will be able to send the same plan to us.",
+    "related": [
+      "muhurtham-finder",
+      "reading-room",
+      "pandit-booking"
+    ]
+  },
+  {
+    "slug": "pandit-booking",
+    "name": "Pandit booking",
+    "group": "booking",
+    "status": "soon",
+    "card": "Choose the puja, the date and the language, and a pandit comes to your home.",
+    "when": "You have moved to a new city and do not know any pandit there. Or your family pandit is travelling on the only date that suits everyone. You want someone who knows your way of doing the puja and can explain it in your language.",
+    "how": [
+      "You choose the puja, the date and the area.",
+      "You see the pandit's languages, pujas and experience.",
+      "You see the full cost before you say yes.",
+      "The pandit comes on the day, with the items you agreed on."
+    ],
+    "get": "The name of the pandit, the start time, the total cost, and one list that says what the pandit brings and what you buy. Booking is not open yet. Make your plan now and keep it for that day.",
+    "related": [
+      "puja-planner",
+      "daily-puja-visits",
+      "online-puja"
+    ]
+  },
+  {
+    "slug": "daily-puja-visits",
+    "name": "Daily puja visits",
+    "group": "booking",
+    "status": "soon",
+    "card": "A pandit comes each morning, or on the days you choose, for a short puja.",
+    "when": "Your parents live alone and can no longer stand for the morning puja. A pandit could do it while they sit and watch. Some shop owners want a lamp lit before the shutter goes up, and some families want a puja for 41 days in a new home.",
+    "how": [
+      "You choose the puja and the days.",
+      "On the first visit the pandit sees your puja place and learns your way.",
+      "Each visit takes about 20 to 40 minutes.",
+      "You can pause the visits when you travel."
+    ],
+    "get": "A lamp, flowers, a small naivedyam and aarti on the days you chose, with prasadam for the house. Until this opens, the six daily puja guides on this website show you how to do it yourself.",
+    "related": [
+      "pandit-booking",
+      "reading-room",
+      "deity-of-the-day"
+    ]
+  },
+  {
+    "slug": "temple-puja",
+    "name": "Temple puja",
+    "group": "booking",
+    "status": "soon",
+    "card": "A puja at a temple in your family's names, on a date or a tithi you choose.",
+    "when": "Your family temple is one night away by train, and your son's birthday falls on a school day. Or your grandmother made a vow and cannot stand in the line any more. You give the names, the gotram and the nakshatram, and the temple's own priest does the puja.",
+    "how": [
+      "You choose a temple that has agreed to work with us.",
+      "You give the names, gotram and nakshatram for the sankalpam.",
+      "You choose a date, a tithi or a birth nakshatram.",
+      "You get a message when the puja is over."
+    ],
+    "get": "A puja in the names you gave, and a message after it. If the temple sends prasadam, we will tell you when it should reach you. We will list a temple only after it has said yes.",
+    "related": [
+      "online-puja",
+      "family-reminders",
+      "pandit-booking"
+    ]
+  },
+  {
+    "slug": "online-puja",
+    "name": "Online puja",
+    "group": "booking",
+    "status": "soon",
+    "card": "The pandit does the puja in one place and the whole family joins by video.",
+    "when": "You live in New Jersey, your brother works in Dubai, and your mother is at home in the village. Nobody can travel for the yearly tithi. On a video call, all of you can say your names and gotram and follow the pandit together.",
+    "how": [
+      "You choose a puja that works on video.",
+      "You see the time in India and in your city side by side.",
+      "You keep a lamp, flowers and akshata in front of you.",
+      "You say the sankalpam with the pandit and follow the steps."
+    ],
+    "get": "A puja that everyone sees at the same time, and a recording that only your family gets. A wedding cannot be done this way. For a homam, the fire stays with the pandit and you watch.",
+    "related": [
+      "temple-puja",
+      "pandit-booking",
+      "panchangam-and-festivals"
+    ]
+  },
+  {
+    "slug": "talk-to-an-astrologer",
+    "name": "Talk to an astrologer",
+    "group": "booking",
+    "status": "soon",
+    "card": "A phone or video call with a person who has your birth chart open in front of them.",
+    "when": "Two proposals have come for your daughter, and you cannot decide from the scores alone. One score is high, but the families do not suit each other. Some questions need a person who can listen and ask you something back. A web page cannot do that.",
+    "how": [
+      "You choose an astrologer by language and experience.",
+      "You see the cost before you start.",
+      "You share your Kundali, if you want to.",
+      "You talk, and write down what matters."
+    ],
+    "get": "A talk with a real person about your question, in your language. It is guidance from tradition. For health, law or money matters, please go to a doctor, a lawyer or someone trained in that work.",
+    "related": [
+      "free-kundali",
+      "prashna-chart",
+      "kundali-matching"
+    ]
+  },
+  {
+    "slug": "reading-room",
+    "name": "Reading room",
+    "group": "guidance",
+    "status": "web",
+    "href": "/guides",
+    "card": "Guides for 40 pujas, twelve articles, and a full guide to doing puja at home.",
+    "when": "You are doing a puja alone for the first time, with your mother on a video call. She knows every step, but she cannot see what is on your shelf. Read the guide the evening before, and tick what you already have. Keep it open on the phone while you set things up.",
+    "how": [
+      "Find your puja by name or by occasion.",
+      "Read what it is, how long it takes and what to keep ready.",
+      "Tick the samagri you already have, and share the rest of the list.",
+      "Send the page to whoever is helping you."
+    ],
+    "get": "The steps in order, a samagri list with ticks that stay on your phone, the usual customs, and the questions people ask. Customs change from family to family, so each guide also tells you when to ask your pandit.",
+    "related": [
+      "ask-mister-pandit",
+      "puja-planner",
+      "sloka-of-the-day"
+    ]
+  },
+  {
+    "slug": "ask-mister-pandit",
+    "name": "Ask Mister Pandit chat",
+    "group": "guidance",
+    "status": "soon",
+    "card": "A chat for puja questions. It is not open yet, but 60 written answers are ready.",
+    "when": "It is ten at night and you cannot remember if the lamp goes on the left or the right. You do not want to wake your aunt. Type a few words and read a short answer. For your family's own custom, please still ask an elder or your pandit.",
+    "how": [
+      "Today, open Questions and answers, and type a word or two.",
+      "Read the answer, and open the guide it links to.",
+      "Later, a chat will answer in Telugu, Hindi and English.",
+      "The chat will tell you when a question needs a real pandit."
+    ],
+    "get": "Right now you get 60 short answers on pujas, samagri, muhurtham, homam, babies, weddings and Kundali. Later you will be able to ask in your own words and in your own language.",
+    "related": [
+      "reading-room",
+      "talk-to-an-astrologer",
+      "puja-planner"
+    ]
+  }
+]

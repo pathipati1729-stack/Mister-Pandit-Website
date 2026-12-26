@@ -1,56 +1,81 @@
-# Mister Pandit Website
+# misterpandit.com
 
-A responsive static website built with HTML, CSS, and JavaScript. It has no
-runtime dependencies or package installation step.
+The public website of Mister Pandit: puja guides, Telugu Panchangam and calendar, festivals, muhurtham finder, Kundali, matching, birth stars and other free tools for Telugu families.
 
-## Run locally
+It is a static site. One script turns the words, templates and photographs in `src/` into finished pages in `dist/`. There are no packages to install and nothing is loaded from other websites.
 
-From this folder, start a local server:
+## Work on it
 
-```powershell
-python -m http.server 4173
-```
-
-Then open <http://localhost:4173>.
-
-## Build the deployable site
-
-Use Node.js to create the production output:
+You need Node.js 22 or newer.
 
 ```powershell
 node build.mjs
 ```
 
-The script creates `dist/` with only the site entry point, styles, JavaScript,
-assets, and Cloudflare response headers. Repository documentation and Git files
-are kept out of the published output.
+```powershell
+node tools/dev-server.mjs
+```
 
-## Cloudflare Pages
+Then open <http://localhost:4173>. After a change, run the first command again and reload the page.
 
-Connect this GitHub repository to Cloudflare Pages and use:
+Before every pull request:
 
-| Setting | Value |
+```powershell
+node --test
+```
+
+```powershell
+node tools/check-site.mjs
+```
+
+```powershell
+node tools/check-words.mjs
+```
+
+The first one tests the calendar and Kundali calculations and the request form. The second one reads all finished pages and reports dead links, missing titles, headings in a wrong order, pictures without a description and other faults. The third one looks for words we do not use.
+
+## Where things are
+
+| I want to change | Look in |
+| --- | --- |
+| The words of a page | `src/content/en/*.json` |
+| The order and shape of a page | `src/build/pages/*.mjs` |
+| Colours, letters, spaces | `src/styles/*.css` |
+| What happens on a click | `src/scripts/pages/*.js` |
+| Panchangam, Kundali and muhurtham rules | `src/scripts/astro/*.js` |
+| Photographs | `src/images/`, one name in up to three sizes, listed in `images.json` |
+| Which photograph leads a subject | `src/images/lead.json` |
+| Languages, years, contact details, store links | `src/site.config.mjs` |
+
+[docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) explains how the parts work together and why.
+
+## Going live
+
+Cloudflare Pages watches this repository. Every push to `main` builds the site and puts it on misterpandit.com within a minute or two. Every other branch gets its own preview address, which search engines are told to ignore.
+
+| Setting in Cloudflare Pages | Value |
 | --- | --- |
 | Production branch | `main` |
-| Framework preset | `None` |
+| Framework preset | None |
 | Build command | `node build.mjs` |
 | Build output directory | `dist` |
-| Root directory | Repository root (default) |
 
-Cloudflare Pages will build and publish each update to `main`. The build copies
-the root `_headers` file into `dist`, so the configured security and caching
-headers are applied to the deployed site.
+After a release with new or changed pages, tell the search engines that accept such a message (Bing, Yandex and others):
 
-After the first deployment, add the GoDaddy-registered domain in the Pages
-project's **Custom domains** settings and follow the DNS instructions Cloudflare
-provides. An apex domain requires the domain's nameservers to point to
-Cloudflare. This repository does not change domain registration or DNS records.
+```powershell
+node tools/tell-search-engines.mjs
+```
 
-## Current website behavior
+## Things to do now and then
 
-- Browse and filter pandit profiles by ceremony, city, and ritual language.
-- Save profiles in the current browser.
-- Select ceremony details and see a local planning confirmation.
-- Profile and ceremony information is currently static; authentication,
-  payments, and booking submission need a backend integration before accepting
-  real customer requests.
+- **Every month or so:** build and publish again, even without changes. Lists such as "the next festival" are written into the pages while they are built. The browser corrects them for visitors, but search engines like a fresh page.
+- **Every autumn:** add the next year to `calendarYears` and `festivalYears` in `src/site.config.mjs`. The wall calendar, the festival list and the wedding dates of that year are then made by themselves.
+- **A new language:** put its JSON files in `src/content/<language>/`, add it to `locales`, and let a native reader read every page first.
+
+## Requests from visitors
+
+The puja planner and the contact form send to `functions/api/enquiry.js`. It saves requests only when a D1 database is bound under the name `DB` (the table is in `db/schema.sql`). Until then the pages say that booking opens soon, and nobody can send something that would be lost.
+
+## Licences
+
+The site uses Astronomy Engine (MIT), Lucide and Feather icons (ISC, MIT), four typefaces (SIL Open Font License) and place names from GeoNames (CC BY 4.0). The full notices are in `src/static/licences.txt` and are published with the site.

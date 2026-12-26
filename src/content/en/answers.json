@@ -1,0 +1,862 @@
+[
+  {
+    "id": "book-now",
+    "topic": "booking",
+    "q": "Can I book a pandit on this website now?",
+    "a": "Not yet. Booking opens soon. For now, you can read the guide for your puja, find a good day and make a plan with the samagri list. The plan stays in your browser, so you can use it when booking opens.",
+    "links": [
+      {
+        "text": "Plan your puja",
+        "href": "/book"
+      },
+      {
+        "text": "Muhurtham finder",
+        "href": "/muhurtham"
+      }
+    ]
+  },
+  {
+    "id": "book-how-early",
+    "topic": "booking",
+    "q": "How many days before should I book a pandit?",
+    "a": "For a small puja at home, one or two weeks is enough. For a wedding, an upanayanam or a Gruhapravesam, call two or three months before, because good dates fill up fast. In Shravanam and Karthika Masam many pandits are busy every day.",
+    "links": [
+      {
+        "text": "Questions to ask a pandit",
+        "href": "/guides/questions-to-ask-a-pandit"
+      },
+      {
+        "text": "Muhurtham finder",
+        "href": "/muhurtham"
+      }
+    ]
+  },
+  {
+    "id": "dakshina",
+    "topic": "booking",
+    "q": "How much dakshina should I give the pandit?",
+    "a": "There is no fixed amount. It depends on the puja, the hours, the travel, the number of pandits and who buys the samagri. Ask on the first call and write the answer down. Give it after the puja in a cover, with betel leaves and a fruit.",
+    "links": [
+      {
+        "text": "Questions to ask a pandit",
+        "href": "/guides/questions-to-ask-a-pandit"
+      }
+    ]
+  },
+  {
+    "id": "ask-before",
+    "topic": "booking",
+    "q": "What should I ask the pandit before the puja?",
+    "a": "Ask when he will come, how long it takes, who has to sit and what he will bring. Ask about fasting and what to cook. Tell him if there is a small baby, an elder who cannot sit on the floor, or a building rule against fire.",
+    "links": [
+      {
+        "text": "Questions to ask a pandit",
+        "href": "/guides/questions-to-ask-a-pandit"
+      },
+      {
+        "text": "Plan your puja",
+        "href": "/book"
+      }
+    ]
+  },
+  {
+    "id": "my-area",
+    "topic": "booking",
+    "q": "Will a Telugu pandit come to my area?",
+    "a": "When booking opens, you will give your area pincode and choose Telugu, Hindi or English. We will tell you whether we cover your area. Until then, ask at a temple near you or at a Telugu association. They usually know two or three pandits.",
+    "links": [
+      {
+        "text": "Plan your puja",
+        "href": "/book"
+      },
+      {
+        "text": "Contact us",
+        "href": "/contact"
+      }
+    ]
+  },
+  {
+    "id": "lamp-side",
+    "topic": "at-home",
+    "q": "Which side does the lamp go?",
+    "a": "Homes differ. One common rule keeps a ghee lamp on your left and an oil lamp on your right when you sit facing the deity. Many families simply keep one on each side. Put the lamp on a plate or a betel leaf, with the flame facing east or north.",
+    "links": [
+      {
+        "text": "How to do puja at home",
+        "href": "/guides/how-to-do-puja-at-home"
+      }
+    ]
+  },
+  {
+    "id": "without-pandit",
+    "topic": "at-home",
+    "q": "Can I do puja at home without a pandit or mantras?",
+    "a": "Yes. Light the lamp, say your name and gotram, and offer sandal paste, flowers, incense, the lamp and some food. Say the deity's name with each one. That is a full puja. Call a pandit for a homam, a wedding, a Gruhapravesam or remembrance rites.",
+    "links": [
+      {
+        "text": "How to do puja at home",
+        "href": "/guides/how-to-do-puja-at-home"
+      }
+    ]
+  },
+  {
+    "id": "gotram-unknown",
+    "topic": "at-home",
+    "q": "I do not know my gotram. What do I say in the sankalpam?",
+    "a": "Ask the oldest relative on your father's side first. An old wedding paper or a temple receipt may also have it. If nobody knows, many temples and pandits use Kashyapa gotram. In most families a married woman says her husband's gotram.",
+    "links": [
+      {
+        "text": "How to do puja at home",
+        "href": "/guides/how-to-do-puja-at-home"
+      },
+      {
+        "text": "Questions to ask a pandit",
+        "href": "/guides/questions-to-ask-a-pandit"
+      }
+    ]
+  },
+  {
+    "id": "best-time",
+    "topic": "at-home",
+    "q": "What is the best time to do puja at home?",
+    "a": "Early morning after a bath is the usual time. Dusk, when the evening lamp is lit, comes next. Choose a time that you can keep on most days. For a special puja, check the tithi, and do not begin in Rahu Kalam.",
+    "links": [
+      {
+        "text": "Today's Panchangam",
+        "href": "/panchangam"
+      },
+      {
+        "text": "How to do puja at home",
+        "href": "/guides/how-to-do-puja-at-home"
+      }
+    ]
+  },
+  {
+    "id": "periods",
+    "topic": "at-home",
+    "q": "Can I do puja during my periods?",
+    "a": "Homes differ. In many families women do not do puja for three to five days, and begin again after a head bath. In other families nobody follows this. If a vratam comes on those days, someone else at home can do it, or you can choose a later day.",
+    "links": [
+      {
+        "text": "Varalakshmi Vratam at home",
+        "href": "/guides/varalakshmi-vratam-at-home"
+      }
+    ]
+  },
+  {
+    "id": "ekadashi-food",
+    "topic": "at-home",
+    "q": "What can I eat on Ekadashi?",
+    "a": "Many people leave out rice, other grains and dal. They eat fruit, milk, nuts or sabudana (saggubiyyam). Some take only water. The fast ends the next morning, on Dwadashi. If you are pregnant, diabetic or taking medicine, ask your doctor first. You can also pray without fasting.",
+    "links": [
+      {
+        "text": "Today's Panchangam",
+        "href": "/panchangam"
+      }
+    ]
+  },
+  {
+    "id": "samagri-who",
+    "topic": "samagri",
+    "q": "Who brings the samagri, the pandit or the family?",
+    "a": "Both ways are common. Many pandits bring darbha, homam wood and small packets. The family buys flowers, fruit, coconuts, milk and rice. Ask for one list that shows his part and your part, so that nothing is bought twice.",
+    "links": [
+      {
+        "text": "How to buy samagri",
+        "href": "/guides/samagri-shopping-list"
+      },
+      {
+        "text": "Plan your puja",
+        "href": "/book"
+      }
+    ]
+  },
+  {
+    "id": "item-missing",
+    "topic": "samagri",
+    "q": "One puja item is missing. What can I use instead?",
+    "a": "Offer akshata in its place. Say the name of the item, put down a few grains of rice and go on. Pandits do this too. The night before, check only the main things: lamp, oil, wicks, matches, turmeric, kumkum and a fruit.",
+    "links": [
+      {
+        "text": "How to do puja at home",
+        "href": "/guides/how-to-do-puja-at-home"
+      },
+      {
+        "text": "How to buy samagri",
+        "href": "/guides/samagri-shopping-list"
+      }
+    ]
+  },
+  {
+    "id": "make-akshata",
+    "topic": "samagri",
+    "q": "How do I make akshata?",
+    "a": "Take a cup of raw rice with no broken grains. Add a pinch of turmeric and a few drops of ghee or water. Rub it with your fingers until it turns yellow, and let it dry. Keep it in a small steel box. It stays good for about a month.",
+    "links": [
+      {
+        "text": "How to do puja at home",
+        "href": "/guides/how-to-do-puja-at-home"
+      }
+    ]
+  },
+  {
+    "id": "flowers-avoid",
+    "topic": "samagri",
+    "q": "Which flowers and leaves should not be used in puja?",
+    "a": "Leave out flowers that smell bad, were kept for days or have fallen on the ground. Parijatam is the exception, because it falls by itself. By custom, the mogali flower (ketaki) is not given to Shiva. Tulasi is not given to Ganesha, except on Vinayaka Chavithi.",
+    "links": [
+      {
+        "text": "How to do puja at home",
+        "href": "/guides/how-to-do-puja-at-home"
+      },
+      {
+        "text": "Ganapathi Puja guide",
+        "href": "/pujas/ganapathi-puja"
+      }
+    ]
+  },
+  {
+    "id": "coconut-spoiled",
+    "topic": "samagri",
+    "q": "The coconut was spoiled when I broke it. Is it a bad sign?",
+    "a": "No. A coconut spoils because it is old or has a small crack, and nobody can see that from outside. Wash your hands, break another one and go on. Always buy one extra for this reason. Many elders will tell you the same thing.",
+    "links": [
+      {
+        "text": "How to buy samagri",
+        "href": "/guides/samagri-shopping-list"
+      }
+    ]
+  },
+  {
+    "id": "muhurtham-details",
+    "topic": "muhurtham",
+    "q": "What details do I need to fix a muhurtham?",
+    "a": "You need the occasion, the town, the dates you can manage, and the birth nakshatram and rashi of the main people. For a wedding, keep both full charts. The muhurtham finder shows good days and hours. After that, your pandit fixes the exact minute.",
+    "links": [
+      {
+        "text": "Muhurtham finder",
+        "href": "/muhurtham"
+      },
+      {
+        "text": "Make a free Kundali",
+        "href": "/kundali"
+      }
+    ]
+  },
+  {
+    "id": "start-in-rahu-kalam",
+    "topic": "muhurtham",
+    "q": "Can we start a puja in Rahu Kalam?",
+    "a": "Families do not begin a special puja, a trip or a purchase in Rahu Kalam. If the puja has already begun, it goes on. The daily lamp and the daily puja do not stop for it. It is only about ninety minutes, so start a little before or after.",
+    "links": [
+      {
+        "text": "Today's Panchangam",
+        "href": "/panchangam"
+      },
+      {
+        "text": "How to read a Panchangam",
+        "href": "/guides/how-to-read-a-panchangam"
+      }
+    ]
+  },
+  {
+    "id": "ashadham",
+    "topic": "muhurtham",
+    "q": "Why are there no weddings in Ashadham?",
+    "a": "It is an old Telugu custom. Vishnu is said to begin his long sleep in this month. It was also the season of rain and sowing, when nobody had time. Weddings and Gruhapravesam usually wait for Shravanam. Daily puja, vratams and temple visits go on.",
+    "links": [
+      {
+        "text": "Muhurtham finder",
+        "href": "/muhurtham"
+      }
+    ]
+  },
+  {
+    "id": "moudhyam",
+    "topic": "muhurtham",
+    "q": "What is moudhyam?",
+    "a": "It is the time when Guru (Jupiter) or Shukra (Venus) is too close to the Sun to be seen. It can last some weeks. Many families do not do weddings, Gruhapravesam or upanayanam then. Daily puja goes on. Our muhurtham finder checks for it.",
+    "links": [
+      {
+        "text": "Muhurtham finder",
+        "href": "/muhurtham"
+      }
+    ]
+  },
+  {
+    "id": "two-muhurthams",
+    "topic": "muhurtham",
+    "q": "Two pandits gave different muhurthams. Which one is correct?",
+    "a": "Both can be correct. They may use different Panchangams. Or one of them looked at both birth charts, and the other only at the calendar. Ask each one for the reason. Then follow the pandit who will do the puja, and do not mix the two.",
+    "links": [
+      {
+        "text": "How to read a Panchangam",
+        "href": "/guides/how-to-read-a-panchangam"
+      },
+      {
+        "text": "Questions to ask a pandit",
+        "href": "/guides/questions-to-ask-a-pandit"
+      }
+    ]
+  },
+  {
+    "id": "homam-in-flat",
+    "topic": "homam",
+    "q": "Can we do a homam in a flat?",
+    "a": "Yes, if the building allows an open fire. Ask the association in writing a week before. Keep the fire small, near a large open window and away from curtains, with two layers of brick under it. One adult watches it all the time. If the answer is no, ask for the terrace or a temple hall.",
+    "links": [
+      {
+        "text": "Homam in a flat, step by step",
+        "href": "/guides/homam-in-an-apartment"
+      },
+      {
+        "text": "Lakshmi Ganapathi Homam guide",
+        "href": "/pujas/lakshmi-ganapathi-homam"
+      }
+    ]
+  },
+  {
+    "id": "homam-new-house",
+    "topic": "homam",
+    "q": "Which homam is done for a new house?",
+    "a": "Ganapathi homam and vastu homam are the usual ones for Gruhapravesam. Many families add a Navagraha homam. If your building does not allow fire, Ganapathi puja and vastu puja can be done without it. Decide with your pandit, because family customs differ.",
+    "links": [
+      {
+        "text": "Gruhapravesam guide",
+        "href": "/pujas/gruhapravesam"
+      },
+      {
+        "text": "Navagraha Homam guide",
+        "href": "/pujas/navagraha-homam"
+      }
+    ]
+  },
+  {
+    "id": "homam-time",
+    "topic": "homam",
+    "q": "How long does a homam take?",
+    "a": "A Ganapathi homam at home takes about two to three hours, with the puja before it. A Navagraha homam takes three to five hours. A Chandi homam needs several pandits and five to six hours. Ask when the last offering, purnahuti, will be, so that guests can come for it.",
+    "links": [
+      {
+        "text": "Lakshmi Ganapathi Homam guide",
+        "href": "/pujas/lakshmi-ganapathi-homam"
+      },
+      {
+        "text": "Chandi Homam guide",
+        "href": "/pujas/chandi-homam"
+      }
+    ]
+  },
+  {
+    "id": "homam-smoke",
+    "topic": "homam",
+    "q": "Is homam smoke safe for a baby or a pregnant woman?",
+    "a": "Smoke is not good for them, even when it comes from a homam. Keep them in another room with the door shut and a window open. The last offering often gives the most smoke, so let them come in after it, for the aarti. If there is asthma or any problem in the pregnancy, ask the doctor first.",
+    "links": [
+      {
+        "text": "Homam in a flat, step by step",
+        "href": "/guides/homam-in-an-apartment"
+      }
+    ]
+  },
+  {
+    "id": "homam-ash",
+    "topic": "homam",
+    "q": "What do we do with the ash after a homam?",
+    "a": "Leave it in the kundam until the next morning, because it stays hot inside for many hours. Many families keep a little to put on the forehead. The rest can go into a plant pot or under a tree. Never put it in a plastic bin on the same day.",
+    "links": [
+      {
+        "text": "Homam in a flat, step by step",
+        "href": "/guides/homam-in-an-apartment"
+      }
+    ]
+  },
+  {
+    "id": "naming-day",
+    "topic": "baby",
+    "q": "On which day is the naming ceremony done?",
+    "a": "The 11th, 16th and 21st days after birth are common. Some families wait for the third month or later. If the mother or the baby needs more rest, choose a later day and do not worry. Ask the doctor first, and then the pandit.",
+    "links": [
+      {
+        "text": "A simple plan for the naming day",
+        "href": "/guides/naming-ceremony-with-a-newborn"
+      },
+      {
+        "text": "Namakaranam guide",
+        "href": "/pujas/namakaranam"
+      }
+    ]
+  },
+  {
+    "id": "name-letter",
+    "topic": "baby",
+    "q": "How do I find the first letter for my baby's name?",
+    "a": "The letter comes from the nakshatram and its padam (quarter) at the time of birth. Enter the date, time and place in the free Kundali, and look for the line \"First letter for the name\". Some families use that name only in puja and choose another one for school.",
+    "links": [
+      {
+        "text": "Make a free Kundali",
+        "href": "/kundali"
+      },
+      {
+        "text": "A simple plan for the naming day",
+        "href": "/guides/naming-ceremony-with-a-newborn"
+      }
+    ]
+  },
+  {
+    "id": "honey-baby",
+    "topic": "baby",
+    "q": "Can we give honey to a newborn on the naming day?",
+    "a": "No. Doctors say no honey before 12 months, because it can cause a rare and serious illness in babies. If your family dips a gold ring in honey, keep the ring only for the photo. Tell the grandparents before the day, because many do not know this.",
+    "links": [
+      {
+        "text": "A simple plan for the naming day",
+        "href": "/guides/naming-ceremony-with-a-newborn"
+      }
+    ]
+  },
+  {
+    "id": "first-rice",
+    "topic": "baby",
+    "q": "When do we do annaprasana, the first rice?",
+    "a": "Usually around the sixth month. By custom, many families choose an even month for a boy and an odd month for a girl. Your doctor decides when the baby is ready to eat and what to give. Fix the date only after that.",
+    "links": [
+      {
+        "text": "Annaprasana guide",
+        "href": "/pujas/annaprasana"
+      },
+      {
+        "text": "Muhurtham finder",
+        "href": "/muhurtham"
+      }
+    ]
+  },
+  {
+    "id": "aksharabhyasam-age",
+    "topic": "baby",
+    "q": "At what age is aksharabhyasam done?",
+    "a": "Usually at about three, before school begins. Some families wait until the child is five. Vasanta Panchami is a favourite day, and other good days are also fine. The child writes the first letters in a plate of rice, while an elder holds the child's hand.",
+    "links": [
+      {
+        "text": "Aksharabhyasam guide",
+        "href": "/pujas/aksharabhyasam"
+      },
+      {
+        "text": "Muhurtham finder",
+        "href": "/muhurtham"
+      }
+    ]
+  },
+  {
+    "id": "points",
+    "topic": "marriage",
+    "q": "How many points are good in Kundali matching?",
+    "a": "By custom 18 out of 36 is accepted, and 25 or more is seen as good. Look at which parts are low, and not only at the total. Nadi and Bhakoot carry the most points. The score cannot tell you how two people will treat each other.",
+    "links": [
+      {
+        "text": "Match two Kundalis",
+        "href": "/kundali/matching"
+      },
+      {
+        "text": "What the 36 points mean",
+        "href": "/guides/kundali-matching-what-36-points-mean"
+      }
+    ]
+  },
+  {
+    "id": "manglik",
+    "topic": "marriage",
+    "q": "One is Manglik and the other is not. Can they marry?",
+    "a": "Many couples like this are married. Some families look for a match where both are Manglik, and others do a small puja before the wedding. There are many exceptions to the rule. Show both full charts to an astrologer before you say yes or no.",
+    "links": [
+      {
+        "text": "Match two Kundalis",
+        "href": "/kundali/matching"
+      },
+      {
+        "text": "What the 36 points mean",
+        "href": "/guides/kundali-matching-what-36-points-mean"
+      }
+    ]
+  },
+  {
+    "id": "jeelakarra",
+    "topic": "marriage",
+    "q": "Why do they put jeelakarra bellam on the head at a Telugu wedding?",
+    "a": "It is a paste of cumin and jaggery. The bride and the groom place it on each other's head at the exact muhurtham. Once mixed, the two cannot be separated, and that is the wish for the couple. Many elders say they are married from that minute.",
+    "links": [
+      {
+        "text": "Telugu wedding rituals",
+        "href": "/guides/wedding-rituals-explained"
+      },
+      {
+        "text": "Vivaham guide",
+        "href": "/pujas/vivaham"
+      }
+    ]
+  },
+  {
+    "id": "same-gotram",
+    "topic": "marriage",
+    "q": "Can two people of the same gotram marry?",
+    "a": "By custom, most Telugu families do not marry within the same gotram, because the two are seen as brother and sister. That is why it is asked at the very start. If you find out later, talk to both families and to a pandit you trust. Do not hide it.",
+    "links": [
+      {
+        "text": "Telugu wedding rituals",
+        "href": "/guides/wedding-rituals-explained"
+      }
+    ]
+  },
+  {
+    "id": "gruhapravesam-ready",
+    "topic": "new-home",
+    "q": "What do I keep ready for Gruhapravesam?",
+    "a": "Keep the deity's picture, a kalasham, a lamp, turmeric, kumkum, rice, coconuts, flowers, mango leaves, a pumpkin, milk and a new vessel to boil it. Test the stove and the water. Carry a broom, mats, matches and some chairs. The pandit gives a separate list for the homam.",
+    "links": [
+      {
+        "text": "Gruhapravesam checklist",
+        "href": "/guides/gruhapravesam-checklist"
+      },
+      {
+        "text": "Gruhapravesam guide",
+        "href": "/pujas/gruhapravesam"
+      }
+    ]
+  },
+  {
+    "id": "rented-house",
+    "topic": "new-home",
+    "q": "Do we need a Gruhapravesam for a rented house?",
+    "a": "Most families keep it small. Walk in with the deity's picture, light a lamp, worship Ganesha, boil milk and cook one sweet. It takes about an hour, and you can do it yourselves. Choose a good day, and do not begin in Rahu Kalam.",
+    "links": [
+      {
+        "text": "Gruhapravesam checklist",
+        "href": "/guides/gruhapravesam-checklist"
+      },
+      {
+        "text": "Today's Panchangam",
+        "href": "/panchangam"
+      }
+    ]
+  },
+  {
+    "id": "boil-milk",
+    "topic": "new-home",
+    "q": "Why do we boil milk in a new house?",
+    "a": "The milk rises and spills over the edge of the new vessel. It is a wish that food and money in the house will always be more than enough. The same milk goes into sweet rice, which is offered first and then shared. Turn off the gas when it spills, and keep small children away from the stove.",
+    "links": [
+      {
+        "text": "Gruhapravesam checklist",
+        "href": "/guides/gruhapravesam-checklist"
+      }
+    ]
+  },
+  {
+    "id": "move-later",
+    "topic": "new-home",
+    "q": "Can we do Gruhapravesam now and move in later?",
+    "a": "Yes, many people do. Some families sleep in the new house for one or three nights and then lock it. Others go there in the evening to light a lamp until they move. Ask your pandit what your family does. Do not leave a lamp burning in an empty house.",
+    "links": [
+      {
+        "text": "Gruhapravesam checklist",
+        "href": "/guides/gruhapravesam-checklist"
+      },
+      {
+        "text": "Muhurtham finder",
+        "href": "/muhurtham"
+      }
+    ]
+  },
+  {
+    "id": "no-cow",
+    "topic": "new-home",
+    "q": "We live in a flat. What if we cannot bring a cow for Gruhapravesam?",
+    "a": "Many families in flats do it without a cow. Some do the cow puja at the main gate, or visit a goshala (a home for cows) the day before. The family then walks in with the deity's picture and the kalasham. Please do not bring a cow up in a lift.",
+    "links": [
+      {
+        "text": "Gruhapravesam checklist",
+        "href": "/guides/gruhapravesam-checklist"
+      },
+      {
+        "text": "Gruhapravesam guide",
+        "href": "/pujas/gruhapravesam"
+      }
+    ]
+  },
+  {
+    "id": "date-or-tithi",
+    "topic": "remembrance",
+    "q": "Is the yearly ceremony done by date or by tithi?",
+    "a": "By tithi, so it falls on a different English date each year. Write down the date, the time and the place of the passing. From these the pandit finds the month, the paksham (bright or dark half) and the tithi. The reminders page can show you the next ten years.",
+    "links": [
+      {
+        "text": "Family reminders",
+        "href": "/reminders"
+      },
+      {
+        "text": "Aabdhikam guide",
+        "href": "/pujas/aabdhikam"
+      }
+    ]
+  },
+  {
+    "id": "missed-masikam",
+    "topic": "remembrance",
+    "q": "We missed a masikam. What do we do now?",
+    "a": "Masikam is the monthly rite in the first year. Call your pandit and tell him which month you missed. He will give another day for it. Families miss a date because of illness, travel or a wrong count, and pandits know this. Please do not blame yourself or anyone at home.",
+    "links": [
+      {
+        "text": "Masikam guide",
+        "href": "/pujas/masikam"
+      },
+      {
+        "text": "The first year of remembrance",
+        "href": "/guides/first-year-remembrance"
+      }
+    ]
+  },
+  {
+    "id": "who-can-do",
+    "topic": "remembrance",
+    "q": "There is no son. Who can do the yearly ceremony?",
+    "a": "It depends on the family and the pandit. In many homes a brother, a nephew, a son-in-law or a daughter's son sits for it. Some pandits today also guide a daughter to do it herself. Ask early, so that the person can keep the day free.",
+    "links": [
+      {
+        "text": "Aabdhikam guide",
+        "href": "/pujas/aabdhikam"
+      },
+      {
+        "text": "The first year of remembrance",
+        "href": "/guides/first-year-remembrance"
+      }
+    ]
+  },
+  {
+    "id": "festivals-first-year",
+    "topic": "remembrance",
+    "q": "Can we celebrate festivals in the first year after a death?",
+    "a": "Many families light the lamp and do the daily puja, but leave out new vratams and big celebrations for a year. In some homes the gap is shorter. Ask the elders what your family did before. Children can still have a sweet and a quiet festival day.",
+    "links": [
+      {
+        "text": "The first year of remembrance",
+        "href": "/guides/first-year-remembrance"
+      }
+    ]
+  },
+  {
+    "id": "what-is-swayampakam",
+    "topic": "remembrance",
+    "q": "What is swayampakam?",
+    "a": "It is raw rice, dal, vegetables, ghee and dakshina, given to a pandit who cooks the meal himself. Families give it on a remembrance day when they cannot cook or host. Ask the pandit for the list, and ask what time to bring it.",
+    "links": [
+      {
+        "text": "Swayampakam guide",
+        "href": "/pujas/swayampakam"
+      }
+    ]
+  },
+  {
+    "id": "avoid-in-rahu-kalam",
+    "topic": "panchangam",
+    "q": "What should we not do in Rahu Kalam?",
+    "a": "Do not start something new, such as a trip, a purchase, a new job or signing a paper. Work that has already started goes on. Cooking, school, office and hospital visits do not stop. The time changes with the weekday and with the sunrise in your town.",
+    "links": [
+      {
+        "text": "Today's Panchangam",
+        "href": "/panchangam"
+      },
+      {
+        "text": "How to read a Panchangam",
+        "href": "/guides/how-to-read-a-panchangam"
+      }
+    ]
+  },
+  {
+    "id": "two-tithis",
+    "topic": "panchangam",
+    "q": "Why does the calendar show two tithis on one day?",
+    "a": "A tithi can end at any hour. Until that time it is the first one, and after that it is the next one. For most pujas, families take the tithi that is running at sunrise. A few festivals look at noon, evening or midnight.",
+    "links": [
+      {
+        "text": "How to read a Panchangam",
+        "href": "/guides/how-to-read-a-panchangam"
+      },
+      {
+        "text": "Today's Panchangam",
+        "href": "/panchangam"
+      }
+    ]
+  },
+  {
+    "id": "varjyam",
+    "topic": "panchangam",
+    "q": "What are Varjyam and Durmuhurtham?",
+    "a": "They are short times that people avoid for new work. Durmuhurtham depends on the weekday. It comes once or twice in a day, for about 48 minutes each. Varjyam depends on the nakshatram, so it can also come at night. It lasts a little over 90 minutes.",
+    "links": [
+      {
+        "text": "Today's Panchangam",
+        "href": "/panchangam"
+      },
+      {
+        "text": "How to read a Panchangam",
+        "href": "/guides/how-to-read-a-panchangam"
+      }
+    ]
+  },
+  {
+    "id": "abroad",
+    "topic": "panchangam",
+    "q": "I live abroad. Should I follow the tithi in India or in the USA?",
+    "a": "Many families follow the tithi of the town where they live. Some follow India, so that everyone does the puja on the same date. Ask your elders once, and then keep to one way. Our Panchangam works for towns in India and for big cities abroad.",
+    "links": [
+      {
+        "text": "Today's Panchangam",
+        "href": "/panchangam"
+      },
+      {
+        "text": "Family reminders",
+        "href": "/reminders"
+      }
+    ]
+  },
+  {
+    "id": "calendar-differs",
+    "topic": "panchangam",
+    "q": "Why is your time different from my printed calendar?",
+    "a": "A printed calendar is made for one city. Sunrise in your town may be some minutes earlier or later, and the other times move with it. Some calendars also follow older rules. If your family uses one calendar for every puja, stay with that one.",
+    "links": [
+      {
+        "text": "How to read a Panchangam",
+        "href": "/guides/how-to-read-a-panchangam"
+      },
+      {
+        "text": "Today's Panchangam",
+        "href": "/panchangam"
+      }
+    ]
+  },
+  {
+    "id": "no-birth-time",
+    "topic": "kundali",
+    "q": "I do not know my birth time. Can I make a Kundali?",
+    "a": "Yes, in part. Choose 12 noon. The rashi and nakshatram are often still right, because the Moon moves slowly. Do not read the lagna and the houses, because they change about every two hours. Look for the time in the hospital record, or ask an elder.",
+    "links": [
+      {
+        "text": "Make a free Kundali",
+        "href": "/kundali"
+      }
+    ]
+  },
+  {
+    "id": "rashi-or-sign",
+    "topic": "kundali",
+    "q": "Why is my rashi different from my zodiac sign?",
+    "a": "The sign in English newspapers comes from the Sun on your birthday. Our rashi comes from the place of the Moon when you were born, and it uses a different zodiac. So a person can be Leo in the newspaper and Karkataka at home. Your free Kundali shows the rashi.",
+    "links": [
+      {
+        "text": "Make a free Kundali",
+        "href": "/kundali"
+      }
+    ]
+  },
+  {
+    "id": "sade-sati",
+    "topic": "kundali",
+    "q": "What is Sade Sati, and should I worry?",
+    "a": "It is the seven and a half years when Shani (Saturn) goes through the rashi before yours, your own and the next one. Telugu homes call it Elinati Shani. It comes to everyone two or three times in a lifetime. Many people marry or buy a house in those years, so please do not be scared.",
+    "links": [
+      {
+        "text": "Make a free Kundali",
+        "href": "/kundali"
+      }
+    ]
+  },
+  {
+    "id": "big-dosham",
+    "topic": "kundali",
+    "q": "An astrologer said I have a big dosham. What should I do?",
+    "a": "Do not pay for a costly puja on the same day. Make your free Kundali and see if the dosham is present, and what reduces it. Then ask a second astrologer who does not sell remedies. Trouble with health or law needs a doctor or a lawyer.",
+    "links": [
+      {
+        "text": "Make a free Kundali",
+        "href": "/kundali"
+      }
+    ]
+  },
+  {
+    "id": "gemstone",
+    "topic": "kundali",
+    "q": "Which gemstone should I wear?",
+    "a": "By custom the stone is chosen from your lagna, the rashi that was rising when you were born. So you need an exact birth time. Your free Kundali shows the stone, the metal, the finger and the day. A stone does not change your life by itself. Do not spend much on one, and ask someone who does not sell stones.",
+    "links": [
+      {
+        "text": "Make a free Kundali",
+        "href": "/kundali"
+      }
+    ]
+  },
+  {
+    "id": "is-it-free",
+    "topic": "website",
+    "q": "Is everything on this website free?",
+    "a": "Yes. The guides, Panchangam, muhurtham finder, Kundali, matching, reminders and japa counter are free, and you do not need an account. Booking and longer PDF reports will cost money when they open. You will see the amount before you say yes.",
+    "links": [
+      {
+        "text": "Today's Panchangam",
+        "href": "/panchangam"
+      },
+      {
+        "text": "Make a free Kundali",
+        "href": "/kundali"
+      }
+    ]
+  },
+  {
+    "id": "birth-details",
+    "topic": "website",
+    "q": "Do you keep my birth details?",
+    "a": "No. Your own phone works out the Kundali, the matching and the reminders. The names, dates and places you type there are not sent to us. If you choose to save your Kundali, it stays in that browser only. You can remove it on the same page.",
+    "links": [
+      {
+        "text": "Make a free Kundali",
+        "href": "/kundali"
+      }
+    ]
+  },
+  {
+    "id": "saved-list-gone",
+    "topic": "website",
+    "q": "My saved reminders are gone. Where are they?",
+    "a": "Plans, reminders and saved Kundalis stay in the browser where you made them. Open the same browser on the same phone. A private window does not keep them, and clearing the browser removes them. Add each date to your phone's calendar too, so that you do not lose it.",
+    "links": [
+      {
+        "text": "Family reminders",
+        "href": "/reminders"
+      }
+    ]
+  },
+  {
+    "id": "get-app",
+    "topic": "website",
+    "q": "Where can I download the Mister Pandit app?",
+    "a": "The apps are not in the Play Store or the App Store yet. We are still testing them. Until then, open this website in your phone's browser and choose Add to Home Screen. It opens like an app and uses almost no space.",
+    "links": [
+      {
+        "text": "Today's Panchangam",
+        "href": "/panchangam"
+      }
+    ]
+  },
+  {
+    "id": "contact-us",
+    "topic": "website",
+    "q": "How do I contact you with a question or a mistake I found?",
+    "a": "Use the contact page. Our message box there opens soon. Until then, write down the page and the line, so that you can tell us later. If a ritual here is different from what your family does, your family's way is also right.",
+    "links": [
+      {
+        "text": "Contact us",
+        "href": "/contact"
+      }
+    ]
+  }
+]

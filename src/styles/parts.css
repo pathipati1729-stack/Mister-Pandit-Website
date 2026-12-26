@@ -1,0 +1,87 @@
+.crumbs ol { display: flex; flex-wrap: wrap; gap: 4px 0; font-size: .9375rem; color: var(--muted); }
+.crumbs li:not(:last-child)::after { content: "/"; margin-inline: 10px; color: #a9b2c6; }
+/* On a phone only the way back is shown. The name of the page stands in the heading below. */
+@media (max-width: 560px) { .crumbs li:not(:nth-last-child(2)), .crumbs li:nth-last-child(2)::after { display: none; } .crumbs li:nth-last-child(2)::before { content: "\2039"; margin-right: 8px; } }
+.crumbs a { text-underline-offset: 4px; }
+.dots li { position: relative; padding-left: 24px; }
+.dots li + li { margin-top: 10px; }
+.dots li::before { content: ""; position: absolute; left: 4px; top: .62em; width: 8px; height: 8px; border-radius: 50%; background: var(--orange); }
+.checks { display: grid; gap: 14px 32px; }
+.checks li { display: grid; grid-template-columns: 24px minmax(0, 1fr); gap: 12px; align-items: start; }
+.checks .i { margin-top: 5px; color: var(--leaf); stroke-width: 2.4; }
+.note { padding: 18px 22px; background: var(--sandal); border-radius: 16px; }
+.without-js.note { margin-top: 18px; background: #fff; border: 1px solid var(--line); }
+.mantra { padding: 26px clamp(20px, 3vw, 34px); border-radius: var(--r); background: var(--sandal); }
+.mantra p + p { margin-top: 12px; }
+.mantra p:first-of-type { font: 700 1.375rem/1.7 var(--head); color: var(--ink); white-space: pre-line; }
+.mantra .sa { font-size: 1.1875rem; line-height: 1.8; white-space: pre-line; }
+.mantra .roman { color: var(--muted); font-style: italic; white-space: pre-line; }
+.steps { counter-reset: step; display: grid; gap: 26px; }
+.steps li { counter-increment: step; position: relative; padding-left: 60px; }
+.steps li::before { content: counter(step); position: absolute; left: 0; top: -2px; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 34%; background: var(--sandal-2); font: 600 1.0625rem/1 var(--head); color: var(--rust); }
+.steps h3, .steps .step-name { display: block; margin-bottom: 4px; font: 600 1.125rem/1.35 var(--head); }
+.faq { border-top: 1px solid var(--line); }
+.faq details { border-bottom: 1px solid var(--line); }
+.faq summary { display: flex; justify-content: space-between; gap: 20px; padding: 20px 0; font: 600 1.0938rem/1.4 var(--head); color: var(--ink); cursor: pointer; list-style: none; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary .i { flex: none; color: var(--rust); transition: transform .15s; }
+.faq details[open] summary .i { transform: rotate(45deg); }
+.faq details p { padding: 0 44px 22px 0; }
+.scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+th, td { padding: 13px 16px 13px 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+thead th { font-family: var(--head); font-weight: 600; color: var(--ink); border-bottom-color: var(--ink); }
+tbody th { font-weight: 600; color: var(--ink); }
+
+.find { position: relative; display: flex; align-items: center; width: min(100%, 520px); border: 1.5px solid #c5cddd; border-radius: 18px; background: #fff; padding: 6px 6px 6px 18px; gap: 10px; color: var(--muted); }
+.find:focus-within { border-color: var(--indigo); box-shadow: 0 0 0 3px rgb(30 42 120 / .15); }
+.find input { flex: 1; min-width: 0; min-height: 46px; border: 0; background: none; color: var(--ink); outline: none; }
+.find input::placeholder { color: var(--muted); text-overflow: ellipsis; }
+.find .i { flex: none; }
+.tile-photo { border-radius: 34%; aspect-ratio: 1; }
+
+.field { display: grid; gap: 6px; }
+/* A legend is no part of the grid, so it needs its own space. */
+.field > legend { margin-bottom: 8px; }
+.field > label, .field > legend { font-weight: 500; color: var(--ink); }
+.input, .field input:not([type="checkbox"], [type="radio"]), .field select, .field textarea { width: 100%; min-height: 54px; padding: 12px 16px; background: #fff; border: 1.5px solid #b9c2d6; border-radius: var(--r-s); color: var(--ink); }
+select { appearance: none; padding-right: 46px !important; background: #fff url("art/down.svg") no-repeat right 15px center !important; text-overflow: ellipsis; }
+.field textarea { min-height: 110px; line-height: 1.5; }
+.field input:focus, .field select:focus, .field textarea:focus, .input:focus { outline: 3px solid rgb(30 42 120 / .2); outline-offset: 0; border-color: var(--indigo); }
+.field small { color: var(--muted); font-size: .9375rem; line-height: 1.45; }
+.field .error { color: #a42a0c; font-weight: 500; }
+.field [aria-invalid="true"] { border-color: #a42a0c; }
+.choices { display: flex; flex-wrap: wrap; gap: 10px; }
+.choice { position: relative; }
+.choice input { position: absolute; opacity: 0; inset: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; }
+.choice span { display: inline-flex; align-items: center; gap: 8px; min-height: 46px; padding: 9px 16px; border: 1.5px solid #b9c2d6; border-radius: 14px; background: #fff; color: var(--ink); line-height: 1.3; }
+.choice input:checked + span { background: var(--ink); border-color: var(--ink); color: #fff; }
+.choice input:focus-visible + span { outline: 3px solid var(--indigo); outline-offset: 3px; }
+dialog { width: min(560px, calc(100vw - 32px)); max-height: min(720px, calc(100dvh - 32px)); padding: 0; border: 0; border-radius: 24px; color: inherit; box-shadow: 0 30px 80px -20px rgb(16 26 66 / .5); }
+dialog::backdrop { background: rgb(16 26 66 / .55); }
+.dialog-body { padding: 26px; display: grid; gap: 18px; }
+.dialog-head { display: flex; justify-content: space-between; align-items: start; gap: 16px; }
+.icon-button { display: grid; place-items: center; width: 46px; height: 46px; flex: none; background: none; border: 1.5px solid var(--line); border-radius: 14px; color: var(--ink); }
+.icon-button:hover { background: var(--sandal); }
+
+/* Fingers need more room than a mouse. The extra height does not move anything around it. */
+@media (pointer: coarse) {
+  .more { padding-block: 10px; margin-block: -4px; }
+  .foot li a { padding-block: 10px; }
+  .crumbs a { display: inline-block; padding: 11px 6px; margin: -11px -6px; }
+  h3 > a, th > a, .star-match li > a, .dots li > a, .checks li a, .link-list li > a:not(.more) { display: inline-block; padding-block: 10px; margin-block: -10px; }
+  input[type="range"] { height: 44px !important; margin-block: -8px; }
+  .tick { padding-block: 5px; }
+}
+/* The smallest phones: long names such as Satyanarayana still fit into half the width. */
+@media (max-width: 350px) {
+  .cards { column-gap: 14px; }
+  .graha-table { font-size: .8438rem; }
+  .wedding-two table { font-size: .9375rem; } .wedding-two :is(th, td) { padding-right: 8px; }
+  .fest-year h3 { font-size: 1.0625rem; }
+  .star-turn b { font-size: .9375rem; overflow-wrap: anywhere; }
+  .cards :is(h2, h3), .fest-guides b { font-size: 1rem; }
+  .wall-turn { gap: 10px; } .wall-turn a { padding: 10px 12px; min-width: 0; } .wall-turn b { font-size: 1rem; }
+  .fest-guides a, .fest-guides a:only-child { grid-template-columns: 104px minmax(0, 1fr); gap: 14px; }
+  .day-list .nowrap { white-space: normal; }
+}

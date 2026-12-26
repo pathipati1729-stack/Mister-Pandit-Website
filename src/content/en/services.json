@@ -1,0 +1,496 @@
+{
+  "title": "Our services",
+  "description": "Pandit booking, daily puja, temple puja, online puja, Kundali and quick answers. See what is ready now and what is coming soon.",
+  "intro": "Choose what you need. Some of these work today. For the others, you can read how they will work.",
+  "items": [
+    {
+      "slug": "pandit-booking",
+      "name": "Pandit booking",
+      "ready": false,
+      "image": "service-pandit",
+      "card": "A pandit comes to your home and does the puja with your family.",
+      "title": "A pandit at your home, for the puja you choose",
+      "intro": "For a house warming, a wedding, a naming day, a homam or a yearly remembrance. You will choose the puja, the date and the language. We will find a pandit who does it the way your family is used to.",
+      "today": "Booking opens soon. You can plan the whole puja today and save the plan.",
+      "action": {
+        "text": "Plan your puja",
+        "href": "/book"
+      },
+      "second": {
+        "text": "See all pujas",
+        "href": "/pujas"
+      },
+      "flow": [
+        {
+          "title": "Choose the puja",
+          "text": "Pick from 40 guides. Each one tells you the steps, the time it takes and what to keep ready."
+        },
+        {
+          "title": "Tell us the date and place",
+          "text": "Give the day, the area pincode and the language you speak at home. If you have no date, ask for help with the muhurtham."
+        },
+        {
+          "title": "See the pandit and the full cost",
+          "text": "Before you say yes, you see who is coming, what is included and the total amount."
+        },
+        {
+          "title": "Get ready",
+          "text": "You get the samagri list. We tell you what the pandit brings and what you buy."
+        },
+        {
+          "title": "Do the puja",
+          "text": "The pandit comes on time, explains the steps and leads the puja with your family."
+        }
+      ],
+      "for": [
+        "You have moved to a new city and do not know a pandit.",
+        "Your family pandit is not free on your date.",
+        "You want a pandit who speaks Telugu, Hindi or English with your guests.",
+        "You have a big puja and need more than one pandit."
+      ],
+      "ready_list": [
+        "Gotram and nakshatram of the main people",
+        "Names of the family members to be read out",
+        "Full address, floor and lift details",
+        "A clean space of about 8 by 8 feet",
+        "Permission from your building if there is a homam"
+      ],
+      "faq": [
+        {
+          "q": "Can I choose the pandit?",
+          "a": "Yes. You will see the pandit's languages, the pujas they do and their experience before you confirm."
+        },
+        {
+          "q": "Who brings the samagri?",
+          "a": "It depends on what you choose. You will always see one clear list of what the pandit brings and what you buy."
+        },
+        {
+          "q": "What if the pandit cannot come?",
+          "a": "We will look for another pandit for the same time and tell you at once. The full rule will be on our cancellation page before booking opens."
+        }
+      ],
+      "links": [
+        "muhurtham",
+        "samagri",
+        "guides"
+      ],
+      "pageTitle": "Telugu pandit booking for a puja at home"
+    },
+    {
+      "slug": "daily-puja",
+      "name": "Daily puja",
+      "ready": false,
+      "image": "service-daily",
+      "card": "A pandit visits every day, or on chosen days, for a short puja.",
+      "title": "A short puja at your home or shop, every day",
+      "intro": "Some homes, shops and offices like a pandit to come each morning. The visit is short: a lamp, flowers, a small naivedyam (food offering) and aarti. You choose the days.",
+      "today": "Daily visits open soon. The six daily puja guides are ready now if you want to do it yourself.",
+      "action": {
+        "text": "See daily pujas",
+        "href": "/occasions/daily-worship"
+      },
+      "second": {
+        "text": "How to do puja at home",
+        "href": "/guides/how-to-do-puja-at-home"
+      },
+      "flow": [
+        {
+          "title": "Choose the puja",
+          "text": "Daily Ganesha puja, evening Lakshmi puja, dhoopa (incense) or a parayanam (reading a holy text). You can mix them over the week."
+        },
+        {
+          "title": "Choose the days and time",
+          "text": "Every day, only Fridays, or for one month. Morning visits are usually between 6 and 10."
+        },
+        {
+          "title": "Meet the pandit once",
+          "text": "The first visit is a little longer. The pandit sees your puja place and learns your family's way."
+        },
+        {
+          "title": "Pause when you travel",
+          "text": "Going away or having a function at home? Pause the visits for those days."
+        },
+        {
+          "title": "Pay for the visits done",
+          "text": "You see each visit in the app, and what you have paid for."
+        }
+      ],
+      "for": [
+        "Elders at home cannot do the puja every day now.",
+        "You open a shop or an office and want a puja before work starts.",
+        "You have a new home and want 41 days of puja.",
+        "Everyone leaves early for work and school."
+      ],
+      "ready_list": [
+        "A clean puja place that is easy to reach",
+        "Lamp oil or ghee, wicks and matches",
+        "Fresh flowers, or ask the pandit to bring them",
+        "Someone at home to open the door",
+        "A small plate for prasadam"
+      ],
+      "faq": [
+        {
+          "q": "How long is one visit?",
+          "a": "Usually 20 to 40 minutes. A parayanam can take longer."
+        },
+        {
+          "q": "Can the same pandit come each day?",
+          "a": "That is our aim. If the pandit is away, we will tell you before we send someone else."
+        },
+        {
+          "q": "Can I stop in the middle of a month?",
+          "a": "Yes. The rule for stopping and for money back will be written clearly before we open."
+        }
+      ],
+      "links": [
+        "daily",
+        "japa",
+        "today"
+      ],
+      "pageTitle": "Daily puja at home or in your shop"
+    },
+    {
+      "slug": "temple-puja",
+      "name": "Temple puja",
+      "ready": false,
+      "image": "service-temple",
+      "card": "A puja at a temple in your name, on the day you ask for.",
+      "title": "A temple puja in your name, even when you cannot go",
+      "intro": "For a birthday, a wedding anniversary, a tithi or a vow. You will give the names, gotram and nakshatram. The puja is done at the temple, and you get a message when it is over.",
+      "today": "We have not opened temple pujas yet. We will only list a temple after it has agreed to work with us.",
+      "action": {
+        "text": "Find the tithi",
+        "href": "/panchangam"
+      },
+      "second": {
+        "text": "Save a yearly reminder",
+        "href": "/reminders"
+      },
+      "flow": [
+        {
+          "title": "Choose the temple and seva",
+          "text": "See the temple, the pujas it offers and the days they are done."
+        },
+        {
+          "title": "Give the names",
+          "text": "Name, gotram and nakshatram for each person in the sankalpam."
+        },
+        {
+          "title": "Choose the day",
+          "text": "A date, a tithi, or your birth nakshatram."
+        },
+        {
+          "title": "The puja is done",
+          "text": "The temple's own priest (archaka) does the puja with your names."
+        },
+        {
+          "title": "You hear from us",
+          "text": "You get a message after the puja. If the temple sends prasadam, we tell you when it will reach you."
+        }
+      ],
+      "for": [
+        "You live far away from the temple your family goes to.",
+        "An elder cannot travel or stand in a long line.",
+        "You want a puja on a birthday or a remembrance day.",
+        "You made a vow and want to complete it."
+      ],
+      "ready_list": [
+        "The names, in the order you want them read",
+        "Gotram, or ask an elder if you are not sure",
+        "Nakshatram and rashi. Your free Kundali shows both",
+        "The day or tithi you want",
+        "Address, if prasadam is sent"
+      ],
+      "faq": [
+        {
+          "q": "I do not know my gotram. What do I say?",
+          "a": "Many temples use Kashyapa gotram when a family does not know theirs. Ask an elder first, then the temple."
+        },
+        {
+          "q": "Will I get a video?",
+          "a": "Many temples do not allow filming inside. We will show for each temple what is allowed."
+        },
+        {
+          "q": "Do you own or speak for any temple?",
+          "a": "No. Temples run their own pujas. We will only help you ask for one."
+        }
+      ],
+      "links": [
+        "today",
+        "reminders",
+        "ask"
+      ],
+      "pageTitle": "Temple puja in your name"
+    },
+    {
+      "slug": "online-puja",
+      "name": "Online puja",
+      "ready": false,
+      "image": "service-online",
+      "card": "The pandit does the puja and you join by video from anywhere.",
+      "title": "Join the puja by video, wherever you live",
+      "intro": "The parents are in Hyderabad, a son is in Dallas and a daughter is in Sydney. The pandit does the puja in one place and everyone joins on video. You say your own names and gotram, and get the recording later.",
+      "today": "Online pujas open soon. Use the Panchangam for your own city to see the right tithi where you live.",
+      "action": {
+        "text": "Panchangam for your city",
+        "href": "/panchangam"
+      },
+      "second": {
+        "text": "Plan your puja",
+        "href": "/book"
+      },
+      "flow": [
+        {
+          "title": "Choose the puja",
+          "text": "Not every puja works on video. We mark the ones that do."
+        },
+        {
+          "title": "Choose a time that suits everyone",
+          "text": "We show the time in India and in your city side by side."
+        },
+        {
+          "title": "Set your phone",
+          "text": "Keep the phone on a small stand near your lamp. Sit on a mat in front of it."
+        },
+        {
+          "title": "Take part",
+          "text": "You say your name and gotram, and follow the pandit step by step."
+        },
+        {
+          "title": "Keep the video",
+          "text": "You get the recording of the puja. Only your family sees it."
+        }
+      ],
+      "for": [
+        "You live outside India and cannot find a Telugu pandit.",
+        "Your family lives in different cities and wants to sit together.",
+        "You cannot travel for a yearly tithi.",
+        "A baby or an elder at home makes travel hard."
+      ],
+      "ready_list": [
+        "Phone, charger and good internet",
+        "A small lamp, flowers, fruit and water",
+        "Akshata: rice mixed with a little turmeric",
+        "Names and gotram of the family",
+        "A quiet room for one to two hours"
+      ],
+      "faq": [
+        {
+          "q": "Which country's tithi do we follow?",
+          "a": "Many families follow the tithi at the place where they live. Some follow India. Ask your elders. Our Panchangam works for both."
+        },
+        {
+          "q": "Can a wedding or a homam be done online?",
+          "a": "A wedding needs everyone in one place. For a homam, the fire is with the pandit and you watch and give your names."
+        },
+        {
+          "q": "Who can see the video?",
+          "a": "Only the people you share it with. We will never post it."
+        }
+      ],
+      "links": [
+        "today",
+        "muhurtham",
+        "guides"
+      ],
+      "pageTitle": "Online puja: join by video from any country",
+      "description": "The pandit does the puja and you join by video from any country. Online pujas open soon. See the Panchangam for your own city today."
+    },
+    {
+      "slug": "kundali-and-reports",
+      "name": "Kundali and reports",
+      "ready": true,
+      "image": "service-kundali",
+      "card": "Your birth chart, 16 divisional charts, dashas and dosha check.",
+      "title": "Your birth chart, free and in plain words",
+      "intro": "Enter the date, time and place of birth. You see the chart, the nakshatram, the dashas with dates, and a short plain note for each part. Longer PDF reports come later.",
+      "today": "The Kundali, matching, chart comparison and daily rashifal work now and cost nothing.",
+      "action": {
+        "text": "Make a free Kundali",
+        "href": "/kundali"
+      },
+      "second": {
+        "text": "Match two Kundalis",
+        "href": "/kundali/matching"
+      },
+      "flow": [
+        {
+          "title": "Enter the birth details",
+          "text": "Date, time and town of birth. Take the time from the birth certificate if you can."
+        },
+        {
+          "title": "See the chart",
+          "text": "South Indian or North Indian style. Tap a house to read what it stands for."
+        },
+        {
+          "title": "Read the notes",
+          "text": "Lagna, rashi, nakshatram, yogas and doshas, each in a few plain lines."
+        },
+        {
+          "title": "Look at the dates",
+          "text": "See which maha dasha and antar dasha you are in, and what comes after."
+        },
+        {
+          "title": "Print or save it",
+          "text": "Print the page or save it as a PDF from your browser. Take it to your astrologer."
+        }
+      ],
+      "for": [
+        "You want the nakshatram and the first letter for a baby's name.",
+        "You are looking at a marriage proposal.",
+        "Your old handwritten jathakam is lost.",
+        "You want to look at your chart before you meet an astrologer."
+      ],
+      "ready_list": [
+        "Date of birth",
+        "Time of birth, as exact as you can",
+        "Town or city of birth",
+        "For matching: the same details for both people"
+      ],
+      "faq": [
+        {
+          "q": "What if I do not know the birth time?",
+          "a": "The rashi and nakshatram are often still right, because the Moon stays in one nakshatram for about a day. The lagna and the houses need the exact time. Tick that you do not know the time, and we leave the houses out."
+        },
+        {
+          "q": "Which system do you use?",
+          "a": "Lahiri ayanamsa and whole sign houses, as many Telugu astrologers do. The dashas are Vimshottari. The page How we calculate explains these rules."
+        },
+        {
+          "q": "Should I decide a marriage or a job from this?",
+          "a": "No. Use it as one thing to talk about at home. Meet the person, ask questions, and take your own decision."
+        }
+      ],
+      "links": [
+        "kundali",
+        "matching",
+        "rashifal"
+      ],
+      "pageTitle": "Free Telugu Kundali, matching and reports"
+    },
+    {
+      "slug": "ask-mister-pandit",
+      "name": "Ask Mister Pandit",
+      "ready": false,
+      "image": "service-ask",
+      "card": "60 written answers about pujas are ready. A chat comes later.",
+      "title": "Ask a question, get a short answer",
+      "intro": "What do I keep ready for Gruhapravesam? Can we do a homam in a flat? On which side does the lamp go? We have written short answers to 60 common questions.",
+      "today": "The 60 ready answers work now. A chat assistant that answers in Telugu, Hindi and English is coming later.",
+      "action": {
+        "text": "Search the answers",
+        "href": "/ask"
+      },
+      "second": {
+        "text": "How to do puja at home",
+        "href": "/guides/how-to-do-puja-at-home"
+      },
+      "flow": [
+        {
+          "title": "Type your question",
+          "text": "Use your own words. One or two words are enough."
+        },
+        {
+          "title": "Read the answer",
+          "text": "Short and plain, with a link to the full guide."
+        },
+        {
+          "title": "Go to the right page",
+          "text": "Open the puja guide, the Panchangam or the muhurtham finder from the answer."
+        },
+        {
+          "title": "Ask the chat, later",
+          "text": "The assistant will use the same guides. It will tell you when a question needs a real pandit."
+        },
+        {
+          "title": "Talk to a pandit",
+          "text": "For your family's own custom, a person is better than a machine. Ask your pandit."
+        }
+      ],
+      "for": [
+        "You are doing a puja for the first time.",
+        "You have a small doubt on the day of the puja.",
+        "You want to explain a custom to your children.",
+        "You do not want to trouble an elder late at night."
+      ],
+      "ready_list": [
+        "The name of the puja, if you know it",
+        "The date you are thinking of",
+        "Your question in a few words"
+      ],
+      "faq": [
+        {
+          "q": "Will the chat replace my pandit?",
+          "a": "No. It will help with common questions. Your family pandit knows your customs."
+        },
+        {
+          "q": "Can I ask in Telugu?",
+          "a": "The answers are in English first. Telugu and Hindi come next."
+        }
+      ],
+      "links": [
+        "ask",
+        "guides",
+        "today"
+      ],
+      "pageTitle": "Quick answers about pujas: Ask Mister Pandit",
+      "description": "Quick answers about pujas, samagri, muhurtham and customs. 60 written answers are ready now. A chat in Telugu, Hindi and English comes later."
+    }
+  ],
+  "text": {
+    "flow": "How it will work",
+    "flowReady": "How it works",
+    "for": "Good for you if",
+    "ready": "Keep these ready",
+    "faq": "Questions",
+    "others": "Other services",
+    "todayTitle": "What you can do today",
+    "links": {
+      "muhurtham": [
+        "Muhurtham finder",
+        "/muhurtham"
+      ],
+      "samagri": [
+        "How to shop for samagri",
+        "/guides/samagri-shopping-list"
+      ],
+      "guides": [
+        "All articles",
+        "/guides"
+      ],
+      "daily": [
+        "Daily pujas",
+        "/occasions/daily-worship"
+      ],
+      "japa": [
+        "Japa counter",
+        "/japa"
+      ],
+      "today": [
+        "Today's Panchangam",
+        "/panchangam"
+      ],
+      "reminders": [
+        "Family reminders",
+        "/reminders"
+      ],
+      "ask": [
+        "Questions and answers",
+        "/ask"
+      ],
+      "kundali": [
+        "Free Kundali",
+        "/kundali"
+      ],
+      "matching": [
+        "Kundali matching",
+        "/kundali/matching"
+      ],
+      "rashifal": [
+        "Daily rashifal",
+        "/rashifal"
+      ]
+    }
+  },
+  "pageTitle": "Puja services: pandit booking, daily, temple and online puja"
+}

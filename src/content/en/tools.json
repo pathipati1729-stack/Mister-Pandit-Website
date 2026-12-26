@@ -1,0 +1,667 @@
+{
+  "place": {
+    "title": "Choose your place",
+    "label": "Town or city",
+    "hint": "Type the first letters. We have every Indian town above 15,000 people and big cities abroad.",
+    "useMine": "Use my location",
+    "finding": "Finding your town. We do not see where you are.",
+    "blocked": "We could not get your location. Please type your town.",
+    "close": "Close"
+  },
+  "panchangam": {
+    "title": "Today's Panchangam",
+    "pageTitle": "Today's Panchangam: tithi, nakshatram, Rahu Kalam",
+    "description": "Tithi, nakshatram, Rahu Kalam, Varjyam, Durmuhurtham and sunrise for your own town, for today or any other date.",
+    "lede": "All times are for the town you choose.",
+    "tithi": "Tithi",
+    "nakshatra": "Nakshatram",
+    "yoga": "Yogam",
+    "karana": "Karanam",
+    "sunrise": "Sunrise",
+    "sunset": "Sunset",
+    "moonrise": "Moonrise",
+    "moonset": "Moonset",
+    "none": "Not on this day",
+    "until": "until {time}",
+    "from": "from {time}",
+    "now": "Now {time}",
+    "rahu": "Rahu Kalam",
+    "yama": "Yamagandam",
+    "gulika": "Gulika",
+    "dur": "Durmuhurtham",
+    "varjyam": "Varjyam",
+    "abhijit": "Abhijit",
+    "amrita": "Amrita Kalam",
+    "brahma": "Brahma Muhurtham",
+    "keyGood": "Good time",
+    "keyBad": "Avoid new work",
+    "keyMid": "Gulika, avoid if you can",
+    "day": "Date",
+    "before": "Previous day",
+    "after": "Next day",
+    "today": "Today",
+    "place": "Place",
+    "change": "Change",
+    "timesTitle": "Good times and times to avoid",
+    "good": "Good times",
+    "bad": "Better to avoid",
+    "yearTitle": "Month and year",
+    "samvatsara": "Samvatsaram",
+    "ayana": "Ayanam",
+    "ritu": "Ruthuvu",
+    "month": "Masam",
+    "paksha": "Paksham",
+    "sunRashi": "Sun in",
+    "moonRashi": "Moon in",
+    "shaka": "Shaka year",
+    "vikram": "Vikram year",
+    "special": "Special today",
+    "nothing": "The Sun does not rise or set here on this day, so there is no Panchangam.",
+    "learnTitle": "How to read this page",
+    "learn": [
+      {
+        "q": "What is the tithi?",
+        "a": "The tithi is the day counted by the Moon. It can change at any hour, so look at the time next to it. For most pujas, families use the tithi at sunrise."
+      },
+      {
+        "q": "What do I do during Rahu Kalam?",
+        "a": "Go on with your normal work. Families only avoid starting something new, such as a trip, a big purchase or a signing."
+      },
+      {
+        "q": "What are Varjyam and Durmuhurtham?",
+        "a": "Two more short times that people avoid for new work. Varjyam comes from the nakshatram. Durmuhurtham comes from the weekday."
+      },
+      {
+        "q": "Why is my printed calendar a few minutes different?",
+        "a": "Most printed calendars are made for one city. Some use older rules. Sunrise in Tirupati and Srikakulam is not the same, so the times change too."
+      }
+    ],
+    "linksTitle": "More from the Panchangam",
+    "running": {
+      "bad": "{name} is running now, until {time}. Wait a little before you start something new.",
+      "mid": "{name} is running now, until {time}. Avoid new work if you can.",
+      "good": "{name} is running now, until {time}. It is a good time to begin.",
+      "next": "Nothing to avoid right now. {name} starts at {time}.",
+      "free": "There is nothing more to avoid today."
+    }
+  },
+  "calendar": {
+    "title": "Telugu month calendar",
+    "pageTitle": "Telugu calendar for any month and town",
+    "description": "A Telugu wall calendar for any month: tithi, nakshatram and festivals for every day, for your own town.",
+    "lede": "The wall calendar, for any month and any town. Tap a day to open its full Panchangam.",
+    "prev": "Previous month",
+    "next": "Next month",
+    "thisMonth": "This month",
+    "working": "Preparing the month",
+    "print": "Print this month"
+  },
+  "festivals": {
+    "title": "Telugu festival dates",
+    "pageTitle": "Telugu festivals 2027: all dates and vratam days",
+    "description": "Telugu festival dates for 2026, 2027 and 2028: Ugadi, Vinayaka Chavithi, Varalakshmi Vratam, Karthika Pournami, Ekadashi, Pradosham and more.",
+    "lede": "Festivals and vratam days, with the weekday, so that you can plan leave and travel.",
+    "year": "Year",
+    "groups": {
+      "main": "Festivals",
+      "ekadashi": "Ekadashi",
+      "moon": "Pournami and Amavasya",
+      "shiva": "Pradosham and Shivaratri",
+      "sankranti": "Sankranti days"
+    },
+    "show": "Show",
+    "note": "These dates are for {place}. In another country a festival can fall one day earlier or later.",
+    "forMyPlace": "Show the dates for my town",
+    "working": "Preparing the year. This takes a few seconds.",
+    "add": "Add to my calendar",
+    "addAll": "Add this list to my calendar",
+    "past": "This day is over"
+  },
+  "muhurtham": {
+    "title": "Muhurtham finder",
+    "pageTitle": "Muhurtham finder: marriage and Gruhapravesam dates",
+    "description": "Find good days for a wedding, Gruhapravesam, naming day, new shop or vehicle, with the good hours and the reasons.",
+    "lede": "Choose the occasion and the dates. You get the good days, the hours, and why each day was picked.",
+    "event": "What is it for?",
+    "from": "From",
+    "to": "To",
+    "place": "Town",
+    "star": "Birth nakshatram",
+    "starHint": "If you add it, we also check Tarabalam and Chandrabalam.",
+    "starNone": "I do not know",
+    "rashi": "Birth rashi",
+    "go": "Find good days",
+    "working": "Checking each day",
+    "found": "{n} good days found",
+    "foundOne": "1 good day found",
+    "none": "No good day in these dates",
+    "noneText": "This happens in some months, such as Ashadham or Pushyam, for weddings and new homes. Try a longer time, up to 180 days.",
+    "best": "First choice",
+    "good": "Second choice",
+    "hours": "Good hours",
+    "why": "Why this day",
+    "save": "Add to my calendar",
+    "plan": "Plan your puja",
+    "full": "See the Panchangam",
+    "tooLong": "Please choose 180 days or less.",
+    "wrongOrder": "The last date must come after the first date.",
+    "noteTitle": "Before you print the cards",
+    "note": "This finder follows the common Panchangam rules. It does not see everything. For a wedding the pandit also looks at the lagna (the rashi rising at that time) and at both birth charts. Take two or three of these days to your pandit and fix the exact minute together.",
+    "how": [
+      {
+        "q": "What does the finder check?",
+        "a": "Tithi, nakshatram, weekday, month and karanam for the occasion you chose. Then it cuts out Rahu Kalam, Yamagandam, Durmuhurtham and Varjyam from the day."
+      },
+      {
+        "q": "What are Tarabalam and Chandrabalam?",
+        "a": "They compare the day's nakshatram and Moon with your birth nakshatram and rashi. Pandits use them to see if a good day is also good for you."
+      },
+      {
+        "q": "Why are there no days in some months?",
+        "a": "By custom, weddings and Gruhapravesam are not done in some months. They also stop when Guru (Jupiter) or Shukra (Venus) is too close to the Sun to be seen."
+      }
+    ],
+    "weddings": "See the first-choice wedding days of {year}"
+  },
+  "birth": {
+    "name": "Name (you can leave this empty)",
+    "date": "Date of birth",
+    "time": "Time of birth",
+    "unknown": "I do not know the time. Use 12 noon",
+    "place": "Place of birth",
+    "placeHint": "Type the first letters and choose from the list. For a small village, choose the nearest town.",
+    "go": "Make my Kundali",
+    "needDate": "Please enter the date of birth.",
+    "future": "This date is in the future.",
+    "needTime": "Please enter the time, or tick that you do not know it.",
+    "needPlace": "Please choose the place from the list."
+  },
+  "kundali": {
+    "swipe": "Move the table sideways to see all the grahas.",
+    "title": "Free Kundali",
+    "pageTitle": "Free Telugu Kundali (Jathakam) by date of birth",
+    "description": "Make your Telugu or North Indian Kundali free: lagna, rashi, nakshatram, 16 divisional charts, yogas, dosha check and dasha dates.",
+    "lede": "Enter the birth details. Your own phone or computer works out the chart. Nothing is sent to us.",
+    "sampleTitle": "Sample Telugu Kundali: a full birth chart",
+    "sampleDescription": "See a full sample Kundali: chart, grahas, yogas, doshas, dashas and divisional charts, before you make your own.",
+    "sampleLede": "This is a made-up birth, only to show you what you will get.",
+    "makeOwn": "Make a free Kundali",
+    "sampleName": "Sample",
+    "formTitle": "Birth details",
+    "working": "Preparing the chart",
+    "for": "Kundali of {name}",
+    "forYou": "Your Kundali",
+    "edit": "Change the details",
+    "print": "Print or save as PDF",
+    "save": "Save in this browser",
+    "saved": "Saved in this browser",
+    "forget": "Remove from this browser",
+    "noTime": "We do not know the birth time. So the lagna, the gemstones and some yogas and doshas here can be wrong. Please do not use them.",
+    "south": "South Indian",
+    "north": "North Indian",
+    "style": "Chart style",
+    "retroMark": "(R)",
+    "retroNote": "(R) means the graha seems to move backwards.",
+    "short": {
+      "lagna": "La",
+      "sun": "Su",
+      "moon": "Ch",
+      "mars": "Ku",
+      "mercury": "Bu",
+      "jupiter": "Gu",
+      "venus": "Sk",
+      "saturn": "Sa",
+      "rahu": "Ra",
+      "ketu": "Ke"
+    },
+    "sections": {
+      "chart": "Birth chart",
+      "facts": "Main points",
+      "grahas": "The nine grahas",
+      "you": "About you",
+      "houses": "The twelve houses",
+      "yogas": "Yogas",
+      "doshas": "Dosha check",
+      "dasha": "Dasha",
+      "vargas": "16 divisional charts",
+      "gems": "Gemstones by tradition",
+      "birthDay": "The day you were born"
+    },
+    "lagna": "Lagna",
+    "rashi": "Rashi",
+    "nakshatra": "Nakshatram",
+    "pada": "pada {n} of 4",
+    "letter": "First letter for the name",
+    "tithi": "Tithi",
+    "yoga": "Yogam",
+    "karana": "Karanam",
+    "weekday": "Weekday",
+    "sunrise": "Sunrise",
+    "running": "Running dasha",
+    "gana": "Gana",
+    "yoni": "Animal (yoni)",
+    "nadi": "Nadi",
+    "varna": "Varna (of the rashi, not caste)",
+    "vashya": "Vashya",
+    "lord": "Lord",
+    "graha": "Graha",
+    "sign": "Rashi",
+    "degree": "Degree",
+    "house": "House",
+    "state": "State",
+    "retro": "Moving backwards",
+    "combust": "Close to the Sun",
+    "aboutLagna": "{sign} lagna, the rashi rising at your birth",
+    "aboutMoon": "{sign} rashi, where the Moon was at your birth",
+    "houseLine": "House {n}",
+    "empty": "No graha here",
+    "aspects": "These grahas look at this house: {list}",
+    "tapHouse": "Tap a house in the chart, or choose one here. The lord of a house is the graha that owns its rashi.",
+    "strong": "Strong",
+    "moderate": "Medium",
+    "mild": "Light",
+    "noYogas": "None of the common yogas is formed. Many good charts have none.",
+    "active": "Present",
+    "notActive": "Not present",
+    "partly": "Partly",
+    "cancelled": "Reduced because",
+    "periods": "Dates",
+    "now": "Now",
+    "next": "Next",
+    "dashaNow": "A dasha is a time in life that belongs to one graha. You are now in {maha} maha dasha and, inside it, {antar} antar dasha, until {date}.",
+    "maha": "Maha dasha",
+    "antar": "Antar dasha",
+    "start": "From",
+    "end": "To",
+    "age": "Age",
+    "showAntar": "Show the antar dashas",
+    "current": "Now",
+    "vargaPick": "Choose a chart. Each one shows one part of life.",
+    "wear": "{metal}, on the {finger}. First worn on a {day}.",
+    "gemNote": "This is what tradition says for your lagna. A stone does not change your life by itself. Do not spend much on one. Ask an astrologer you trust.",
+    "careTitle": "Please read this",
+    "care": "A Kundali is a tradition. It is not a medical, legal or money report. Do not take a big decision only from it. If something here worries you, talk to an elder or an astrologer who does not sell remedies.",
+    "how": [
+      {
+        "q": "How exact must the birth time be?",
+        "a": "Half an hour hardly changes the rashi and the nakshatram. The lagna, the rashi that rises in the east at birth, changes about every two hours. Some divisional charts change every few minutes. Take the time from the birth certificate."
+      },
+      {
+        "q": "Why is my rashi different from my Sun sign?",
+        "a": "Our rashi is the place of the Moon among the fixed stars. The sign in English newspapers is the place of the Sun, counted from the seasons. So both can be right and still be different."
+      },
+      {
+        "q": "I was born outside India. Will it work?",
+        "a": "Yes. We use the time zone of that city, and also its summer time in the year you were born."
+      }
+    ]
+  },
+  "matching": {
+    "title": "Kundali matching",
+    "pageTitle": "Kundali matching for marriage, 36 points",
+    "description": "Free Kundali matching for marriage: the Ashtakoota score out of 36, the eight kutas one by one, and a Manglik (Kuja dosham) check for both.",
+    "lede": "Enter both birth details. You get the score out of 36, and what each part of it means.",
+    "bride": "Bride",
+    "groom": "Groom",
+    "go": "Match the two charts",
+    "again": "Change the details",
+    "of36": "out of 36",
+    "kuta": "Kuta",
+    "score": "Points",
+    "about": "What it looks at",
+    "manglik": "Manglik check",
+    "brideIs": "Bride",
+    "groomIs": "Groom",
+    "places": "{n} places away",
+    "yes": "Manglik",
+    "no": "Not Manglik",
+    "soft": "Light",
+    "balanced": "Both are alike here, so families usually do not worry about it.",
+    "notBalanced": "Only one of the two is Manglik. Ask your astrologer how your family looks at this.",
+    "neither": "Neither chart is Manglik.",
+    "exception": "By custom a low score is accepted here. Reason",
+    "careTitle": "What the number does not tell you",
+    "care": "The score looks only at the Moon of both people. It does not know their nature, their work, their health or how they treat others. Many happy couples have a low score. Meet, talk and ask questions.",
+    "print": "Print or save as PDF",
+    "share": "Share the score",
+    "shareText": "Kundali matching: {score} out of 36",
+    "how": [
+      {
+        "q": "How many points are good?",
+        "a": "By custom, 18 or more is accepted. 25 or more is seen as good. Families also look at Nadi and Bhakoot, because they carry the most points."
+      },
+      {
+        "q": "The score is low but both families are happy. What now?",
+        "a": "Show both charts to an astrologer, who looks at the full charts and not only at the Moon. There are many exceptions to the rules."
+      },
+      {
+        "q": "Do you keep these details?",
+        "a": "No. Both charts are worked out on your own phone or computer."
+      }
+    ]
+  },
+  "compare": {
+    "title": "Compare two charts",
+    "pageTitle": "Compare two birth charts",
+    "description": "Place two birth charts side by side for friends, parents and children, or business partners. See how the grahas of one fall in the houses of the other.",
+    "lede": "For a couple, a parent and child, two friends, or two people who want to start a business.",
+    "first": "First person",
+    "second": "Second person",
+    "go": "Compare the two charts",
+    "again": "Change the details",
+    "same": "What stands out",
+    "overlay": "{a}'s grahas in {b}'s houses",
+    "dashas": "Dashas now",
+    "house": "House {n}",
+    "person1": "Person 1",
+    "person2": "Person 2",
+    "links": {
+      "same": "{graha} is in the same rashi in both charts.",
+      "together": "{ga} of {a} and {gb} of {b} are in the same rashi.",
+      "opposite": "{ga} of {a} is opposite {gb} of {b}."
+    },
+    "nothing": "There is no close link between the main points. This is common and it is not bad.",
+    "how": [
+      {
+        "q": "Is this the same as matching?",
+        "a": "No. Matching gives a score for marriage. Here you see two full charts and where one person's grahas fall for the other."
+      },
+      {
+        "q": "What do the houses mean here?",
+        "a": "If your friend's Guru (Jupiter) falls in your 9th house, you may learn from them. If it falls in your 2nd house, money and food may be the link."
+      }
+    ]
+  },
+  "prashna": {
+    "title": "Prashna chart",
+    "pageTitle": "Prashna chart for this moment",
+    "description": "See the chart of this very moment for your place: lagna, Moon, tithi, nakshatram and hora. A chart for a question.",
+    "lede": "Prashna means question. When a birth time is not known, astrologers read the chart of the moment a question is asked.",
+    "question": "Your question",
+    "questionHint": "It stays with you. Ask one clear question.",
+    "go": "Show the chart of this moment",
+    "asked": "Asked on {time}, {place}",
+    "lagna": "Lagna now",
+    "moon": "Moon now",
+    "hora": "This hour belongs to",
+    "again": "Ask another question",
+    "print": "Print",
+    "soon": "The written reading is coming later. Today you get the correct chart, which you can show to an astrologer.",
+    "how": [
+      {
+        "q": "How do I use it?",
+        "a": "Think of one real question. Press the button once. Do not press again and again for the same question."
+      },
+      {
+        "q": "What does the astrologer look at?",
+        "a": "First the lagna (the rashi rising in the east) and the Moon. Then the house of the question, for example the 7th for marriage, the 10th for work and the 4th for land or a home."
+      }
+    ]
+  },
+  "rashifal": {
+    "title": "Daily rashifal",
+    "pageTitle": "Rasi phalalu today: rashifal for all 12 rashis",
+    "description": "Today's rashifal (rasi phalalu) for all twelve rashis, from Mesha to Meena, written from the real place of the Moon and the slow grahas.",
+    "lede": "Choose your rashi, the sign where the Moon was when you were born. It is not your Sun sign.",
+    "signTitle": "{sign} rasi phalalu today ({english})",
+    "signDescription": "Today's rashifal for {sign} ({english}): the day, work, money, home and health, from the real place of the Moon.",
+    "today": "Today",
+    "tomorrow": "Tomorrow",
+    "yesterday": "Yesterday",
+    "forDay": "{sign}, {date}",
+    "parts": {
+      "overall": "The day",
+      "work": "Work and study",
+      "money": "Money",
+      "home": "Home",
+      "health": "Health"
+    },
+    "rating": "{n} out of 5",
+    "colour": "Colour",
+    "number": "Number",
+    "time": "Good hours",
+    "why": "Why it says this",
+    "moonIn": "The Moon is in {sign}. Counted from your own rashi, that is place {n}.",
+    "all": "All twelve rashis",
+    "about": "About {sign}",
+    "lord": "Ruling graha",
+    "stars": "Nakshatrams",
+    "notSure": "Not sure about your rashi?",
+    "findOut": "Your free Kundali shows it",
+    "how": [
+      {
+        "q": "How is it written?",
+        "a": "We count how far today's Moon is from your rashi. Then we look at Guru (Jupiter), Shani (Saturn), the Sun, Kuja (Mars) and Rahu. Each place has a fixed text. The same day always gives the same text."
+      },
+      {
+        "q": "Is it only for me?",
+        "a": "No. It is for everyone with the same rashi, about one in twelve people. Read it as a small thought for the day."
+      },
+      {
+        "q": "Should I change my plans because of it?",
+        "a": "No. Go to your exam, your doctor and your interview as planned."
+      }
+    ]
+  },
+  "sky": {
+    "title": "Sky map",
+    "pageTitle": "Live sky map of the nine grahas",
+    "description": "Turn and tilt a live map of the nine grahas in the zodiac. Move the date to see how they travel, or see the sky of your birth.",
+    "lede": "Drag to turn it. Move the slider to see another date.",
+    "label": "The nine grahas in the twelve rashis",
+    "earth": "Earth",
+    "now": "Right now the Moon is in {moon}, in {star} nakshatram. The Sun is in {sun}.",
+    "date": "Date and time",
+    "today": "Now",
+    "play": "Play",
+    "stop": "Stop",
+    "speed": "Speed",
+    "speeds": [
+      "1 day",
+      "1 week",
+      "1 month"
+    ],
+    "mine": "Sky of my birth",
+    "list": "Where they are",
+    "retro": "moving backwards",
+    "hint": "Drag with a finger or the mouse. Use the arrow keys to turn.",
+    "how": [
+      {
+        "q": "Why is the Earth in the middle?",
+        "a": "Astrology looks at the sky as we see it from the Earth. That is why the Sun also moves around the ring here."
+      },
+      {
+        "q": "Why do some grahas move backwards?",
+        "a": "When the Earth passes another planet, that planet seems to go back for a few weeks. This is called vakri or retrograde. The planet does not really turn around."
+      },
+      {
+        "q": "What are Rahu and Ketu?",
+        "a": "They are two points, not planets. The path of the Moon crosses the path of the Sun there. Eclipses happen near them."
+      }
+    ]
+  },
+  "reminders": {
+    "title": "Family reminders",
+    "pageTitle": "Family reminders by nakshatram and tithi",
+    "description": "Find the date of a birthday by nakshatram or a remembrance day by tithi for the next ten years, and save it to your phone's calendar.",
+    "lede": "A tithi comes on a different date every year. Enter the day once and see the dates for the next ten years.",
+    "who": "Name or occasion",
+    "whoHint": "For example: Amma's birthday",
+    "kind": "What do you want to remember?",
+    "kinds": {
+      "nakshatra": "Birthday by nakshatram",
+      "tithi": "Yearly tithi",
+      "date": "Same date each year"
+    },
+    "kindHint": {
+      "nakshatra": "We look for your birth nakshatram in the same Telugu month each year.",
+      "tithi": "For aabdhikam (the yearly remembrance) and other yearly tithis. For a remembrance day, enter the date and time of passing.",
+      "date": "The same calendar date each year."
+    },
+    "date": "Date",
+    "time": "Time",
+    "place": "Place",
+    "go": "Find the dates",
+    "next": "Next: {date}",
+    "days": "in {n} days",
+    "tomorrow": "tomorrow",
+    "today": "today",
+    "list": "The next ten years",
+    "add": "Add to my calendar",
+    "keep": "Keep in my list",
+    "mine": "My list",
+    "remove": "Remove",
+    "empty": "Your list is empty. The dates you keep will show here.",
+    "saveAll": "Add the whole list to my calendar",
+    "privacy": "Your list is saved in this browser only.",
+    "how": [
+      {
+        "q": "Which tithi is taken for a remembrance day?",
+        "a": "Most families use the tithi that was running at the time of passing. Some use the tithi in the afternoon. Tell your pandit the date and the time, and follow your family's way."
+      },
+      {
+        "q": "What happens in an adhika masam year?",
+        "a": "In a year with an extra month, the yearly tithi is usually kept in the regular month. We show the date by that rule."
+      },
+      {
+        "q": "How do I get a message on my phone?",
+        "a": "Press Add to my calendar and open the file. Your phone's own calendar will remind you two days before."
+      }
+    ],
+    "found": {
+      "tithi": "The tithi was {tithi}, {paksha}, in {month}.",
+      "nakshatra": "The birth nakshatram is {star}, in {month}."
+    }
+  },
+  "japa": {
+    "title": "Japa counter",
+    "pageTitle": "Japa counter for 108 and 1008",
+    "description": "Count your japa on your phone: 27, 54, 108 or 1008 in one round, with a bell after each round and a daily total.",
+    "lede": "Tap anywhere in the circle. A new round begins by itself after the last count.",
+    "mantra": "Mantra",
+    "own": "My own mantra",
+    "target": "Count in one round",
+    "tap": "Tap",
+    "undo": "Take back one",
+    "reset": "Start again",
+    "round": "Round {n}",
+    "today": "Today",
+    "total": "All days",
+    "buzz": "Buzz at each tap",
+    "awake": "Keep the screen on",
+    "done": "Round complete",
+    "resetAsk": "Start again from zero? Your totals will stay.",
+    "yes": "Yes, start again",
+    "no": "No",
+    "how": [
+      {
+        "q": "Why 108?",
+        "a": "A japa mala has 108 beads. One common reason people give: 12 rashis times 9 grahas is 108."
+      },
+      {
+        "q": "Is japa on a phone real japa?",
+        "a": "A mala keeps your hand and your mind on the mantra. Use the phone when you travel or when you lose count. Ask your guru if you follow a fixed vow."
+      },
+      {
+        "q": "Is my count saved?",
+        "a": "Yes, in this browser only."
+      }
+    ],
+    "bell": "Bell after each round"
+  },
+  "today": {
+    "title": "Deity and sloka of the day",
+    "description": "The deity Telugu homes worship on this weekday, a simple offering, and one sloka a day with its meaning.",
+    "lede": "Read them with your morning coffee. It takes about two minutes.",
+    "deity": "Deity of the day",
+    "offer": "A simple offering",
+    "sloka": "Sloka of the day",
+    "meaning": "Meaning",
+    "think": "To think about",
+    "before": "Previous day",
+    "after": "Next day",
+    "share": "Share",
+    "copied": "Copied",
+    "source": "From {name}",
+    "week": "The whole week",
+    "ledeEvening": "Read them before the evening lamp. It takes about two minutes."
+  },
+  "book": {
+    "title": "Plan a puja",
+    "pageTitle": "Plan a puja: samagri list and day by day plan",
+    "description": "Plan your puja in five minutes. Choose the puja, the day and the place. Get one page with the samagri list and what to do on each day.",
+    "lede": "Answer what you know. Leave the rest empty. You get one page that you can print, share or keep.",
+    "steps": {
+      "puja": "Which puja?",
+      "day": "Which day?",
+      "where": "Where?",
+      "who": "Who is coming?"
+    },
+    "choose": "Choose a puja",
+    "notSure": "I am not sure yet",
+    "date": "Date",
+    "noDate": "I need help to find a day",
+    "time": "Start time",
+    "find": "Open the muhurtham finder",
+    "place": {
+      "home": "At home",
+      "newhome": "In a new home",
+      "hall": "In a hall",
+      "shop": "Shop or office",
+      "outside": "Temple or ghat"
+    },
+    "pincode": "Area pincode",
+    "pincodeHint": "Six numbers. It is used only if you send a request.",
+    "language": "Language for the pandit",
+    "languages": [
+      "Telugu",
+      "Hindi",
+      "English",
+      "Any"
+    ],
+    "people": "How many people?",
+    "samagri": "Who will buy the samagri?",
+    "samagriWho": [
+      "We will",
+      "The pandit",
+      "Not decided"
+    ],
+    "notes": "Anything the pandit should know",
+    "notesHint": "For example: baby at home, third floor without lift, grandmother needs a chair.",
+    "make": "Make my plan",
+    "planTitle": "Your plan",
+    "planFor": "Plan for {puja}",
+    "when": "What to do, day by day",
+    "bring": "Samagri",
+    "daysBefore": "{n} days before",
+    "onDay": "On the day",
+    "calendar": "Add to my calendar",
+    "print": "Print",
+    "share": "Share",
+    "copied": "Copied",
+    "clear": "Clear the plan",
+    "guide": "Read the full guide",
+    "panchangam": "Panchangam of the day",
+    "saved": "Your plan is saved in this browser.",
+    "todo": {
+      "30": "Talk to the elders. Choose the puja and two possible days.",
+      "21": "Confirm the muhurtham with the pandit. Tell close family.",
+      "14": "Ask your building if you need permission for fire, sound or parking.",
+      "7": "Buy the dry samagri: turmeric, kumkum, rice, camphor, incense, coconuts.",
+      "3": "Clean the puja place. Order flowers, garlands and food.",
+      "1": "Buy milk, fruit, flowers and betel leaves. Keep clothes and vessels ready.",
+      "0": "Bathe early. Light the lamp before the pandit comes. Keep water, a towel and some small notes and coins ready."
+    },
+    "sendTitle": "Ask us for a pandit",
+    "sendClosed": "Requests open soon. Keep your plan. When requests open, you can send it to us from this page with one tap.",
+    "sendText": "Send us this plan. We will call you to talk about the pandit and the cost. Sending it costs nothing.",
+    "name": "Your name",
+    "phone": "Phone number",
+    "send": "Send my request",
+    "sent": "Thank you. We have your request. Your request number is {id}.",
+    "failed": "Your request was not sent. Please check your internet and try again.",
+    "needName": "Please enter your name.",
+    "needPhone": "Please enter a phone number we can call.",
+    "agree": "You may call me about this puja."
+  }
+}

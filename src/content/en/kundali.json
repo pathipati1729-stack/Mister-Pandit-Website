@@ -1,0 +1,1169 @@
+{
+  "levels": {
+    "none": "Not present",
+    "mild": "Light",
+    "moderate": "Medium",
+    "strong": "Strong"
+  },
+  "grahas": {
+    "sun": {
+      "short": "Self, father, health and respect"
+    },
+    "moon": {
+      "short": "Mind, mother and feelings"
+    },
+    "mars": {
+      "short": "Energy, courage, land and brothers"
+    },
+    "mercury": {
+      "short": "Speech, study, trade and numbers"
+    },
+    "jupiter": {
+      "short": "Good sense, teachers, children and savings"
+    },
+    "venus": {
+      "short": "Love, marriage, comfort and art"
+    },
+    "saturn": {
+      "short": "Work, patience, duty and long life"
+    },
+    "rahu": {
+      "short": "Ambition, foreign things and sudden change"
+    },
+    "ketu": {
+      "short": "Letting go, prayer and old habits"
+    }
+  },
+  "dignities": {
+    "exalted": {
+      "name": "Exalted",
+      "text": "At its strongest place."
+    },
+    "moolatrikona": {
+      "name": "Moolatrikona",
+      "text": "Very strong, close to exalted."
+    },
+    "own": {
+      "name": "Own rashi",
+      "text": "At home here, so it works freely."
+    },
+    "friend": {
+      "name": "Friend's rashi",
+      "text": "Comfortable, like a guest in a friend's house."
+    },
+    "neutral": {
+      "name": "Neutral rashi",
+      "text": "The place neither helps nor troubles it."
+    },
+    "enemy": {
+      "name": "Enemy's rashi",
+      "text": "It has to work harder here."
+    },
+    "debilitated": {
+      "name": "Debilitated",
+      "text": "Weak by place. Other grahas in the chart can still help it."
+    }
+  },
+  "houses": [
+    {
+      "name": "Self and body",
+      "about": "Your body, your nature and how people see you first. All the other houses are counted from here."
+    },
+    {
+      "name": "Money and family",
+      "about": "Savings, food, speech and the family you were born in. Astrologers look here to see how money is kept."
+    },
+    {
+      "name": "Courage, brothers and sisters",
+      "about": "Effort, short trips and younger brothers and sisters. Phone calls, writing and hobbies also belong here."
+    },
+    {
+      "name": "Mother and home",
+      "about": "Mother, house, land and vehicles. It also shows how easily your mind can rest."
+    },
+    {
+      "name": "Children and study",
+      "about": "Children, learning, memory and love. Old books also see the good deeds of past lives here."
+    },
+    {
+      "name": "Health, loans and rivals",
+      "about": "Illness, loans, rivals and daily work. When this house is strong, a person faces problems well."
+    },
+    {
+      "name": "Marriage and partners",
+      "about": "Husband or wife, business partners and dealings with the public. It sits opposite the house of the self."
+    },
+    {
+      "name": "Long life and sudden change",
+      "about": "Length of life, inheritance, secrets and sudden turns. Research belongs here as well."
+    },
+    {
+      "name": "Father, teachers and luck",
+      "about": "Father, guru, faith and far travel. People call it the house of luck."
+    },
+    {
+      "name": "Work and name",
+      "about": "Your work, your position and what you are known for. People call it the highest place in the chart."
+    },
+    {
+      "name": "Income and friends",
+      "about": "Income, gains, elder brothers and sisters, and friends. Astrologers also read your wishes from here."
+    },
+    {
+      "name": "Spending and far places",
+      "about": "Spending, sleep, hospitals and foreign lands. Prayer and giving are its good side."
+    }
+  ],
+  "lagna": [
+    "Waiting is hard for you. When work has to start, you are usually the first to stand up. People see you as direct, and some feel you speak too fast. You learn by doing and seldom read the manual. Long jobs tire you near the end, so keep someone steady beside you. Regular exercise helps your temper more than advice does.",
+    "You like to know the whole plan before you agree. Once you say yes, you stay with it for years. Good food, clean clothes and a comfortable home matter to you, and that is fine. Others may call you stubborn, but often they asked you too quickly. Watch what you spend on nice things, and walk every day, because you get comfortable easily.",
+    "Give you a phone and a new topic, and an hour goes by. You ask good questions and explain things clearly. Talking, writing, buying and selling suit you. The weak side is finishing. Two or three half-done jobs are always waiting somewhere. Close one before you open the next. Go to bed on time, because your mind does not stop by itself.",
+    "People come to you when they are upset. You feed them first and ask questions later. Home is the centre of your life, and you remember old houses, birthdays and old hurts equally well. Your mood shows on your face. When something is wrong, say it and do not go silent. A quiet hour alone settles you better than a long argument.",
+    "When you walk into a room, people notice. You like to be in charge, and you do the work properly when your name is on it. Being ignored hurts you more than hard work does. You are generous with those who respect you. Learn to say sorry early. It costs you less than you think. Younger relatives often look up to you.",
+    "Small mistakes catch your eye before anything else. You check the bill, the lock and the gas twice. That makes you useful in accounts, health work, teaching and any job with details. At home it can sound like fault-finding, so praise people as often as you correct them. Your stomach reacts to worry. Simple food at fixed times suits you.",
+    "Before you decide, you want to hear both sides. This makes you fair, and also slow. Friends call you when two people have stopped talking to each other. You dress with care and like a tidy, pleasant place. Saying no is your hard lesson. If you agree only to keep everyone happy, you may be angry later. Partners matter a lot in your life and work.",
+    "You do not tell people everything, and you notice when others hide something. Once you take up a job, you do it thoroughly. Trust comes slowly with you, but it lasts. A small insult can stay in your mind for years. Let a few of them go, for your own sake. Work that needs patience or courage suits you.",
+    "Study, faith and travel usually find a place in your life. You speak honestly, sometimes before thinking how it will sound. People trust you because you say the same thing in front of them and behind them. You promise easily, and then your week is too full. Write things down. It helps to have an elder you can argue with. You enjoy food, so keep moving.",
+    "Even as a child you may have seemed older than your age. You plan, you save, and you do not expect help. Things usually come to you step by step and not in one jump. Others may think you are cold when you are only busy or worried. Take your holidays. Tell your family that you care, because they cannot always guess it.",
+    "You think in your own way and do not mind standing alone for it. Friends and groups are a large part of your life, yet few people know you closely. You are quick to see how a whole system works. Family may complain that you are far away even when you sit next to them. Put the phone down at dinner. That alone helps.",
+    "You feel the troubles of others quickly, and often give more than you planned. Music, prayer, art or caring for the sick may attract you. You forget bills and dates, so let someone careful share that work. You need time alone after a crowded day. When life gets hard, do not hide in sleep or screens. Talk to one person you trust."
+  ],
+  "moonSigns": [
+    "Your anger comes fast and goes fast. By evening you may have forgotten the quarrel, while the other person is still hurt. You feel better when there is something to do. Sitting and waiting for news is the hardest thing for you. Your family likes your courage and your straight talk. Count to ten before you send that message. A run or a cold bath clears your head.",
+    "A steady mind is your best gift. Tradition says the Moon is happiest in this rashi. You can keep the same chair, the same tea and the same friends for years. Change makes you uneasy, even when it is good for you, so take it in small steps. You show love through food and gifts. Say it in words too. When you are upset, music or cooking helps.",
+    "You think by talking. A problem feels smaller once you have told it to two or three people. New places, jokes and news keep you cheerful. Boredom troubles you more than hard work. Your feelings can change between morning and night, and that may confuse the people close to you. Writing things down helps. So does one day a week without news.",
+    "The Moon is in its own rashi here, so your feelings run deep. You look after people without being asked. A careless word from family can spoil your whole day. You keep old photos, letters and sarees, and each has a story. Do not carry every worry of the house alone. Your sleep and appetite show your mood quickly. Sit with your mother, or call an old friend.",
+    "Respect matters to you more than money. You can forgive a loss, but a public insult stays. You like to help in a big way, and you also like to be thanked for it. That is nothing to be ashamed of. When you are low, you hide it and act strong. Let at least one person know how you really feel. Morning sunlight and honest praise lift your mood.",
+    "Your mind makes lists even at night. You worry about exams, bills and health long before there is a reason. The good side is that you are prepared, and people depend on you. You find it easier to do something for a person than to say you love them. Be as patient with yourself as you are with a child. A clean room and an early dinner calm you.",
+    "Quarrels at home disturb you more than problems at work. You try to please both sides, and then you feel tired and a little cheated. Good company is like medicine for you. You enjoy good clothes, music and a neat home. Decisions take time, because you see what each choice will cost. Ask yourself what you want before you ask others.",
+    "You feel things strongly and tell almost nobody. From outside, people see a calm face. Old books call this a hard place for the Moon, so be gentle with yourself. You are loyal to a few people and expect the same from them. Doubt can cost you a good friend, so ask directly before you decide. Swimming, hard work or a long prayer helps you feel lighter.",
+    "Hope is natural to you. Even on a bad day you believe next month will be better. You like teachers, temples, long drives and big discussions. People enjoy your company, though your frank words can hurt the sensitive ones. You get restless when life is only bills and office. Plan one trip or one new course each year. Finish old promises before you make new ones.",
+    "You learned early to manage your feelings by yourself. Duty comes first, so you get very little rest. People lean on you and forget to ask how you are. Tell them. Your mood drops when work goes badly, so keep one hobby that is only for fun. Old friends and quiet evenings suit you better than big parties.",
+    "You care about people in general, and sometimes forget the one in front of you. Your mind likes ideas, science and odd facts. Too much crying or shouting in a room makes you want to leave. You are a true friend, and friends are often your second family. Others may find you hard to read. Tell them when you need space, so that they do not take it as anger.",
+    "You pick up the mood of a room the moment you enter. That is why crowds tire you. You cry at films, you forgive easily, and you lend money to people who do not return it. Prayer, music or time near water calms you. Keep one honest friend who tells you when someone is using you. Everything looks worse when you are tired, so sleep on time."
+  ],
+  "dashas": {
+    "sun": "Six years. Tradition links this time with your father, your seniors, government work and your own name. You may be asked to take charge of something. People who work under others often want more say now. It is a good time to finish papers and licences. Stay humble, and do not skip your health check-ups.",
+    "moon": "These ten years turn towards home, mother, food and feelings. Many people move house, travel, or spend more time with family in this period. Your mood may go up and down more than before. Keep regular sleep and a few good friends. If you are angry, decide after two days. Work with the public suits this time.",
+    "mars": "For seven years the pace goes up. Land, buildings, machines, brothers and sport belong to Kuja (Mars). You may feel more energy and also more temper. It is a time to act, but read the papers before you sign anything about property. Drive carefully, and end a quarrel the same day. Daily exercise uses the extra heat well.",
+    "mercury": "Seventeen years go to study, trade, accounts and talking. People often learn a new skill in this time or change their line of work. Cousins, friends and young people come closer. The danger is doing five things together and finishing none. Keep your records clean and read papers fully. A language or a short course fits this period well.",
+    "jupiter": "Sixteen years, and most families are glad to see them begin. Children, teachers, savings and marriage are the usual subjects. Elders say that help comes through good advice in this time. It is also easy to relax too much and to overspend. Study one thing properly, and give a little to others. Results still depend on your work.",
+    "venus": "At twenty years this is the longest dasha. Marriage, vehicles, clothes, art and friendships matter more now. Life may feel softer than before. Spending rises, so put a fixed amount aside each month. Give time to your husband or wife in these years. People in design, food, films or fashion often do more now.",
+    "saturn": "Nineteen years of steady work. Many families fear this name, but old people also say that Shani (Saturn) pays honest labour fairly. Things move slowly, and shortcuts cost more later. You may carry more duty for your parents or your job. Keep promises, clear old loans and look after your knees and back. What you build patiently now often stays.",
+    "rahu": "Eighteen years with changes that you did not plan. Foreign places, new technology, big companies and people from other backgrounds often come in. Wants grow quickly now, so ask what you really need. Be careful with quick money and unclear papers. Keep one fixed habit each day, such as lighting the lamp. It helps you stay calm.",
+    "ketu": "Seven quieter years. Things that mattered a lot before may stop interesting you. People often turn to prayer, study or time alone. You may lose touch with some people. Do not leave a job or a family only because of a mood. Talk to someone older first. Clearing cupboards, old papers and old grudges suits this time."
+  },
+  "yogaGroups": {
+    "raja": "Yogas for work and position",
+    "dhana": "Yogas for money",
+    "moon": "Yogas of the Moon",
+    "sun": "Yogas of the Sun",
+    "mahapurusha": "The five Mahapurusha yogas",
+    "other": "Other yogas"
+  },
+  "yogas": {
+    "gajakesari": {
+      "name": "Gajakesari Yoga",
+      "meaning": "Guru (Jupiter) stands in the 1st, 4th, 7th or 10th place from your Moon. Elders read it as good sense, a good name and help from teachers. One person in three has it, so look at how strong it is."
+    },
+    "sunapha": {
+      "name": "Sunapha Yoga",
+      "meaning": "A graha stands in the next rashi after your Moon. It is read as a person who earns by their own effort and handles money well."
+    },
+    "anapha": {
+      "name": "Anapha Yoga",
+      "meaning": "A graha stands in the rashi just before your Moon. Old books see good manners and good health in it. Such people are usually liked where they live."
+    },
+    "durudhura": {
+      "name": "Durudhura Yoga",
+      "meaning": "Your Moon has grahas on both sides. Tradition sees support from family and a giving nature. Comforts come, and so do people who ask for help."
+    },
+    "kemadruma": {
+      "name": "Kemadruma Yoga",
+      "meaning": "No graha stands next to the Moon, and nothing else in the chart supports it. Old books speak of times when a person feels alone. Keep your friendships warm and ask for help early."
+    },
+    "kemadruma-bhanga": {
+      "name": "Kemadruma, cancelled",
+      "meaning": "No graha stands next to your Moon, but another part of the chart supports it. So the lonely side of Kemadruma does not count. Astrologers often see a person here who learned to manage alone."
+    },
+    "adhi": {
+      "name": "Adhi Yoga",
+      "meaning": "Budha, Guru and Shukra all stand in the 6th, 7th and 8th places from your Moon. It is read as someone whom others trust with responsibility."
+    },
+    "budhaditya": {
+      "name": "Budhaditya Yoga",
+      "meaning": "The Sun and Budha (Mercury) share one rashi. People see a quick mind in it, good for studies, talking and office work. Budha is never far from the Sun, so many people have this."
+    },
+    "vesi": {
+      "name": "Vesi Yoga",
+      "meaning": "A graha stands in the next rashi after your Sun. It is read as honest speech and a steady way of living."
+    },
+    "vasi": {
+      "name": "Vasi Yoga",
+      "meaning": "A graha stands in the rashi just before your Sun. Astrologers see skill at work and a habit of giving."
+    },
+    "ubhayachari": {
+      "name": "Ubhayachari Yoga",
+      "meaning": "Grahas stand on both sides of your Sun. Old texts see confidence here, and support from seniors."
+    },
+    "ruchaka": {
+      "name": "Ruchaka Yoga",
+      "meaning": "Kuja (Mars) is strong and stands in a main house, the 1st, 4th, 7th or 10th. It is read as courage and a strong body. Such people often go first when others wait."
+    },
+    "bhadra": {
+      "name": "Bhadra Yoga",
+      "meaning": "Budha (Mercury) is strong and stands in a main house. Clear speech and skill with numbers are linked with it. Business and teaching suit it."
+    },
+    "hamsa": {
+      "name": "Hamsa Yoga",
+      "meaning": "Guru (Jupiter) is strong and stands in a main house. Elders link it with right conduct. People with this yoga are often asked for advice."
+    },
+    "malavya": {
+      "name": "Malavya Yoga",
+      "meaning": "Shukra (Venus) is strong and stands in a main house. It is the yoga of comfort, art and good taste. Marriage and friends get a lot of attention."
+    },
+    "shasha": {
+      "name": "Shasha Yoga",
+      "meaning": "Shani (Saturn) is strong and stands in a main house. It is read as patience and the skill to manage many people. Results usually come later in life, and through work."
+    },
+    "dharma-karmadhipati": {
+      "name": "Dharma Karmadhipati Yoga",
+      "meaning": "The lords of your 9th and 10th houses work together. One stands for luck and right conduct, the other for work. Astrologers count it among the best signs for work that earns respect."
+    },
+    "raja": {
+      "name": "Raja Yoga",
+      "meaning": "The lord of a main house has joined the lord of the 5th or 9th house. Raja yoga is the old name for a rise in position. How much it gives depends on the two grahas and on the dasha."
+    },
+    "yogakaraka": {
+      "name": "Yogakaraka",
+      "meaning": "For your lagna one graha owns both a main house and the 5th or 9th house. It also stands in a good place. Astrologers look at its dasha first when they search for better years."
+    },
+    "neecha-bhanga": {
+      "name": "Neecha Bhanga Raja Yoga",
+      "meaning": "One graha is in its weakest rashi, but another graha comes to its help. The usual reading is a slow start and a rise later on."
+    },
+    "harsha": {
+      "name": "Harsha Yoga",
+      "meaning": "The lord of your 6th house stands in the 6th, 8th or 12th. One difficult house takes away the trouble of another. It is read as strength against illness, loans or rivals."
+    },
+    "sarala": {
+      "name": "Sarala Yoga",
+      "meaning": "The lord of your 8th house stands in the 6th, 8th or 12th. Tradition sees someone who stays calm when trouble comes suddenly."
+    },
+    "vimala": {
+      "name": "Vimala Yoga",
+      "meaning": "The lord of your 12th house stands in the 6th, 8th or 12th. Careful spending and an independent life are the usual reading."
+    },
+    "parivartana-maha": {
+      "name": "Maha Parivartana Yoga",
+      "meaning": "The lords of two good houses have changed places. Each looks after the house of the other, like neighbours who hold each other's keys. Both houses are read as stronger."
+    },
+    "dhana": {
+      "name": "Dhana Yoga",
+      "meaning": "The 2nd and 11th are the money houses. Here their lords have joined each other, or one of them has joined the lord of the 1st, 5th or 9th house. It shows the ability to earn. Saving is still up to you."
+    },
+    "chandra-mangala": {
+      "name": "Chandra Mangala Yoga",
+      "meaning": "The Moon and Kuja (Mars) are together or face each other. It is linked with earning by hard work and quick decisions. The same heat can come out as temper at home."
+    },
+    "lakshmi": {
+      "name": "Lakshmi Yoga",
+      "meaning": "The lord of your 9th house is strong, and Shukra or the lagna lord supports it. Tradition links it with comfort and good conduct. A well-kept home is also seen here."
+    },
+    "vasumati": {
+      "name": "Vasumati Yoga",
+      "meaning": "Budha, Guru and Shukra all stand in the 3rd, 6th, 10th or 11th place. These are the houses that grow with time. It is read as savings that grow slowly."
+    },
+    "guru-mangala": {
+      "name": "Guru Mangala Yoga",
+      "meaning": "Guru (Jupiter) and Kuja (Mars) are together or face each other. Energy and good advice meet here. Teachers, engineers and managers are said to have it."
+    },
+    "amala": {
+      "name": "Amala Yoga",
+      "meaning": "Only gentle grahas stand in the 10th house. Amala means clean. It is read as a good name earned through honest work."
+    },
+    "saraswati": {
+      "name": "Saraswati Yoga",
+      "meaning": "Budha, Guru and Shukra all stand in good houses. It has the name of the goddess of learning. People link it with study, music and writing."
+    },
+    "shubha-kartari": {
+      "name": "Shubha Kartari Yoga",
+      "meaning": "Gentle grahas stand on both sides of your lagna, like two friends walking beside you. It is read as protection and a helpful family."
+    },
+    "parivartana-khala": {
+      "name": "Khala Parivartana Yoga",
+      "meaning": "Two lords have changed places, and one of them is the lord of the 3rd house. Good phases and slow phases take turns. Your own effort decides most of it."
+    },
+    "parivartana-dainya": {
+      "name": "Dainya Parivartana Yoga",
+      "meaning": "Two lords have changed places, and one of them owns the 6th, 8th or 12th house. Some things may need more effort than usual. The good house in the pair still gives support."
+    }
+  },
+  "doshas": {
+    "manglik": {
+      "name": "Manglik (Kuja dosham)",
+      "meaning": "Kuja (Mars) stands in the 1st, 2nd, 4th, 7th, 8th or 12th house from the lagna, the Moon or Shukra. It is said to bring quick anger into married life. Half of all people have it when it is counted from the lagna, so please do not be scared.",
+      "tradition": "Families usually match a Manglik with a Manglik. Some pray to Subrahmanya Swamy or Hanuman on Tuesdays, and some do a small puja before the wedding. Ask an astrologer who looks at both full charts."
+    },
+    "kaal-sarp": {
+      "name": "Kaal Sarp dosham",
+      "meaning": "All the grahas stand on one side of the line between Rahu and Ketu. People link it with delays and sudden ups and downs. The oldest astrology books do not mention it, and many astrologers give it little weight.",
+      "tradition": "Some families do a Rahu Ketu puja at a temple such as Srikalahasti. Others offer milk on Nagula Chavithi. It is an act of faith, and there is no hurry about it."
+    },
+    "sade-sati": {
+      "name": "Sade Sati (Elinati Shani)",
+      "meaning": "Shani (Saturn) is passing the 12th, 1st and 2nd rashis from your Moon. This takes about seven and a half years and comes to everyone two or three times in life. Work may feel heavier. Many people also marry, buy a house or settle down in these years.",
+      "tradition": "On Saturdays families light a sesame oil lamp for Shani and visit Hanuman or Venkateswara Swamy. Many give food or clothes to someone who needs them. Elders give the same advice each time: keep working and speak less."
+    },
+    "ashtama-shani": {
+      "name": "Ashtama Shani",
+      "meaning": "Shani (Saturn) is in the 8th rashi from your Moon for about two and a half years. Plans may change halfway. Health, papers and lent money need more care.",
+      "tradition": "People light a lamp on Saturdays and avoid big risks until it passes. If a health check is due, get it done. Talk to an elder before you lend a large sum."
+    },
+    "kantaka-shani": {
+      "name": "Kantaka Shani",
+      "meaning": "Shani (Saturn) is in the 4th, 7th or 10th rashi from your Moon. Telugu homes call the 4th place Ardhashtama Shani. There may be extra work at home, in marriage or at the office. It is lighter than Sade Sati.",
+      "tradition": "Most families only keep the Saturday prayer. Repair things at home in time, and settle small arguments early."
+    },
+    "guru-chandala": {
+      "name": "Guru Rahu dosham",
+      "meaning": "Guru (Jupiter) and Rahu stand in the same rashi. Astrology books call it Guru Chandala. It is read as doubts about teachers, rules or faith. Such people often ask the question that others are afraid to ask.",
+      "tradition": "Prayers to Dakshinamurthy on Thursdays are common. Elders say that respect for your teachers is the best remedy."
+    },
+    "grahan": {
+      "name": "Grahana dosham",
+      "meaning": "The Sun or the Moon shares a rashi with Rahu or Ketu, as in an eclipse. With the Sun, astrologers look at confidence and the father. With the Moon, they look at worry and sleep.",
+      "tradition": "Some families do a Rahu Ketu shanti or give food on an eclipse day. For most people a short prayer every morning is enough."
+    },
+    "pitru": {
+      "name": "Pitru dosham",
+      "meaning": "The Sun and the 9th house stand for the father and the forefathers. Here they are touched by Rahu, Ketu or Shani. Families read it as something still to be done for elders who have passed away. Books do not agree on the exact rule.",
+      "tradition": "Families keep the aabdhikam, the yearly puja for the ones who died. On Amavasya they offer tarpanam, water with black sesame, mostly in Mahalaya Paksham. Some give a meal in the name of the grandparents. Your family pandit can tell you what is pending."
+    },
+    "gandanta": {
+      "name": "Gandanta",
+      "meaning": "The Moon or the lagna is at the joint between a water rashi and a fire rashi. By custom, babies born at this time get extra prayers in the first weeks. For grown-ups most astrologers give it little weight.",
+      "tradition": "A nakshatra shanti is often done on the 27th day, when the same star comes back. If it was never done, some families do it on a later star birthday."
+    },
+    "kemadruma": {
+      "name": "Kemadruma dosham",
+      "meaning": "No graha stands next to your Moon, and nothing else in the chart supports it. Old books describe someone who feels alone at times. It does not mean you will be alone.",
+      "tradition": "Monday prayers to Shiva are the usual advice. Elders also say: sit with your mother, and stay in touch with old friends."
+    }
+  },
+  "doshaReasons": {
+    "mars-from-lagna": "Kuja (Mars) is in house {n} from the lagna.",
+    "mars-from-moon": "Counted from the Moon, Kuja is in house {n}.",
+    "mars-from-venus": "Counted from Shukra (Venus), Kuja is in house {n}.",
+    "all-between-nodes": "All seven grahas are on one side of Rahu and Ketu.",
+    "one-outside-nodes": "Only one graha is outside the line, and it shares a rashi with Rahu or Ketu.",
+    "saturn-in-sade-sati": "Shani is on your Moon rashi or right next to it now.",
+    "saturn-in-8": "Shani is now in the 8th rashi from your Moon.",
+    "saturn-in-4": "Shani is now in the 4th rashi from your Moon.",
+    "saturn-in-7": "Shani is now in the 7th rashi from your Moon.",
+    "saturn-in-10": "Shani is now in the 10th rashi from your Moon.",
+    "saturn-short-break": "Shani has stepped back for a few months and comes again.",
+    "jupiter-with-rahu": "Guru and Rahu share a rashi.",
+    "sun-with-rahu": "The Sun and Rahu share a rashi.",
+    "sun-with-ketu": "The Sun and Ketu share a rashi.",
+    "moon-with-rahu": "The Moon and Rahu share a rashi.",
+    "moon-with-ketu": "The Moon and Ketu share a rashi.",
+    "sun-with-saturn": "The Sun and Shani share a rashi.",
+    "node-in-9": "Rahu or Ketu stands in the 9th house.",
+    "ninth-lord-with-node": "The lord of the 9th house is with Rahu or Ketu.",
+    "ninth-lord-in-dusthana": "The lord of the 9th house is in the 6th, 8th or 12th.",
+    "moon-gandanta": "The Moon is within a few degrees of that joint.",
+    "lagna-gandanta": "The lagna is within a few degrees of that joint.",
+    "moon-alone": "The rashis on both sides of the Moon are empty."
+  },
+  "doshaCancels": {
+    "mars-own-or-exalted": "Kuja is strong, in its own rashi or exalted.",
+    "mars-simha-kumbha": "Kuja is in Simha or Kumbha, where many do not count it.",
+    "mars-house-rashi": "Kuja does no harm in this house when it is in this rashi.",
+    "jupiter-with-or-sees-mars": "Guru (Jupiter) is with Kuja or looks at it.",
+    "mars-yogakaraka": "Kuja is a helpful graha for your lagna.",
+    "jupiter-own-or-exalted": "Guru is strong enough to hold Rahu.",
+    "jupiter-sees-sun": "Guru is with the Sun or looks at it.",
+    "jupiter-sees-ninth": "Guru is in the 9th house or looks at it.",
+    "moon-in-kendra": "The Moon is in a main house.",
+    "moon-with-graha": "Another graha sits with the Moon.",
+    "graha-in-kendra-from-moon": "A graha stands in the 4th, 7th or 10th from the Moon.",
+    "jupiter-sees-moon": "Guru looks at the Moon."
+  },
+  "kaalSarp": {
+    "forms": {
+      "full": "Full",
+      "partial": "Partial"
+    },
+    "kinds": {
+      "anant": "Anant",
+      "kulik": "Kulik",
+      "vasuki": "Vasuki",
+      "shankhpal": "Shankhpal",
+      "padma": "Padma",
+      "mahapadma": "Mahapadma",
+      "takshak": "Takshak",
+      "karkotak": "Karkotak",
+      "shankhachur": "Shankhachur",
+      "ghatak": "Ghatak",
+      "vishdhar": "Vishdhar",
+      "sheshnag": "Sheshnag"
+    }
+  },
+  "shani": {
+    "1": {
+      "name": "Middle part",
+      "text": "Shani is on your Moon rashi. Work and worry feel heaviest now, so do one thing at a time."
+    },
+    "2": {
+      "name": "Last part",
+      "text": "Shani is in the 2nd rashi from your Moon. Be patient with money and with talk at home."
+    },
+    "4": {
+      "name": "Ardhashtama Shani",
+      "text": "Shani is in the 4th rashi from your Moon. House, vehicle or mother may need more of your time."
+    },
+    "7": {
+      "name": "Shani in the 7th",
+      "text": "Your partner, at home or in business, may be tired or busy. Share the load."
+    },
+    "8": {
+      "name": "Ashtama Shani",
+      "text": "Shani is in the 8th rashi from your Moon. Avoid big risks and keep your papers in order."
+    },
+    "10": {
+      "name": "Shani in the 10th",
+      "text": "Office work grows, and praise comes late. Steady work counts in these years."
+    },
+    "12": {
+      "name": "First part",
+      "text": "Shani is in the 12th rashi from your Moon. Spending and travel may go up, and sleep needs care."
+    }
+  },
+  "gems": {
+    "ruby": {
+      "name": "Ruby (Kempu)",
+      "note": "It belongs to the Sun. People link it with confidence and respect."
+    },
+    "pearl": {
+      "name": "Pearl (Muthyam)",
+      "note": "It belongs to the Moon. Elders give it to someone who worries a lot."
+    },
+    "coral": {
+      "name": "Red coral (Pagadam)",
+      "note": "It belongs to Kuja (Mars). Courage and energy are linked with it."
+    },
+    "emerald": {
+      "name": "Emerald (Pacha)",
+      "note": "It belongs to Budha (Mercury). Students and traders often choose it."
+    },
+    "yellow-sapphire": {
+      "name": "Yellow sapphire (Pushyaragam)",
+      "note": "It belongs to Guru (Jupiter). It is the stone most families know best."
+    },
+    "diamond": {
+      "name": "Diamond (Vajram)",
+      "note": "It belongs to Shukra (Venus). White sapphire is a common choice when a diamond costs too much."
+    },
+    "blue-sapphire": {
+      "name": "Blue sapphire (Neelam)",
+      "note": "It belongs to Shani (Saturn). By custom you keep it with you for a few days before it is set in a ring."
+    },
+    "hessonite": {
+      "name": "Hessonite (Gomedhikam)",
+      "note": "It belongs to Rahu. Nobody should choose it from the lagna alone."
+    },
+    "cats-eye": {
+      "name": "Cat's eye (Vaiduryam)",
+      "note": "It belongs to Ketu. Wear it only after an astrologer has seen your full chart."
+    }
+  },
+  "gemRoles": {
+    "life": {
+      "name": "Life stone",
+      "note": "For the lord of your lagna. People usually wear this one for a long time."
+    },
+    "benefic": {
+      "name": "Helpful stone",
+      "note": "For the lord of your 5th house, the house of children and study."
+    },
+    "lucky": {
+      "name": "Lucky stone",
+      "note": "For the lord of your 9th house, the house of luck and elders."
+    },
+    "avoid": {
+      "name": "Better to avoid",
+      "note": "The grahas of these stones own a difficult house for your lagna."
+    },
+    "askFirst": {
+      "name": "Only after asking",
+      "note": "Rahu and Ketu own no rashi, so the lagna cannot tell if these suit you."
+    }
+  },
+  "metals": {
+    "gold": "Gold",
+    "silver": "Silver"
+  },
+  "fingers": {
+    "index": "Index finger",
+    "middle": "Middle finger",
+    "ring": "Ring finger",
+    "little": "Little finger"
+  },
+  "vargas": {
+    "d1": {
+      "name": "Rashi",
+      "about": "The birth chart itself. All the other charts are read together with this one."
+    },
+    "d2": {
+      "name": "Hora",
+      "about": "Money and how you keep it. It has only two rashis, Karkataka and Simha."
+    },
+    "d3": {
+      "name": "Drekkana",
+      "about": "Brothers, sisters and courage."
+    },
+    "d4": {
+      "name": "Chaturthamsha",
+      "about": "House, land and a settled life."
+    },
+    "d7": {
+      "name": "Saptamsha",
+      "about": "Children and grandchildren."
+    },
+    "d9": {
+      "name": "Navamsha",
+      "about": "Marriage, and the inner strength of each graha. Astrologers open it right after the birth chart."
+    },
+    "d10": {
+      "name": "Dashamsha",
+      "about": "Work, position and what you do in public."
+    },
+    "d12": {
+      "name": "Dwadashamsha",
+      "about": "Father and mother, and what you get from them."
+    },
+    "d16": {
+      "name": "Shodashamsha",
+      "about": "Vehicles and comforts."
+    },
+    "d20": {
+      "name": "Vimshamsha",
+      "about": "Prayer, mantra and faith."
+    },
+    "d24": {
+      "name": "Chaturvimshamsha",
+      "about": "School, college and learning."
+    },
+    "d27": {
+      "name": "Saptavimshamsha",
+      "about": "The strong and weak points of body and mind."
+    },
+    "d30": {
+      "name": "Trimshamsha",
+      "about": "Troubles, and how a person meets them."
+    },
+    "d40": {
+      "name": "Khavedamsha",
+      "about": "What comes from the mother's side."
+    },
+    "d45": {
+      "name": "Akshavedamsha",
+      "about": "What comes from the father's side."
+    },
+    "d60": {
+      "name": "Shashtiamsha",
+      "about": "Fine details of the whole life. It changes every two minutes, so it needs an exact birth time."
+    }
+  },
+  "varnas": {
+    "brahmin": "Brahmin",
+    "kshatriya": "Kshatriya",
+    "vaishya": "Vaishya",
+    "shudra": "Shudra"
+  },
+  "vashyas": {
+    "chatushpada": "Four-footed (Chatushpada)",
+    "manava": "Human (Manava)",
+    "jalachara": "Water (Jalachara)",
+    "vanachara": "Forest (Vanachara)",
+    "keeta": "Insect (Keeta)"
+  },
+  "yonis": {
+    "horse": "Horse",
+    "elephant": "Elephant",
+    "sheep": "Sheep",
+    "serpent": "Snake",
+    "dog": "Dog",
+    "cat": "Cat",
+    "rat": "Rat",
+    "cow": "Cow",
+    "buffalo": "Buffalo",
+    "tiger": "Tiger",
+    "deer": "Deer",
+    "monkey": "Monkey",
+    "mongoose": "Mongoose",
+    "lion": "Lion"
+  },
+  "ganas": {
+    "deva": "Deva",
+    "manushya": "Manushya",
+    "rakshasa": "Rakshasa"
+  },
+  "nadis": {
+    "adi": "Adi",
+    "madhya": "Madhya",
+    "antya": "Antya"
+  },
+  "taras": {
+    "janma": {
+      "name": "Janma",
+      "text": "The same kind of star as yours. Go slowly with new things."
+    },
+    "sampat": {
+      "name": "Sampat",
+      "text": "Good for money and property matters."
+    },
+    "vipat": {
+      "name": "Vipat",
+      "text": "Not chosen for new or risky work."
+    },
+    "kshema": {
+      "name": "Kshema",
+      "text": "Good for home, health and travel."
+    },
+    "pratyak": {
+      "name": "Pratyak",
+      "text": "Small hurdles may come. Be patient."
+    },
+    "sadhana": {
+      "name": "Sadhana",
+      "text": "Good for finishing what you have begun."
+    },
+    "naidhana": {
+      "name": "Naidhana",
+      "text": "People leave important work for another day."
+    },
+    "mitra": {
+      "name": "Mitra",
+      "text": "Friendly. Good for meetings and agreements."
+    },
+    "parama-mitra": {
+      "name": "Parama Mitra",
+      "text": "Very friendly. It suits almost any good work."
+    }
+  },
+  "letters": [
+    "Chu (చూ)",
+    "Che (చే)",
+    "Cho (చో)",
+    "La (లా)",
+    "Li (లీ)",
+    "Lu (లూ)",
+    "Le (లే)",
+    "Lo (లో)",
+    "A (ఆ)",
+    "I (ఈ)",
+    "U (ఊ)",
+    "E (ఏ)",
+    "O (ఓ)",
+    "Va (వా)",
+    "Vi (వీ)",
+    "Vu (వూ)",
+    "Ve (వే)",
+    "Vo (వో)",
+    "Ka (కా)",
+    "Ki (కీ)",
+    "Ku (కూ)",
+    "Gha (ఘ)",
+    "Nga (ఙ)",
+    "Chha (ఛ)",
+    "Ke (కే)",
+    "Ko (కో)",
+    "Ha (హా)",
+    "Hi (హీ)",
+    "Hu (హూ)",
+    "He (హే)",
+    "Ho (హో)",
+    "Da (డా)",
+    "Di (డీ)",
+    "Du (డూ)",
+    "De (డే)",
+    "Do (డో)",
+    "Ma (మా)",
+    "Mi (మీ)",
+    "Mu (మూ)",
+    "Me (మే)",
+    "Mo (మో)",
+    "Ta (టా)",
+    "Ti (టీ)",
+    "Tu (టూ)",
+    "Te (టే)",
+    "To (టో)",
+    "Pa (పా)",
+    "Pi (పీ)",
+    "Pu (పూ)",
+    "Sha (ష)",
+    "Na (ణ)",
+    "Tha (ఠ)",
+    "Pe (పే)",
+    "Po (పో)",
+    "Ra (రా)",
+    "Ri (రీ)",
+    "Ru (రూ)",
+    "Re (రే)",
+    "Ro (రో)",
+    "Ta (తా)",
+    "Ti (తీ)",
+    "Tu (తూ)",
+    "Te (తే)",
+    "To (తో)",
+    "Na (నా)",
+    "Ni (నీ)",
+    "Nu (నూ)",
+    "Ne (నే)",
+    "No (నో)",
+    "Ya (యా)",
+    "Yi (యీ)",
+    "Yu (యూ)",
+    "Ye (యే)",
+    "Yo (యో)",
+    "Bha (భా)",
+    "Bhi (భీ)",
+    "Bhu (భూ)",
+    "Dha (ధా)",
+    "Pha (ఫా)",
+    "Dha (ఢా)",
+    "Bhe (భే)",
+    "Bho (భో)",
+    "Ja (జా)",
+    "Ji (జీ)",
+    "Ju (జూ) or Khi (ఖీ)",
+    "Je (జే) or Khu (ఖూ)",
+    "Jo (జో) or Khe (ఖే)",
+    "Kha (ఖా) or Kho (ఖో)",
+    "Ga (గా)",
+    "Gi (గీ)",
+    "Gu (గూ)",
+    "Ge (గే)",
+    "Go (గో)",
+    "Sa (సా)",
+    "Si (సీ)",
+    "Su (సూ)",
+    "Se (సే)",
+    "So (సో)",
+    "Da (దా)",
+    "Di (దీ)",
+    "Du (దూ)",
+    "Tha (థ)",
+    "Jha (ఝ)",
+    "Jna (ఞ)",
+    "De (దే)",
+    "Do (దో)",
+    "Cha (చా)",
+    "Chi (చీ)"
+  ],
+  "kutas": {
+    "varna": {
+      "name": "Varna",
+      "about": "How each one looks at work and duty. Varna here is only a group of rashis. It has nothing to do with the caste of a family."
+    },
+    "vashya": {
+      "name": "Vashya",
+      "about": "How easily the two give in to each other."
+    },
+    "tara": {
+      "name": "Tara",
+      "about": "The count from one birth nakshatram to the other. Families read it for health and luck together."
+    },
+    "yoni": {
+      "name": "Yoni",
+      "about": "Every nakshatram has an animal. The two animals are compared to see how habits and physical closeness match."
+    },
+    "maitri": {
+      "name": "Graha Maitri",
+      "about": "Whether the lords of the two rashis are friends. It stands for how the two minds meet."
+    },
+    "gana": {
+      "name": "Gana",
+      "about": "The basic nature: Deva, Manushya or Rakshasa. The last name sounds harsh, but it only means a strong will."
+    },
+    "bhakoot": {
+      "name": "Bhakoot",
+      "about": "The distance between the two rashis. It is read for family life and money."
+    },
+    "nadi": {
+      "name": "Nadi",
+      "about": "By belief it is about health and children. It has the most points, so families look at it first."
+    }
+  },
+  "kutaExceptions": {
+    "groom-lord-higher": "The lord of the groom's rashi ranks higher than the bride's.",
+    "same-lord": "One graha is the lord of both rashis.",
+    "lords-friends": "The lords of the two rashis are friends.",
+    "navamsha-lords-friends": "In the Navamsha the two Moon lords are friends or the same.",
+    "good-vashya": "The Vashya points are good.",
+    "good-bhakoot": "The Bhakoot points are full.",
+    "good-tara": "Tara and Vashya are both good.",
+    "same-rashi-different-star": "The rashi is the same, but the nakshatrams are different.",
+    "same-star-different-rashi": "The nakshatram is the same, but the rashis are different.",
+    "same-star-different-pada": "The nakshatram is the same, but the padas are different."
+  },
+  "bands": {
+    "below-18": {
+      "name": "Low",
+      "text": "By custom, families do not prefer a score below 18. It does not say that a marriage will fail. Show both full charts to an astrologer and ask about the exceptions."
+    },
+    "18-24": {
+      "name": "Accepted",
+      "text": "Most families accept this score. Look at Nadi, Bhakoot and the Manglik check before you decide."
+    },
+    "25-32": {
+      "name": "Good",
+      "text": "This is seen as a good match by the stars. The two still have to like each other and talk openly."
+    },
+    "33-36": {
+      "name": "Very good",
+      "text": "Few pairs score this high, and elders are glad to see it. Ask the same practical questions that you would ask with any other score."
+    }
+  },
+  "manglikPair": {
+    "neither": "Neither chart is Manglik.",
+    "light": "There is only a light form here. Most families let it pass.",
+    "both": "Both charts are Manglik. By custom the two balance each other.",
+    "one": "Only one chart has the full form. Some families do a small puja before the wedding, and some look for another match. Ask your astrologer."
+  },
+  "compare": {
+    "relations": {
+      "same": "Both stand in the same rashi. You understand each other quickly here.",
+      "seventh": "They face each other. The difference is easy to see, and it can attract or annoy.",
+      "trine": "They are 5 and 9 places apart. This is a friendly distance.",
+      "square": "They are 4 and 10 places apart. Expect some push and pull.",
+      "three-eleven": "They are 3 and 11 places apart. This is good for doing things together.",
+      "two-twelve": "They are next to each other. One of you may give or spend more.",
+      "six-eight": "They are 6 and 8 places apart. Your habits differ here, so explain yourself more often."
+    },
+    "overlay": [
+      "You notice this person at once. They can change how you see yourself.",
+      "Food, money and family talk connect you. If you share expenses, keep the accounts clear.",
+      "You talk, message and plan small things together easily.",
+      "This person feels like family. They may often come home, and you may worry about them.",
+      "Fun, children or study can bring you together. New ideas come when you talk.",
+      "You help each other with daily work. Small complaints can also begin here.",
+      "You see this person as a partner. What you like and what annoys you both show clearly.",
+      "Some things stay unsaid between you. Go gently with money and secrets.",
+      "You may learn from this person. Trips and temple visits together go well.",
+      "This person can help your work or push you hard. Keep the roles clear in an office or a business.",
+      "Friendship is easy here. You meet new people through each other.",
+      "You may do a lot for this person without telling anyone. Say it when you need rest."
+    ],
+    "lords": {
+      "same": "Both of you are in the same maha dasha, so similar questions may come to you at the same time.",
+      "friends": "The lords of your maha dashas are friends. Your plans can move in the same direction.",
+      "mixed": "The lords of your maha dashas are neither close friends nor enemies. Some years may suit one of you better.",
+      "apart": "The lords of your maha dashas do not get along. One of you may want to move when the other wants to rest.",
+      "open": "One of you is in a Rahu or Ketu dasha. Old books do not fix friends for these two, so look at each chart by itself."
+    }
+  },
+  "rashifal": {
+    "overall": [
+      [
+        "The Moon is in your own rashi today, so people notice your mood quickly. Begin the thing you have been putting off. Eat on time and keep the evening free.",
+        "You will want to do things your own way. For your own work that is fine. With others, explain the plan before you begin.",
+        "Wear something you like and go out. Meet people, and say clearly what you need. Do not take small remarks to heart.",
+        "Look after yourself today. Book that appointment, get a haircut or take a long walk. The house can manage without you for an hour."
+      ],
+      [
+        "Money and family talk fill the day. Check the bill before you pay. At home, speak softly and do not argue.",
+        "Food, shopping and small expenses come up. Make a list before you go out. Keep old family complaints for another day.",
+        "Someone at home may ask for money or time. Give what you can, and say the limit kindly. Your savings also need a look this week.",
+        "People remember what you say today, even the careless parts. Speak slowly in family matters. A good meal together ends the day well."
+      ],
+      [
+        "You have courage today. Make the call you have been avoiding. A brother, sister or neighbour may give useful help.",
+        "Short trips and quick jobs go well. Clear three small things before lunch. After that the big one looks easier.",
+        "Try again where you stopped last time. The right words come more easily today. Keep your phone charged, because people may call.",
+        "Others join in when they see you begin. So begin. Finish one thing fully before you help with the next."
+      ],
+      [
+        "You may feel restless without a clear reason. Stay close to home if you can. Leave big talks about property or parents for another day.",
+        "Small repairs and small worries can come together today. Do one and write down the rest. Drive slowly, and eat something warm at night.",
+        "You may miss your mother, an old home or simply your sleep. Call her if you can. Do not decide anything when you are tired.",
+        "Say no to one extra job today, and take rest. A tidy room and an early night make tomorrow easier."
+      ],
+      [
+        "Children, study and old memories take your attention. Be patient with a slow learner, and with yourself. Stay away from bets and risky buying.",
+        "Plans look good on paper and need one more check. Ask someone who has done it before. Give the evening to a hobby.",
+        "For an hour or two you may feel low. It passes. Play a song you like, or sit with a child.",
+        "Ideas come easily today, but decisions do not. Write the ideas down. Choose between them after two days."
+      ],
+      [
+        "Problems that looked big are easier to handle today. Pay a small debt or close a pending complaint. You sleep better after that.",
+        "You can win an argument today. Ask first if it is worth winning. Put the same energy into a job that has been stuck for weeks.",
+        "Give some attention to your daily habits. Take the stairs and drink more water. Someone who was against you at work may turn quiet.",
+        "Today suits quiet work, such as files, repairs and long calls. Thank the person who helps you."
+      ],
+      [
+        "Time with your husband, wife or a close friend goes well. Ask how their day was, and listen well. Shared work also gets done.",
+        "Meetings are better than messages today. Sit face to face, and things get settled. Dress well, because you may meet someone new.",
+        "People are easier to talk to than usual, so clear up a misunderstanding. If you buy sweets, give some to the neighbours.",
+        "Do not decide alone today. Ask your partner first. Go out together in the evening, even if only for tea."
+      ],
+      [
+        "The Moon is in the 8th place from your rashi. Families call this Chandrashtama and keep the day simple. Do your regular work and start nothing big.",
+        "Go slowly today. Look twice at keys, tickets and passwords. If someone speaks sharply, let it pass and answer tomorrow.",
+        "Things may take longer than planned, so keep extra time for traffic. Prayer, reading and old pending work suit the day.",
+        "Keep money talks and new agreements for another day. Eat light food and sleep early. The Moon moves on in about two days."
+      ],
+      [
+        "Elders, teachers or a temple visit may come up today. Go if you can. The body may feel lazy, so do not pack the day too full.",
+        "A talk with your father or a senior can clear a doubt. Listen to the end before you reply. Keep the evening for yourself.",
+        "You want a change. For now a short drive or a new book is enough. Long plans need more thought.",
+        "Luck is average today, so depend on your own preparation. Be patient in offices and queues. Do one good thing for a stranger."
+      ],
+      [
+        "Your work gets attention today. Show your best work first. A senior may notice something you did weeks ago.",
+        "You can finish what has been waiting on your desk. Start early, and keep the phone away for two hours. Then go home on time.",
+        "Someone may give you more responsibility. Take it if you have the time, and ask clearly for the help you need.",
+        "Interviews, reports and serious talks suit the day. Write your points on paper first. Carry some food, as lunch may be late."
+      ],
+      [
+        "Friends are good company today. Return a call you missed. If money is due to you, remind them politely.",
+        "The Moon is in the 11th, the best place from your rashi. Ask for what you need. A friend of a friend may help.",
+        "A wish that you had forgotten may come up again. Take one step towards it. Spend the evening with people who make you laugh.",
+        "Help may come from someone you know today. Go to that gathering, even if you feel lazy. Put a little of today's money aside."
+      ],
+      [
+        "Spending may go up today. Leave the card at home if you do not need it. Sleep a little earlier than usual.",
+        "You may want to be alone, and that is all right. Take up work that needs quiet. Let the others go to the party.",
+        "Energy runs low just before the Moon enters your own rashi. Rest, or clear one cupboard and give away old clothes. New work can begin in two days.",
+        "Travel, a hospital visit or a family duty may cost some money. Check the amounts twice. A short prayer at night calms the mind."
+      ]
+    ],
+    "transits": {
+      "sun": [
+        "The Sun is in your rashi this month. Energy is high and so is the temper.",
+        "This month the Sun is in the 2nd place. Watch your words at home and your spending outside.",
+        "The Sun is in the 3rd place, a strong one. Your effort is seen this month.",
+        "With the Sun in the 4th place, home needs more of your time this month.",
+        "The Sun is in the 5th place. Children and studies ask for patience until it moves.",
+        "A helpful Sun stands in the 6th place. Use the month to clear dues and get fit.",
+        "The Sun faces your rashi this month. Give your partner more space.",
+        "The Sun is in the 8th place. Rest your eyes, and avoid quarrels with seniors.",
+        "This month the Sun is in the 9th place. Speak gently with your father and with officials.",
+        "The Sun stands in the 10th place, its best one. Seniors usually listen more in such a month.",
+        "The Sun is in the 11th place. Income and friendships often do better now.",
+        "With the Sun in the 12th place, spend less this month and sleep more."
+      ],
+      "mars": [
+        "Kuja is in your rashi for some weeks. Do not drive fast, and do not reply in anger.",
+        "Kuja is in the 2nd place. Money can leave quickly, and so can hard words.",
+        "Kuja in the 3rd place gives courage. Use these weeks to finish hard jobs.",
+        "Kuja is in the 4th place. Repairs, land matters and tempers at home need care.",
+        "With Kuja in the 5th place, be patient with children and stay away from bets.",
+        "Kuja is in the 6th place. It helps you face rivals, loans and illness.",
+        "Kuja faces your rashi now. Let your partner win a few arguments.",
+        "Kuja is in the 8th place. For some weeks, take care in the kitchen and on the road.",
+        "Kuja in the 9th place can tire you. Rest on long trips, and keep the peace with elders.",
+        "Kuja is in the 10th place. There is a lot of work, so do the heavy part first.",
+        "Kuja is in the 11th place. Property, machines and brothers can bring some gain.",
+        "Kuja is in the 12th place. Small losses come from hurry, so slow down."
+      ],
+      "jupiter": [
+        "Guru is in your rashi this year. A change of place or role is possible, so plan calmly.",
+        "Guru in the 2nd place is good for savings, food and family events.",
+        "Guru is in the 3rd place. This year needs more effort, so do not wait for luck.",
+        "Guru is in the 4th place. Give time to your mother, your house and your own rest.",
+        "Guru is in the 5th place, a happy one for children, study and prayer.",
+        "With Guru in the 6th place, keep loans small and do not miss health checks.",
+        "Guru in the 7th place is seen as good for marriage and partners.",
+        "Guru in the 8th place asks for patience. Keep some savings ready.",
+        "Guru is in the 9th place, the best one for teachers, elders and pilgrimages.",
+        "Guru in the 10th place can bring a change at work. Think twice before you resign.",
+        "Guru is in the 11th place, seen as good for income and old wishes.",
+        "Guru is in the 12th place. Money goes out for good reasons, such as a wedding or a trip."
+      ],
+      "saturn": [
+        "Shani is in your rashi, the middle part of Sade Sati. Take one thing at a time.",
+        "Shani is in the 2nd place, the last part of Sade Sati. Save a little every month.",
+        "Shani is in the 3rd place, one of its good ones. Steady work pays in these years.",
+        "Shani is in the 4th place, called Ardhashtama Shani. Keep the house and your sleep in order.",
+        "Shani is in the 5th place. Children, study and savings need slow and steady care.",
+        "Shani in the 6th place helps against debts and rivals. Keep your routine.",
+        "Shani is in the 7th place. Your partner may be tired, so share the load.",
+        "Shani is in the 8th place, called Ashtama Shani. Avoid risks and keep your papers ready.",
+        "Shani is in the 9th place. Luck feels slow, and elders may need your time.",
+        "Shani is in the 10th place. Work is heavy now, and you learn a lot from it.",
+        "Shani is in the 11th place, its best one. Old effort can start to give results.",
+        "Shani is in the 12th place, the first part of Sade Sati. Plan your spending and your rest."
+      ],
+      "rahu": [
+        "Rahu is in your rashi. You may want to change everything at once. Change one thing.",
+        "Rahu in the 2nd place can mix up money and words. Write your accounts down.",
+        "Rahu in the 3rd place gives boldness. Use it for calls, sales and new skills.",
+        "Rahu is in the 4th place. The mind wants to be somewhere else, so give home some time.",
+        "Rahu is in the 5th place. Stay away from gambling and quick schemes.",
+        "Rahu in the 6th place is good for facing rivals and old health complaints.",
+        "Rahu is in the 7th place. Check the facts about new partners before you sign.",
+        "Rahu is in the 8th place. Keep passwords safe, and do not believe every rumour.",
+        "Rahu is in the 9th place. You may argue with teachers or elders. Listen once more.",
+        "Rahu in the 10th place pushes you at work. New tools and foreign contacts can help.",
+        "Rahu is in the 11th place. New friends and online work can bring some gain.",
+        "Rahu is in the 12th place. Sleep may break and spending may rise, so set limits."
+      ]
+    },
+    "work": {
+      "good": [
+        "Start with the hardest task. Your mind is clear today.",
+        "Speak in the meeting. People are ready to hear you.",
+        "Send the application or the mail that is waiting in your drafts.",
+        "Students can take up the chapter they find most difficult.",
+        "Seniors are easier to talk to today, so ask for what you need.",
+        "Team work goes well. Share the plan in the morning.",
+        "If you run a business, try the new idea you have been thinking about.",
+        "Finish one big thing by evening and leave the small ones for tomorrow."
+      ],
+      "steady": [
+        "An ordinary working day. Clear the pending list and leave on time.",
+        "Do the routine work well. New plans can wait a day or two.",
+        "Check your figures once more before you send them.",
+        "Study in two short sittings. You remember more that way.",
+        "A colleague may ask for help. Finish your own work first.",
+        "Put your files in order today. It saves time next week.",
+        "An hour may be free in the afternoon. Learn something small in it.",
+        "Reply to the messages that have waited since last week."
+      ],
+      "careful": [
+        "Read every mail twice before you press send.",
+        "Avoid arguments with seniors today. They listen better on another day.",
+        "Do not take on extra work only to please someone.",
+        "Delays are possible. If you need more time, tell people early.",
+        "Keep a copy of your files. Small mistakes come easily today.",
+        "This is not the day to resign or to change a subject. Wait and think.",
+        "If your mind wanders, work for half an hour and then take a short break.",
+        "Office gossip can cause trouble. Stay with your own work."
+      ]
+    },
+    "money": {
+      "good": [
+        "You can buy the thing you planned and saved for.",
+        "Ask politely for money that is due to you.",
+        "Compare two shops today. You may find a better price.",
+        "Put a small extra amount into savings.",
+        "Talks about salary or fees can go well. Fix your amount first.",
+        "A small gain or saving is possible today.",
+        "Business people can meet new customers. Follow up the next day.",
+        "If you spend, choose something the whole house can use."
+      ],
+      "steady": [
+        "Income and spending stay about equal. Write down what you spend.",
+        "Pay the bills that are due this week and forget about them.",
+        "No big buying today. Look at the same thing again next week.",
+        "Go through your subscriptions. You may not need one of them.",
+        "Keep to the budget you made.",
+        "Lend only what you can afford to lose.",
+        "Count the change and keep the bill when you shop.",
+        "Talk about household expenses with the numbers in front of you."
+      ],
+      "careful": [
+        "Do not share your card number or OTP with anyone who calls.",
+        "Leave large loans for another day, both giving and taking.",
+        "If an offer pushes you to decide at once, say no.",
+        "Avoid shopping when you are tired or upset.",
+        "Check the account number before you send money.",
+        "Food orders and cab rides add up today. Keep an eye on them.",
+        "Read money papers at home first. Sign them later.",
+        "Someone may push you to invest. Say that you need time to think."
+      ]
+    },
+    "home": {
+      "good": [
+        "Cook something everyone likes and eat together.",
+        "Visit relatives this evening or invite them home.",
+        "Talk with your family about a happy plan, such as a trip or a function.",
+        "Your husband or wife would be glad of an hour of your time.",
+        "Children listen better today. Teach them something small.",
+        "One phone call can close an old quarrel.",
+        "Clean the house together and put on some music.",
+        "Sit with the elders and ask them about the old days."
+      ],
+      "steady": [
+        "The house stays calm if nobody brings office worries to dinner.",
+        "Share the household work. One person should not do it all.",
+        "Have a quiet evening. Go down for a walk after dinner.",
+        "Ask your parents if they need medicines or help with a bill.",
+        "Keep the promises you made to children, even the small ones.",
+        "Someone at home may be tired. Make the tea yourself.",
+        "A relative may call with a long story. Listen for ten minutes.",
+        "Fix one small thing in the house that has waited for months."
+      ],
+      "careful": [
+        "Do not bring up old matters at dinner.",
+        "A small remark can grow into a quarrel. Leave the room for five minutes.",
+        "Do not compare your children with anyone else today.",
+        "If your partner speaks sharply, it may be tiredness and not anger.",
+        "Keep family matters inside the family.",
+        "Guests may come without notice. Keep the food simple.",
+        "If you and your parents disagree, let the talk rest until tomorrow.",
+        "Be the first to say sorry."
+      ]
+    },
+    "health": {
+      "good": [
+        "Your energy is good. Go for a long walk or do some yoga.",
+        "Begin one small habit, such as a glass of water before tea.",
+        "Keep the phone in another room tonight and sleep well.",
+        "Eat fresh fruit and finish dinner early.",
+        "The body feels light today. Take the stairs.",
+        "Spend fifteen minutes in the morning sun.",
+        "If you stopped your exercise, start again today with ten minutes.",
+        "Play a game with the children. It counts as exercise."
+      ],
+      "steady": [
+        "Eat on time and drink enough water. Nothing more is needed.",
+        "If you sit for long hours, stretch your back.",
+        "Go easy on coffee and fried snacks today.",
+        "Rest your eyes. Look away from the screen every half hour.",
+        "Keep to your usual medicines and your usual bedtime.",
+        "A light dinner suits you today.",
+        "Walk after lunch, even if only for ten minutes.",
+        "Do not skip lunch, even on a busy day."
+      ],
+      "careful": [
+        "Do not ignore tiredness. Lie down for twenty minutes.",
+        "Avoid outside food today. Your stomach may be sensitive.",
+        "Lift heavy things with help, and bend your knees.",
+        "Cold drinks and late nights can wait.",
+        "If something has hurt for a week, see a doctor.",
+        "Wear your helmet or seat belt, also on short trips.",
+        "Worry can spoil your sleep. Write it down and close the book.",
+        "Take it slowly on stairs and wet floors."
+      ]
+    },
+    "reasons": {
+      "moon-good": "The Moon is in a good place from your rashi.",
+      "moon-mixed": "The Moon is in an average place from your rashi.",
+      "moon-hard": "The Moon is in a difficult place from your rashi.",
+      "slow-good": "Most of the slow grahas support you now.",
+      "slow-mixed": "Some of the slow grahas help you and some do not.",
+      "slow-hard": "None of the slow grahas is in a good place now.",
+      "tara-good": "The nakshatram of the day goes well with yours.",
+      "tara-mixed": "The nakshatram of the day is of the same kind as yours. That is average.",
+      "tara-hard": "The nakshatram of the day does not go well with yours."
+    },
+    "colours": {
+      "sun": "Orange",
+      "moon": "White",
+      "mars": "Red",
+      "mercury": "Green",
+      "jupiter": "Yellow",
+      "venus": "Cream",
+      "saturn": "Dark blue"
+    },
+    "notes": {
+      "colour": "By old custom every graha has a colour and a number. We use the lord of the rashi where the Moon is today. If it is no friend of your rashi lord, we use your rashi lord.",
+      "window": "This hour belongs to a graha that suits your rashi. It is free of Rahu Kalam, Yamagandam and Durmuhurtham.",
+      "rating": "Three is an average day. The Moon and the slow grahas move it up or down."
+    }
+  }
+}

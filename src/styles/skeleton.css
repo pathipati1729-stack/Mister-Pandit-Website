@@ -1,0 +1,40 @@
+/* Placeholders. A box that a script fills shows the shape of what is coming.
+   `:empty` ends the placeholder by itself as soon as the first part stands in the box, so no script has to take it away. */
+@media screen and (scripting: enabled) {
+  :is([data-month], [data-more], [data-day-line], [data-week], [data-reminders], [data-japa], [data-sky], [data-thoranam], [data-dial], [data-chart-now], [data-birth-fields], [data-reading].needs-js, .bones):empty,
+  :is([data-form], [data-finder], [data-prashna]):not(:has(input, select, button)),
+  [data-today-page]:not(:has(> :not(noscript))) { position: relative; overflow: hidden; --bone: #eceff6; --rows: repeating-linear-gradient(var(--bone) 0 18px, transparent 18px 44px); }
+  :is([data-month], [data-more], [data-day-line], [data-week], [data-reminders], [data-japa], [data-sky], [data-thoranam], [data-dial], [data-chart-now], [data-birth-fields], [data-reading].needs-js, .bones):empty::before,
+  :is([data-form], [data-finder], [data-prashna]):not(:has(input, select, button))::before,
+  [data-today-page]:not(:has(> :not(noscript)))::before { content: ""; position: absolute; inset: var(--from, 0) var(--side, 0) 0; background: var(--shape, var(--rows)); }
+  :is([data-month], [data-more], [data-day-line], [data-week], [data-reminders], [data-japa], [data-chart-now], [data-birth-fields], [data-reading].needs-js, .bones):empty::after,
+  :is([data-form], [data-finder], [data-prashna]):not(:has(input, select, button))::after { content: ""; position: absolute; inset: var(--from, 0) 0 0; background: linear-gradient(100deg, transparent 30%, rgb(255 255 255 / .7) 50%, transparent 70%); transform: translateX(-100%); animation: shine 1.6s linear infinite; }
+  @keyframes shine { to { transform: translateX(100%); } }
+
+  /* A month: seven columns. On a phone it is a list. */
+  [data-month]:empty { --from: 86px; }
+  :is([data-month], .bones-month, [data-chart-now]):empty { --shape: linear-gradient(var(--bone) 0 0); }
+  :is([data-month], .bones-month):empty::before { mask: linear-gradient(90deg, #000 calc(100% - 8px), transparent 0) 0 0 / calc(100% / 7) 100%, linear-gradient(#000 calc(100% - 8px), transparent 0) 0 0 / 100% 136px; mask-composite: intersect; }
+  .bones-month { --from: 0px; min-height: 672px; }
+  @media (max-width: 860px) { :is([data-month], .bones-month):empty::before { mask: linear-gradient(#000 calc(100% - 8px), transparent 0) 0 0 / 100% 76px; } }
+  /* Seven days with their Moon. */
+  [data-week]:empty { min-height: 104px; --shape: radial-gradient(circle 23px, var(--bone) 97%, transparent) 0 0 / calc(100% / 7) 100%; }
+  /* Fields of a form, below its heading. */
+  :is([data-form], [data-finder], [data-birth-fields]) { --shape: repeating-linear-gradient(var(--bone) 0 54px, transparent 54px 88px); }
+  [data-form]:not(:has(input, select, button)) { --from: 96px; --side: clamp(18px, 3vw, 34px); }
+  [data-birth-fields]:empty { min-height: 230px; }
+  .bones-text { min-height: 420px; }
+  /* The garland, the dial, the chart and the ring of the sky. */
+  [data-thoranam]:empty { --shape: radial-gradient(ellipse 17px 62px at 50% 86px, #eaf1e6 97%, transparent) 0 0 / 74px 100%, linear-gradient(transparent 6px, #fdeedd 6px 32px, transparent 32px); }
+  @media (max-width: 760px) { [data-thoranam]:empty { --shape: radial-gradient(ellipse 8px 30px at 50% 56px, #eaf1e6 97%, transparent) 0 0 / 22px 100%, linear-gradient(transparent 6px, #fdeedd 6px 24px, transparent 24px); } }
+  [data-panchangam] .day-list dd:empty::before { content: ""; display: block; width: 72%; height: 15px; margin-top: 5px; border-radius: 6px; background: #eceff6; }
+  [data-japa]:empty { --bone: #f9e3d2; --shape: radial-gradient(circle 150px at 50% 190px, transparent 91%, var(--bone) 92% 99%, transparent); }
+  [data-japa]:empty::after { display: none; }
+  [data-dial]:empty { --shape: radial-gradient(circle closest-side, transparent 66%, var(--bone) 66.6% 99%, transparent); }
+  [data-chart-now]:empty { aspect-ratio: 1; }
+  [data-chart-now]:empty::before { mask: linear-gradient(90deg, #000 calc(100% - 4px), transparent 0) 0 0 / 25% 100%, linear-gradient(#000 calc(100% - 4px), transparent 0) 0 0 / 100% 25%; mask-composite: intersect; }
+  [data-sky]:empty { --shape: radial-gradient(ellipse min(230px, 46%) 140px at 30% 230px, transparent 72%, rgb(120 140 220 / .2) 73% 99%, transparent); }
+  @media (max-width: 960px) { [data-sky]:empty { --shape: radial-gradient(ellipse 48% 130px at 50% 170px, transparent 72%, rgb(120 140 220 / .2) 73% 99%, transparent); } }
+  .sky:not(:has(.is-drawn)) .sky-gap { position: relative; }
+  .sky:not(:has(.is-drawn)) .sky-gap::before { content: ""; position: absolute; inset: 21% 9% 27%; border: clamp(24px, 4vw, 52px) solid rgb(120 140 220 / .16); border-radius: 50%; }
+}

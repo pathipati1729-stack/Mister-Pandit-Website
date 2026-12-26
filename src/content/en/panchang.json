@@ -1,0 +1,622 @@
+{
+  "weekdays": [
+    "Sunday",
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday",
+    "Saturday"
+  ],
+  "tithis": [
+    "Padyami",
+    "Vidiya",
+    "Tadiya",
+    "Chavithi",
+    "Panchami",
+    "Shashthi",
+    "Saptami",
+    "Ashtami",
+    "Navami",
+    "Dashami",
+    "Ekadashi",
+    "Dwadashi",
+    "Trayodashi",
+    "Chaturdashi",
+    "Pournami",
+    "Amavasya"
+  ],
+  "pakshas": {
+    "shukla": "Shukla Paksham",
+    "krishna": "Krishna Paksham"
+  },
+  "nakshatras": [
+    "Ashwini",
+    "Bharani",
+    "Krittika",
+    "Rohini",
+    "Mrigashira",
+    "Arudra",
+    "Punarvasu",
+    "Pushyami",
+    "Ashlesha",
+    "Makha",
+    "Pubba",
+    "Uttara",
+    "Hasta",
+    "Chitta",
+    "Swathi",
+    "Visakha",
+    "Anuradha",
+    "Jyeshtha",
+    "Moola",
+    "Purvashadha",
+    "Uttarashadha",
+    "Shravana",
+    "Dhanishtha",
+    "Shatabhisham",
+    "Purvabhadra",
+    "Uttarabhadra",
+    "Revathi"
+  ],
+  "yogas": [
+    "Vishkambham",
+    "Preeti",
+    "Ayushman",
+    "Saubhagyam",
+    "Shobhanam",
+    "Atigandam",
+    "Sukarma",
+    "Dhriti",
+    "Shoolam",
+    "Gandam",
+    "Vriddhi",
+    "Dhruvam",
+    "Vyaghatam",
+    "Harshanam",
+    "Vajram",
+    "Siddhi",
+    "Vyatipatam",
+    "Variyan",
+    "Parigha",
+    "Shivam",
+    "Siddham",
+    "Sadhyam",
+    "Shubham",
+    "Shuklam",
+    "Brahmam",
+    "Aindram",
+    "Vaidhriti"
+  ],
+  "karanas": [
+    "Bava",
+    "Balava",
+    "Kaulava",
+    "Taitila",
+    "Garaja",
+    "Vanija",
+    "Vishti (Bhadra)",
+    "Shakuni",
+    "Chatushpada",
+    "Naga",
+    "Kimstughna"
+  ],
+  "months": [
+    "Chaitram",
+    "Vaishakham",
+    "Jyeshtham",
+    "Ashadham",
+    "Shravanam",
+    "Bhadrapadam",
+    "Ashwayujam",
+    "Karthikam",
+    "Margashiram",
+    "Pushyam",
+    "Magham",
+    "Phalgunam"
+  ],
+  "adhika": "Adhika",
+  "ritus": [
+    "Vasanta (spring)",
+    "Grishma (summer)",
+    "Varsha (rains)",
+    "Sharad (autumn)",
+    "Hemanta (early winter)",
+    "Shishira (late winter)"
+  ],
+  "ayanas": {
+    "uttarayana": "Uttarayanam",
+    "dakshinayana": "Dakshinayanam"
+  },
+  "samvatsaras": [
+    "Prabhava",
+    "Vibhava",
+    "Shukla",
+    "Pramodoota",
+    "Prajotpatti",
+    "Angirasa",
+    "Srimukha",
+    "Bhava",
+    "Yuva",
+    "Dhata",
+    "Eeswara",
+    "Bahudhanya",
+    "Pramathi",
+    "Vikrama",
+    "Vrusha",
+    "Chitrabhanu",
+    "Swabhanu",
+    "Tarana",
+    "Parthiva",
+    "Vyaya",
+    "Sarvajittu",
+    "Sarvadhari",
+    "Virodhi",
+    "Vikruti",
+    "Khara",
+    "Nandana",
+    "Vijaya",
+    "Jaya",
+    "Manmatha",
+    "Durmukhi",
+    "Hevilambi",
+    "Vilambi",
+    "Vikari",
+    "Sharvari",
+    "Plava",
+    "Shubhakruthu",
+    "Shobhakruthu",
+    "Krodhi",
+    "Vishwavasu",
+    "Parabhava",
+    "Plavanga",
+    "Keelaka",
+    "Saumya",
+    "Sadharana",
+    "Virodhikruthu",
+    "Paridhavi",
+    "Pramadicha",
+    "Ananda",
+    "Rakshasa",
+    "Nala",
+    "Pingala",
+    "Kalayukthi",
+    "Siddharthi",
+    "Raudri",
+    "Durmathi",
+    "Dundubhi",
+    "Rudhirodgari",
+    "Raktakshi",
+    "Krodhana",
+    "Akshaya"
+  ],
+  "rashis": [
+    "Mesha",
+    "Vrishabha",
+    "Mithuna",
+    "Karkataka",
+    "Simha",
+    "Kanya",
+    "Tula",
+    "Vrischika",
+    "Dhanu",
+    "Makara",
+    "Kumbha",
+    "Meena"
+  ],
+  "rashisEnglish": [
+    "Aries",
+    "Taurus",
+    "Gemini",
+    "Cancer",
+    "Leo",
+    "Virgo",
+    "Libra",
+    "Scorpio",
+    "Sagittarius",
+    "Capricorn",
+    "Aquarius",
+    "Pisces"
+  ],
+  "grahas": {
+    "sun": "Sun",
+    "moon": "Moon",
+    "mars": "Kuja",
+    "mercury": "Budha",
+    "jupiter": "Guru",
+    "venus": "Shukra",
+    "saturn": "Shani",
+    "rahu": "Rahu",
+    "ketu": "Ketu"
+  },
+  "festivals": {
+    "bhogi": {
+      "name": "Bhogi",
+      "line": "Families burn old wood in a fire before sunrise, and elders pour regi fruits and flowers over small children in the evening."
+    },
+    "makara-sankranti": {
+      "name": "Makara Sankranti",
+      "line": "Women draw big muggulu at the door, the new rice is cooked as pongali, and families remember their elders."
+    },
+    "kanuma": {
+      "name": "Kanuma",
+      "line": "Farmers wash and decorate their cattle, and everyone at home sits down to a big meal."
+    },
+    "ugadi": {
+      "name": "Ugadi",
+      "line": "The Telugu new year begins with Ugadi pachadi, which has six tastes, and someone reads out the new Panchangam."
+    },
+    "sri-rama-navami": {
+      "name": "Sri Rama Navami",
+      "line": "Temples hold the wedding of Sita and Rama, and people share panakam and vadapappu."
+    },
+    "hanuman-jayanti-chaitra": {
+      "name": "Hanuman Jayanti (Chaitra Pournami)",
+      "line": "Many temples in Telangana and North India keep Hanuman's birthday on this full moon day."
+    },
+    "akshaya-tritiya": {
+      "name": "Akshaya Tritiya",
+      "line": "People give water, food or clothes to others, and some families buy a little gold."
+    },
+    "narasimha-jayanti": {
+      "name": "Narasimha Jayanti",
+      "line": "Devotees fast until sunset and pray to Narasimha, who came out of a pillar to save Prahlada."
+    },
+    "hanuman-jayanti": {
+      "name": "Hanuman Jayanti",
+      "line": "Telugu homes offer Hanuman a garland of betel leaves and sindhuram, and many end their 41-day deeksha."
+    },
+    "vat-purnima": {
+      "name": "Vat Purnima",
+      "line": "Telugu farmers do puja to the plough (Eruvaka Pournami), and in many places married women tie thread around a banyan tree."
+    },
+    "ratha-yatra": {
+      "name": "Puri Ratha Yatra",
+      "line": "Thousands of people pull the chariots of Jagannath, Balabhadra and Subhadra through the streets of Puri."
+    },
+    "guru-purnima": {
+      "name": "Guru Pournami",
+      "line": "People thank their teachers on this day, which is also the birthday of Veda Vyasa."
+    },
+    "naga-panchami": {
+      "name": "Naga Panchami",
+      "line": "Families offer milk and turmeric at an ant hill or a Naga stone, and some do it one day earlier."
+    },
+    "raksha-bandhan": {
+      "name": "Raksha Bandhan (Rakhi Pournami)",
+      "line": "Sisters tie a rakhi on their brothers' wrists, and many men change their sacred thread."
+    },
+    "vinayaka-chavithi": {
+      "name": "Vinayaka Chavithi",
+      "line": "Families bring home a clay Ganesha, offer 21 kinds of leaves and read the vratam story."
+    },
+    "anantha-chaturdashi": {
+      "name": "Anantha Chaturdashi",
+      "line": "People pray to Vishnu as Anantha and tie a thread with 14 knots, and many towns take their Ganesha to the water."
+    },
+    "mahalaya-amavasya": {
+      "name": "Mahalaya Amavasya",
+      "line": "Families offer food and water in memory of elders who have passed away."
+    },
+    "bathukamma": {
+      "name": "Bathukamma begins",
+      "line": "In Telangana women stack flowers in a round tower and sing around it for nine evenings."
+    },
+    "navaratri": {
+      "name": "Navaratri begins",
+      "line": "Nine nights of prayer to the goddess start, and many homes set up a kalasham."
+    },
+    "durga-ashtami": {
+      "name": "Durgashtami",
+      "line": "Devotees pray to Durga, and in Telangana the big Saddula Bathukamma is taken to the water."
+    },
+    "maharnavami": {
+      "name": "Maharnavami (Ayudha Puja)",
+      "line": "Tools, vehicles, books and machines are cleaned and get kumkum and flowers."
+    },
+    "atla-taddi": {
+      "name": "Atla Taddi",
+      "line": "Girls and married women fast, play on swings and eat small dosas called atlu after they see the moon."
+    },
+    "dhana-trayodashi": {
+      "name": "Dhana Trayodashi",
+      "line": "Lamps are lit for Lakshmi, and some families buy a new vessel or a little gold."
+    },
+    "naraka-chaturdashi": {
+      "name": "Naraka Chaturdashi",
+      "line": "Everyone takes an oil bath before sunrise, in memory of the day Narakasura was killed."
+    },
+    "deepavali": {
+      "name": "Deepavali",
+      "line": "Homes are lit with rows of lamps, and families do Lakshmi Puja after sunset."
+    },
+    "bhagini-hastha-bhojanam": {
+      "name": "Bhagini Hastha Bhojanam",
+      "line": "Brothers go to their sister's home and eat the food she has cooked."
+    },
+    "nagula-chavithi": {
+      "name": "Nagula Chavithi",
+      "line": "Families pour milk at an ant hill and ask the Naga to keep their children well."
+    },
+    "ksheerabdi-dwadashi": {
+      "name": "Ksheerabdi Dwadashi",
+      "line": "In the evening women light lamps near the tulasi plant and hold the wedding of Tulasi and Vishnu."
+    },
+    "karthika-purnima": {
+      "name": "Karthika Pournami",
+      "line": "People bathe before sunrise, light 365 wicks at a Shiva temple and float lamps on the water."
+    },
+    "subrahmanya-shashthi": {
+      "name": "Subrahmanya Shashthi",
+      "line": "Devotees fast, visit a Subrahmanya Swamy temple and pour milk on the Naga stones."
+    },
+    "datta-jayanti": {
+      "name": "Datta Jayanti",
+      "line": "Devotees of Dattatreya read the Guru Charitra and sing bhajans together at the temple."
+    },
+    "vasanta-panchami": {
+      "name": "Vasanta Panchami",
+      "line": "Children write their first letters in front of Saraswati, and students place their books near her."
+    },
+    "ratha-saptami": {
+      "name": "Ratha Saptami",
+      "line": "People bathe with jilledu leaves on the head and shoulders, and offer milk pongali to the Sun."
+    },
+    "maha-shivaratri": {
+      "name": "Maha Shivaratri",
+      "line": "Devotees fast, stay awake all night and do abhishekam to Shiva."
+    },
+    "varalakshmi-vratam": {
+      "name": "Varalakshmi Vratam",
+      "line": "Married women pray to a kalasham as Lakshmi, tie a yellow thread on the wrist and give tambulam to guests."
+    },
+    "krishna-ashtami": {
+      "name": "Krishna Ashtami",
+      "line": "Small footprints are drawn from the door to the puja room, and Krishna is offered butter and atukulu."
+    },
+    "vijaya-dashami": {
+      "name": "Vijaya Dashami (Dasara)",
+      "line": "Families pray at a jammi tree and share its leaves, and many people begin new work or lessons."
+    },
+    "holi": {
+      "name": "Holi",
+      "line": "Friends and neighbours play with colours in the morning, after the bonfire of the night before."
+    },
+    "tholi-ekadashi": {
+      "name": "Tholi Ekadashi",
+      "line": "People fast, pray to Vishnu and eat pelala pindi, a sweet powder made from popped jowar."
+    },
+    "vaikuntha-ekadashi": {
+      "name": "Vaikuntha Ekadashi (Mukkoti)",
+      "line": "Vishnu temples open the north door before sunrise, and people wait in line to walk through it."
+    },
+    "gita-jayanti": {
+      "name": "Gita Jayanti",
+      "line": "People read the Bhagavad Gita together on the day Krishna is said to have taught it to Arjuna."
+    },
+    "kamada-ekadashi": {
+      "name": "Kamada Ekadashi",
+      "line": "This is the first Ekadashi after Ugadi, and devotees fast and pray to Vishnu."
+    },
+    "varuthini-ekadashi": {
+      "name": "Varuthini Ekadashi",
+      "line": "Devotees pray to Vamana and give water and food to others in the summer heat."
+    },
+    "mohini-ekadashi": {
+      "name": "Mohini Ekadashi",
+      "line": "The day is named after Mohini, the form Vishnu took to give the amrutham to the gods."
+    },
+    "apara-ekadashi": {
+      "name": "Apara Ekadashi",
+      "line": "On this Ekadashi in the dark half of Vaishakham, people fast and pray to Trivikrama."
+    },
+    "nirjala-ekadashi": {
+      "name": "Nirjala Ekadashi",
+      "line": "Some devotees do not even drink water, but the old, the sick and pregnant women should not."
+    },
+    "yogini-ekadashi": {
+      "name": "Yogini Ekadashi",
+      "line": "People read the story of Hemamali, a gardener who forgot his duty and was later forgiven."
+    },
+    "shayana-ekadashi": {
+      "name": "Shayana Ekadashi",
+      "line": "Vishnu is said to go to sleep for four months, and many people take a small vow."
+    },
+    "kamika-ekadashi": {
+      "name": "Kamika Ekadashi",
+      "line": "Tulasi leaves are offered to Vishnu, and a lamp is lit for him in the evening."
+    },
+    "shravana-putrada-ekadashi": {
+      "name": "Putrada Ekadashi (Shravanam)",
+      "line": "Parents fast and pray to Vishnu for the good of their children."
+    },
+    "aja-ekadashi": {
+      "name": "Aja Ekadashi",
+      "line": "The story for this day is about King Harishchandra, who lost everything but did not tell a lie."
+    },
+    "parivartini-ekadashi": {
+      "name": "Parivartini Ekadashi",
+      "line": "Vishnu is said to turn over in his long sleep, and temples do a special puja."
+    },
+    "indira-ekadashi": {
+      "name": "Indira Ekadashi",
+      "line": "It comes in Mahalaya Paksham, so people fast and pray for elders who have passed away."
+    },
+    "papankusha-ekadashi": {
+      "name": "Papankusha Ekadashi",
+      "line": "One day after Dasara, devotees fast and pray to Vishnu as Padmanabha."
+    },
+    "rama-ekadashi": {
+      "name": "Rama Ekadashi",
+      "line": "The last Ekadashi before Deepavali is named after Lakshmi, who is also called Rama."
+    },
+    "prabodhini-ekadashi": {
+      "name": "Prabodhini Ekadashi",
+      "line": "Vishnu is said to wake up after four months, and in many places weddings begin again."
+    },
+    "utpanna-ekadashi": {
+      "name": "Utpanna Ekadashi",
+      "line": "People who want to fast on every Ekadashi of the year often begin with this one."
+    },
+    "mokshada-ekadashi": {
+      "name": "Mokshada Ekadashi",
+      "line": "Devotees fast, read the Bhagavad Gita and pray for their parents and grandparents."
+    },
+    "saphala-ekadashi": {
+      "name": "Saphala Ekadashi",
+      "line": "The name means fruitful, so people offer coconuts, guavas and other fruit to Vishnu."
+    },
+    "pushya-putrada-ekadashi": {
+      "name": "Putrada Ekadashi (Pushyam)",
+      "line": "Families pray for their children and share fruit with them after the puja."
+    },
+    "shattila-ekadashi": {
+      "name": "Shattila Ekadashi",
+      "line": "Sesame is used in six ways, from the morning bath to the food given to others."
+    },
+    "jaya-ekadashi": {
+      "name": "Jaya Ekadashi (Bhishma Ekadashi)",
+      "line": "Telugu families remember Bhishma and recite the Vishnu Sahasranamam together."
+    },
+    "vijaya-ekadashi": {
+      "name": "Vijaya Ekadashi",
+      "line": "The story says that Rama fasted on this day before he crossed the sea to Lanka."
+    },
+    "amalaki-ekadashi": {
+      "name": "Amalaki Ekadashi",
+      "line": "Devotees do puja near an usiri (amla) tree and eat its fruit."
+    },
+    "papamochani-ekadashi": {
+      "name": "Papamochani Ekadashi",
+      "line": "On the last Ekadashi before Ugadi, people fast and ask to be forgiven for their mistakes."
+    },
+    "padmini-ekadashi": {
+      "name": "Padmini Ekadashi",
+      "line": "It comes only in adhika masam, the extra month, so devotees see it about once in three years."
+    },
+    "parama-ekadashi": {
+      "name": "Parama Ekadashi",
+      "line": "On the second Ekadashi of the extra month, many people give food or clothes to others."
+    },
+    "purnima": {
+      "name": "Pournami",
+      "line": "On the full moon day many families do Satyanarayana Vratam or visit a temple."
+    },
+    "amavasya": {
+      "name": "Amavasya",
+      "line": "On the new moon day families remember their elders, and many do not start new work."
+    },
+    "pradosham": {
+      "name": "Pradosham",
+      "line": "Shiva temples do abhishekam around sunset, and devotees fast until then."
+    },
+    "sankashta-chaturthi": {
+      "name": "Sankatahara Chaturthi",
+      "line": "Devotees of Ganesha fast all day and eat after they see the moon."
+    },
+    "masa-shivaratri": {
+      "name": "Masa Shivaratri",
+      "line": "Every month, on the night before Amavasya, devotees fast and pray to Shiva."
+    },
+    "mesha-sankranti": {
+      "name": "Mesha Sankranti",
+      "line": "The Sun enters Mesha, and Tamil families keep their new year while Kerala keeps Vishu."
+    },
+    "vrishabha-sankranti": {
+      "name": "Vrishabha Sankranti",
+      "line": "The Sun enters Vrishabha, and people give water pots, umbrellas or buttermilk in the hot weeks."
+    },
+    "mithuna-sankranti": {
+      "name": "Mithuna Sankranti",
+      "line": "The Sun enters Mithuna, and Odisha holds its three-day Raja festival."
+    },
+    "karka-sankranti": {
+      "name": "Karkataka Sankranti",
+      "line": "The Sun enters Karkataka, and Dakshinayanam, the second half of the year, begins."
+    },
+    "simha-sankranti": {
+      "name": "Simha Sankranti",
+      "line": "The Sun enters Simha, and Kerala begins its new year with the month of Chingam."
+    },
+    "kanya-sankranti": {
+      "name": "Kanya Sankranti",
+      "line": "The Sun enters Kanya, and many workshops and factories do Vishwakarma Puja around this day."
+    },
+    "tula-sankranti": {
+      "name": "Tula Sankranti",
+      "line": "The Sun enters Tula, and people bathe in the Kaveri at Talakaveri in Kodagu."
+    },
+    "vrischika-sankranti": {
+      "name": "Vrischika Sankranti",
+      "line": "The Sun enters Vrischika, and Ayyappa devotees begin their 41-day deeksha around this day."
+    },
+    "dhanu-sankranti": {
+      "name": "Dhanu Sankranti",
+      "line": "Dhanurmasam begins, and for a month Vishnu temples recite Tiruppavai before sunrise."
+    },
+    "kumbha-sankranti": {
+      "name": "Kumbha Sankranti",
+      "line": "The Sun enters Kumbha, and some people bathe in a river and give food to others."
+    },
+    "meena-sankranti": {
+      "name": "Meena Sankranti",
+      "line": "The Sun enters Meena, the last rashi, and many families wait a month before the next wedding."
+    }
+  },
+  "events": {
+    "marriage": {
+      "name": "Wedding"
+    },
+    "gruhapravesam": {
+      "name": "Gruhapravesam (new home)"
+    },
+    "namakaranam": {
+      "name": "Namakaranam (naming day)"
+    },
+    "annaprasana": {
+      "name": "Annaprasana (first rice)"
+    },
+    "aksharabhyasam": {
+      "name": "Aksharabhyasam (first letters)"
+    },
+    "upanayanam": {
+      "name": "Upanayanam (sacred thread)"
+    },
+    "business": {
+      "name": "New shop or business"
+    },
+    "vehicle": {
+      "name": "New vehicle"
+    },
+    "bhoomi-puja": {
+      "name": "Bhoomi puja (before building)"
+    },
+    "travel": {
+      "name": "Travel"
+    },
+    "puja": {
+      "name": "Puja or vratam at home"
+    }
+  },
+  "reasons": {
+    "festival": "By custom, this festival day needs no other muhurtham.",
+    "star-best": "The nakshatram is one of the best for this.",
+    "star-fair": "The nakshatram is good, but it is a second choice.",
+    "tithi-best": "The tithi is a good one for this.",
+    "tithi-fair": "The tithi is fine, but it is a second choice.",
+    "weekday-best": "The weekday is right for this.",
+    "weekday-fair": "The weekday is fine, but it is a second choice.",
+    "month-best": "It is a good month for this.",
+    "month-fair": "Some families do not do this in these weeks. Ask your elders.",
+    "moudhyam-best": "Guru and Shukra are not hidden by the Sun.",
+    "moudhyam-fair": "Guru or Shukra is hidden by the Sun now. Ask your pandit first.",
+    "tarabala-best": "Tarabalam is good for your birth nakshatram.",
+    "tarabala-fair": "Tarabalam is average for your birth nakshatram.",
+    "chandrabala-best": "Chandrabalam is good for your birth rashi.",
+    "chandrabala-fair": "Chandrabalam is average for your birth rashi.",
+    "before-sunrise": "Before sunrise, the Panchangam still counts the day before.",
+    "rahu-out": "Rahu Kalam, Yamagandam and Durmuhurtham are left out.",
+    "varjyam-out": "Varjyam is left out.",
+    "vishti-out": "Vishti karanam (Bhadra) is left out."
+  }
+}

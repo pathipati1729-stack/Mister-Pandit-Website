@@ -1,0 +1,1625 @@
+{
+  "aabdhikam": {
+    "w": 732,
+    "h": 478,
+    "sizes": [
+      480,
+      732
+    ],
+    "color": "#5a5e49"
+  },
+  "about-family": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#6a533f"
+  },
+  "aksharabhyasam": {
+    "w": 724,
+    "h": 466,
+    "sizes": [
+      480,
+      724
+    ],
+    "color": "#8c7e73"
+  },
+  "annaprasana": {
+    "w": 723,
+    "h": 465,
+    "sizes": [
+      480,
+      723
+    ],
+    "color": "#633e34"
+  },
+  "apartment-door": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#a4917b"
+  },
+  "ayushya-homam": {
+    "w": 733,
+    "h": 476,
+    "sizes": [
+      480,
+      733
+    ],
+    "color": "#77563a"
+  },
+  "bhoomi-puja": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#826e55"
+  },
+  "business-opening-puja": {
+    "w": 727,
+    "h": 475,
+    "sizes": [
+      480,
+      727
+    ],
+    "color": "#817361"
+  },
+  "chandi-homam": {
+    "w": 745,
+    "h": 482,
+    "sizes": [
+      480,
+      745
+    ],
+    "color": "#774a44"
+  },
+  "city-aabdhikam": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#99856e"
+  },
+  "city-about-family": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#96846a"
+  },
+  "city-aksharabhyasam": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#bca596"
+  },
+  "city-akshaya-tritiya": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#8f8270"
+  },
+  "city-annaprasana": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#917b71"
+  },
+  "city-atla-taddi": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#76594b"
+  },
+  "city-avakaya": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#94887d"
+  },
+  "city-ayudha-puja": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#82665d"
+  },
+  "city-balcony-sunrise": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#8e7c6d"
+  },
+  "city-bathukamma": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#60483d"
+  },
+  "city-bhogi": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#5b4443"
+  },
+  "city-bhoomi-puja": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#9c816b"
+  },
+  "city-bonalu": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#97866b"
+  },
+  "city-business-opening-puja": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#8e7963"
+  },
+  "city-consultation": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#8f8175"
+  },
+  "city-daily-ganesha-puja": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#8f8072"
+  },
+  "city-dasara": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#958275"
+  },
+  "city-dasara-jammi": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#947755"
+  },
+  "city-deepavali": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#75583d"
+  },
+  "city-dhana-trayodashi": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#5e5048"
+  },
+  "city-evening-lakshmi-puja": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#795c46"
+  },
+  "city-festival-door": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#987c63"
+  },
+  "city-first-rain": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#676154"
+  },
+  "city-for-pandits": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#8f826d"
+  },
+  "city-friday-lakshmi-puja": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#b28465"
+  },
+  "city-ganapathi-puja": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#8b704a"
+  },
+  "city-gruhapravesam": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#a18e7b"
+  },
+  "city-guru-purnima": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#7b634e"
+  },
+  "city-hanuman-jayanti": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#9a816c"
+  },
+  "city-holi": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#9c9385"
+  },
+  "city-home-hero": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#b29b88"
+  },
+  "city-home-hero-2": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#bea48a"
+  },
+  "city-home-hero-night": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#72472a"
+  },
+  "city-home-hero-night-tall": {
+    "w": 1024,
+    "h": 1536,
+    "sizes": [
+      480,
+      800,
+      1024
+    ],
+    "color": "#784c2c"
+  },
+  "city-home-hero-tall": {
+    "w": 1024,
+    "h": 1536,
+    "sizes": [
+      480,
+      800,
+      1024
+    ],
+    "color": "#b69b83"
+  },
+  "city-japa-mala": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#9a8567"
+  },
+  "city-kanuma": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#827b59"
+  },
+  "city-karthika": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#7c675f"
+  },
+  "city-kavacha-parayanam": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#966e51"
+  },
+  "city-krishna-ashtami": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#9d8b78"
+  },
+  "city-lakshmi-ganapathi-homam": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#998776"
+  },
+  "city-muhurtham": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#978167"
+  },
+  "city-naga-panchami": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#6e6c5a"
+  },
+  "city-nagula-chavithi": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#7d6b53"
+  },
+  "city-namakaranam": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#a69581"
+  },
+  "city-naraka-chaturdashi": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#6a5452"
+  },
+  "city-planning-table": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#a88260"
+  },
+  "city-puja-plate": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#ac9570"
+  },
+  "city-raksha-bandhan": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#958274"
+  },
+  "city-rama-navami": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#a2835f"
+  },
+  "city-ratha-saptami": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#ac9485"
+  },
+  "city-sahasra-lingarchana": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#998768"
+  },
+  "city-sankranti": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#836f5d"
+  },
+  "city-satyanarayana-vratam": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#907f67"
+  },
+  "city-seemantham": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#887d57"
+  },
+  "city-service-ask": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#806242"
+  },
+  "city-service-daily": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#8d7661"
+  },
+  "city-service-kundali": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#8e796e"
+  },
+  "city-service-online": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#846f5c"
+  },
+  "city-service-pandit": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#ae8a68"
+  },
+  "city-service-temple": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#605953"
+  },
+  "city-shashtipoorthi": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#a18571"
+  },
+  "city-shivaratri": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#5c422b"
+  },
+  "city-tholi-ekadashi": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#665c4e"
+  },
+  "city-ugadi": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#9d8558"
+  },
+  "city-vahana-puja": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#81776d"
+  },
+  "city-varalakshmi-vratam": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#8f6d52"
+  },
+  "city-vasanta-panchami": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#a58f76"
+  },
+  "city-vinayaka-chavithi": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#78674a"
+  },
+  "city-vivaham": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#b18b64"
+  },
+  "consultation": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#7f7661"
+  },
+  "daily-dhoopa-puja": {
+    "w": 731,
+    "h": 475,
+    "sizes": [
+      480,
+      731
+    ],
+    "color": "#6b493f"
+  },
+  "daily-ganesha-puja": {
+    "w": 730,
+    "h": 474,
+    "sizes": [
+      480,
+      730
+    ],
+    "color": "#6a4c3e"
+  },
+  "daily-lakshmi-puja": {
+    "w": 730,
+    "h": 475,
+    "sizes": [
+      480,
+      730
+    ],
+    "color": "#84716b"
+  },
+  "deepa-danam": {
+    "w": 751,
+    "h": 497,
+    "sizes": [
+      480,
+      751
+    ],
+    "color": "#7b5d4b"
+  },
+  "drawing-muggu": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#97836a"
+  },
+  "durga-sahasranama-puja": {
+    "w": 750,
+    "h": 495,
+    "sizes": [
+      480,
+      750
+    ],
+    "color": "#513327"
+  },
+  "elder-hands": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#867e6d"
+  },
+  "evening-lakshmi-puja": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#514946"
+  },
+  "flower-market": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#85624c"
+  },
+  "for-pandits": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#858177"
+  },
+  "ganapathi-puja": {
+    "w": 727,
+    "h": 473,
+    "sizes": [
+      480,
+      727
+    ],
+    "color": "#78643f"
+  },
+  "garbhadhanam": {
+    "w": 732,
+    "h": 477,
+    "sizes": [
+      480,
+      732
+    ],
+    "color": "#6a614a"
+  },
+  "gruhapravesam": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#82796a"
+  },
+  "homam-balcony": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#9f9388"
+  },
+  "home-hero": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#a28772"
+  },
+  "japa-mala": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#ae9e85"
+  },
+  "kedareswara-vratam": {
+    "w": 732,
+    "h": 476,
+    "sizes": [
+      480,
+      732
+    ],
+    "color": "#787043"
+  },
+  "lakshmi-ganapathi-homam": {
+    "w": 745,
+    "h": 483,
+    "sizes": [
+      480,
+      745
+    ],
+    "color": "#6b5d51"
+  },
+  "maha-lingarchana": {
+    "w": 733,
+    "h": 476,
+    "sizes": [
+      480,
+      733
+    ],
+    "color": "#685644"
+  },
+  "mahalakshmi-homam": {
+    "w": 733,
+    "h": 477,
+    "sizes": [
+      480,
+      733
+    ],
+    "color": "#7a6362"
+  },
+  "mango-leaves": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#938979"
+  },
+  "masikam": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#8c7d5c"
+  },
+  "muhurtham": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#8e887b"
+  },
+  "namakaranam": {
+    "w": 736,
+    "h": 477,
+    "sizes": [
+      480,
+      736
+    ],
+    "color": "#796753"
+  },
+  "navagraha-homam": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#725d53"
+  },
+  "planning-table": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#695545"
+  },
+  "prasadam": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#857145"
+  },
+  "puja-plate": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#7c4533"
+  },
+  "real-aarti": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#895f4c"
+  },
+  "real-banana-leaf-meal": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#9d8958"
+  },
+  "real-bangles": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#6f684c"
+  },
+  "real-betel-coconut": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#9b7151"
+  },
+  "real-brass-lamp": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#673e1f"
+  },
+  "real-bride-braid": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#8b6a66"
+  },
+  "real-city-evening": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#324367"
+  },
+  "real-city-morning": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#cdc6b8"
+  },
+  "real-diyas": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#b3633c"
+  },
+  "real-filter-coffee": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#907150"
+  },
+  "real-flower-market": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#c57509"
+  },
+  "real-ganesha-clay": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#986e46"
+  },
+  "real-homam-fire": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#6c5a52"
+  },
+  "real-jasmine": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#7c6239"
+  },
+  "real-kalasham": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#b9925c"
+  },
+  "real-lotus": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#543632"
+  },
+  "real-modern-home": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#8b7f71"
+  },
+  "real-moon": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#2b2b2a"
+  },
+  "real-muggu": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#5d2a25"
+  },
+  "real-new-keys": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#ccc8c3"
+  },
+  "real-old-paper": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#d9c29f"
+  },
+  "real-prasadam": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#b7582d"
+  },
+  "real-puja-corner": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#a59689"
+  },
+  "real-puja-plate": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#7c4c57"
+  },
+  "real-river-sunrise": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#8f633f"
+  },
+  "real-rudraksha": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#9a969c"
+  },
+  "real-sari-silk": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#9a5479"
+  },
+  "real-spices": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#a9a093"
+  },
+  "real-stars": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#021f3d"
+  },
+  "real-steps-lamps": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#6d1e19"
+  },
+  "real-temple-bells": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#afac9b"
+  },
+  "real-temple-pillars": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#675648"
+  },
+  "real-wedding-hands": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#9b502e"
+  },
+  "real-wedding-stage": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#8e754b"
+  },
+  "river-sunrise": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#b3a6a7"
+  },
+  "rudra-homam": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#9d9175"
+  },
+  "rudrabhishekam": {
+    "w": 733,
+    "h": 476,
+    "sizes": [
+      480,
+      733
+    ],
+    "color": "#4a3c2c"
+  },
+  "saligrama-danam": {
+    "w": 751,
+    "h": 497,
+    "sizes": [
+      480,
+      751
+    ],
+    "color": "#7b6f55"
+  },
+  "samagri-market": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#a49175"
+  },
+  "satyanarayana-vratam": {
+    "w": 731,
+    "h": 478,
+    "sizes": [
+      480,
+      731
+    ],
+    "color": "#756854"
+  },
+  "seemantham": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#745c44"
+  },
+  "service-ask": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#6e6962"
+  },
+  "service-daily": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#666047"
+  },
+  "service-kundali": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#736554"
+  },
+  "service-online": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#8a8268"
+  },
+  "service-pandit": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#786a59"
+  },
+  "service-temple": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#62574b"
+  },
+  "shashtipoorthi": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#736b5e"
+  },
+  "sudarshana-homam": {
+    "w": 733,
+    "h": 477,
+    "sizes": [
+      480,
+      733
+    ],
+    "color": "#645f53"
+  },
+  "swayampakam": {
+    "w": 751,
+    "h": 498,
+    "sizes": [
+      480,
+      751
+    ],
+    "color": "#847256"
+  },
+  "two-garlands": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#857563"
+  },
+  "udakashanthi": {
+    "w": 750,
+    "h": 494,
+    "sizes": [
+      480,
+      750
+    ],
+    "color": "#7c735c"
+  },
+  "upanayanam": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#584b38"
+  },
+  "vahana-puja": {
+    "w": 727,
+    "h": 475,
+    "sizes": [
+      480,
+      727
+    ],
+    "color": "#5d5141"
+  },
+  "varalakshmi-vratam": {
+    "w": 750,
+    "h": 494,
+    "sizes": [
+      480,
+      750
+    ],
+    "color": "#7f7b74"
+  },
+  "veda-aseervachanam": {
+    "w": 750,
+    "h": 494,
+    "sizes": [
+      480,
+      750
+    ],
+    "color": "#88665c"
+  },
+  "vivaham": {
+    "w": 1536,
+    "h": 1024,
+    "sizes": [
+      480,
+      800,
+      1536
+    ],
+    "color": "#967f65"
+  }
+}

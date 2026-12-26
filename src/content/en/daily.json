@@ -1,0 +1,532 @@
+{
+  "deities": [
+    {
+      "id": "surya",
+      "name": "Surya",
+      "about": "Sunday is for Surya, the Sun. He is the one god we can all see every morning. Many people take a bath, stand on the terrace and pour water slowly from a small copper pot, facing the rising Sun. Some do Surya Namaskaram. Some read Aditya Hrudayam, the prayer that sage Agastya taught Rama before he fought Ravana.",
+      "offering": "A copper pot of clean water, poured slowly towards the rising Sun. Put a red flower in it if you have one.",
+      "mantra": {
+        "sa": "ॐ सूर्याय नमः",
+        "te": "ఓం సూర్యాయ నమః",
+        "roman": "Om Sūryāya namah",
+        "meaning": "Om. I bow to Surya, the Sun."
+      }
+    },
+    {
+      "id": "shiva",
+      "name": "Shiva",
+      "about": "Monday is Somavaram, the day of Shiva. Telugu families go to a Shiva temple in the evening, or pour water over a small lingam at home. In Karthika Masam many eat only after they see the stars. Shiva's puja is very simple. Water, a few bilva leaves and a little vibhuti, which is sacred ash, are enough.",
+      "offering": "A glass of water or milk, and three bilva leaves. White flowers are fine if you cannot find bilva.",
+      "mantra": {
+        "sa": "ॐ नमः शिवाय",
+        "te": "ఓం నమః శివాయ",
+        "roman": "Om namah Shivāya",
+        "meaning": "Om. I bow to Shiva."
+      }
+    },
+    {
+      "id": "hanuman",
+      "name": "Hanuman",
+      "about": "Tuesday is for Hanuman. Most Telugu people call him Anjaneya Swamy. They walk around his temple, read Hanuman Chalisa and ask for courage before an exam or a long trip. Some families pray to Subrahmanya Swamy on this day, and others to Ammavaru, the village goddess. In many towns Hanuman temples are full on Saturday too.",
+      "offering": "Betel leaves and a banana. A garland of vadas is given when a prayer has been answered or a vow is complete.",
+      "mantra": {
+        "sa": "ॐ श्री हनुमते नमः",
+        "te": "ఓం శ్రీ హనుమతే నమః",
+        "roman": "Om Shrī Hanumate namah",
+        "meaning": "Om. I bow to Sri Hanuman."
+      }
+    },
+    {
+      "id": "ganesha",
+      "name": "Ganesha",
+      "about": "Wednesday is kept for Ganesha in many homes. We call him Vinayaka or Vighneswara, the lord of obstacles. Every puja starts with him, on any day of the week. You do not need an idol. Make a small cone of turmeric paste, place it on a betel leaf and put a kumkum dot on it. This is Pasupu Ganapathi.",
+      "offering": "A few blades of garika, the soft grass that grows in every garden, and a small piece of jaggery.",
+      "mantra": {
+        "sa": "ॐ गं गणपतये नमः",
+        "te": "ఓం గం గణపతయే నమః",
+        "roman": "Om gam Ganapataye namah",
+        "meaning": "Om. I bow to Ganapathi. Gam is the sound that stands for him."
+      }
+    },
+    {
+      "id": "guru",
+      "name": "Dakshinamurthy, the guru",
+      "about": "Thursday is Guruvaram, the teacher's day. Dakshinamurthy is Shiva as a young teacher. He sits under a banyan tree and teaches old sages without a word. Many Telugu families go to a Dattatreya, Raghavendra Swamy or Sai Baba temple on this day. It is also a good day to phone an old teacher or to help a child with homework.",
+      "offering": "Yellow flowers and a handful of soaked chana (senagalu). You can also give a notebook to a child who needs one.",
+      "mantra": {
+        "sa": "ॐ श्री गुरुभ्यो नमः",
+        "te": "ఓం శ్రీ గురుభ్యో నమః",
+        "roman": "Om Shrī Gurubhyo namah",
+        "meaning": "Om. I bow to the gurus."
+      }
+    },
+    {
+      "id": "lakshmi",
+      "name": "Lakshmi",
+      "about": "Friday belongs to Lakshmi. The front step is washed early, turmeric and kumkum go on the gadapa (door threshold), and a fresh muggu (rice flour pattern) is drawn. At dusk a lamp is lit near the door and another near the tulasi. Many women read Lakshmi Ashtottaram, her 108 names. The Fridays of Shravana Masam are the biggest of the year.",
+      "offering": "Milk with sugar or a little sweet rice, and one red or pink flower. Use ghee in the lamp if you have it.",
+      "mantra": {
+        "sa": "ॐ श्री महालक्ष्म्यै नमः",
+        "te": "ఓం శ్రీ మహాలక్ష్మ్యై నమః",
+        "roman": "Om Shrī Mahālakshmyai namah",
+        "meaning": "Om. I bow to Sri Mahalakshmi."
+      }
+    },
+    {
+      "id": "venkateswara",
+      "name": "Venkateswara Swamy",
+      "about": "Saturday is the day of Venkateswara Swamy, lord of the seven hills at Tirumala. Many families do not cook meat on this day, and some elders eat only one meal. In Shravana Masam, homes that follow the custom light a small lamp made of rice flour and jaggery. People who pray to Shani Deva also keep Saturday.",
+      "offering": "Tulasi leaves, and pulihora, chakkera pongali or plain curd rice.",
+      "mantra": {
+        "sa": "ॐ नमो वेङ्कटेशाय",
+        "te": "ఓం నమో వేంకటేశాయ",
+        "roman": "Om namo Venkateshāya",
+        "meaning": "Om. I bow to Venkatesa, the lord of the Venkata hill."
+      }
+    }
+  ],
+  "slokas": [
+    {
+      "id": "karagre",
+      "source": "Morning prayer",
+      "sa": "कराग्रे वसते लक्ष्मीः करमध्ये सरस्वती ।\nकरमूले स्थिता गौरी प्रभाते करदर्शनम् ॥",
+      "te": "కరాగ్రే వసతే లక్ష్మీః కరమధ్యే సరస్వతీ |\nకరమూలే స్థితా గౌరీ ప్రభాతే కరదర్శనమ్ ||",
+      "roman": "Karāgre vasate Lakshmīh, kara-madhye Sarasvatī,\nkara-mūle sthitā Gaurī, prabhāte kara-darshanam.",
+      "meaning": "Lakshmi lives at the tips of the fingers. Saraswati is in the middle of the palm, and Gauri is at the base. In the morning, look at your hands.",
+      "reflection": "Look at your palms before you look at your phone."
+    },
+    {
+      "id": "gita-2-47",
+      "source": "Bhagavad Gita 2.47",
+      "sa": "कर्मण्येवाधिकारस्ते मा फलेषु कदाचन ।\nमा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि ॥",
+      "te": "కర్మణ్యేవాధికారస్తే మా ఫలేషు కదాచన |\nమా కర్మఫలహేతుర్భూర్మా తే సంగోఽస్త్వకర్మణి ||",
+      "roman": "Karmanyevādhikāras te, mā phaleshu kadāchana,\nmā karma-phala-hetur bhūr, mā te sango'stvakarmani.",
+      "meaning": "You have a right to do your work, but never to its fruits. Do not work only for the reward. And do not sit idle either.",
+      "reflection": "Do the next piece of work well. Check the result later."
+    },
+    {
+      "id": "shuklambaradharam",
+      "source": "Prayer to Ganesha before any puja",
+      "sa": "शुक्लाम्बरधरं विष्णुं शशिवर्णं चतुर्भुजम् ।\nप्रसन्नवदनं ध्यायेत् सर्वविघ्नोपशान्तये ॥",
+      "te": "శుక్లాంబరధరం విష్ణుం శశివర్ణం చతుర్భుజమ్ |\nప్రసన్నవదనం ధ్యాయేత్ సర్వవిఘ్నోపశాంతయే ||",
+      "roman": "Shuklāmbara-dharam Vishnum, shashi-varnam chatur-bhujam,\nprasanna-vadanam dhyāyet, sarva-vighnopashāntaye.",
+      "meaning": "He wears white and he is everywhere. He shines like the moon, has four arms and a happy face. I think of him, so that all obstacles may go away.",
+      "reflection": "Say it once before you start something, even a phone call you have been delaying."
+    },
+    {
+      "id": "ayam-nijah",
+      "source": "Hitopadesha, on family",
+      "sa": "अयं निजः परो वेति गणना लघुचेतसाम् ।\nउदारचरितानां तु वसुधैव कुटुम्बकम् ॥",
+      "te": "అయం నిజః పరో వేతి గణనా లఘుచేతసామ్ |\nఉదారచరితానాం తు వసుధైవ కుటుంబకమ్ ||",
+      "roman": "Ayam nijah paro veti, gananā laghu-chetasām,\nudāra-charitānām tu, vasudhaiva kutumbakam.",
+      "meaning": "This one is mine, that one is a stranger. Only a small mind counts people like this. For a large heart, the whole earth is one family.",
+      "reflection": "Next time you do a puja, take prasadam to a neighbour you have never spoken to."
+    },
+    {
+      "id": "sarvamangala",
+      "source": "Devi Mahatmyam, prayer to Narayani",
+      "sa": "सर्वमङ्गलमाङ्गल्ये शिवे सर्वार्थसाधिके ।\nशरण्ये त्र्यम्बके गौरि नारायणि नमोऽस्तु ते ॥",
+      "te": "సర్వమంగళమాంగళ్యే శివే సర్వార్థసాధికే |\nశరణ్యే త్ర్యంబకే గౌరి నారాయణి నమోఽస్తు తే ||",
+      "roman": "Sarva-mangala-māngalye, shive sarvārtha-sādhike,\nsharanye tryambake Gauri, Nārāyani namo'stu te.",
+      "meaning": "You are the good in every good thing. You help us reach what we need. Gauri with three eyes, you give shelter. Narayani, I bow to you.",
+      "reflection": "This is often sung with the last aarti. Tonight, let the youngest at home lead it."
+    },
+    {
+      "id": "gita-9-26",
+      "source": "Bhagavad Gita 9.26",
+      "sa": "पत्रं पुष्पं फलं तोयं यो मे भक्त्या प्रयच्छति ।\nतदहं भक्त्युपहृतमश्नामि प्रयतात्मनः ॥",
+      "te": "పత్రం పుష్పం ఫలం తోయం యో మే భక్త్యా ప్రయచ్ఛతి |\nతదహం భక్త్యుపహృతమశ్నామి ప్రయతాత్మనః ||",
+      "roman": "Patram pushpam phalam toyam, yo me bhaktyā prayachchhati,\ntad aham bhaktyupahritam, ashnāmi prayatātmanah.",
+      "meaning": "A leaf, a flower, a fruit or a little water. When a person with a clean heart gives it to me with love, I accept it.",
+      "reflection": "One tulasi leaf is a full puja on a busy day."
+    },
+    {
+      "id": "rama-rameti",
+      "source": "Vishnu Sahasranama, closing verses",
+      "sa": "श्रीराम राम रामेति रमे रामे मनोरमे ।\nसहस्रनाम तत्तुल्यं रामनाम वरानने ॥",
+      "te": "శ్రీరామ రామ రామేతి రమే రామే మనోరమే |\nసహస్రనామ తత్తుల్యం రామనామ వరాననే ||",
+      "roman": "Shrīrāma Rāma Rāmeti, rame Rāme manorame,\nsahasra-nāma tat tulyam, Rāma-nāma varānane.",
+      "meaning": "Shiva tells Parvati: I am happy saying Rama, Rama, Rama. This one name is equal to the thousand names of Vishnu.",
+      "reflection": "No time for a long stotram? Say Rama three times and go to work."
+    },
+    {
+      "id": "vidya-dadati",
+      "source": "Hitopadesha, on learning",
+      "sa": "विद्या ददाति विनयं विनयाद्याति पात्रताम् ।\nपात्रत्वाद्धनमाप्नोति धनाद्धर्मं ततः सुखम् ॥",
+      "te": "విద్యా దదాతి వినయం వినయాద్యాతి పాత్రతామ్ |\nపాత్రత్వాద్ధనమాప్నోతి ధనాద్ధర్మం తతః సుఖమ్ ||",
+      "roman": "Vidyā dadāti vinayam, vinayād yāti pātratām,\npātratvād dhanam āpnoti, dhanād dharmam tatah sukham.",
+      "meaning": "Learning makes a person humble. A humble person becomes worthy. The worthy one earns wealth, does good with it, and then finds happiness.",
+      "reflection": "Being humble comes before money in this list. Praise a child for good manners as much as for marks."
+    },
+    {
+      "id": "tryambakam",
+      "source": "Rigveda 7.59.12, Maha Mrityunjaya mantra",
+      "sa": "ॐ त्र्यम्बकं यजामहे सुगन्धिं पुष्टिवर्धनम् ।\nउर्वारुकमिव बन्धनान्मृत्योर्मुक्षीय मामृतात् ॥",
+      "te": "ఓం త్ర్యంబకం యజామహే సుగంధిం పుష్టివర్ధనమ్ |\nఉర్వారుకమివ బంధనాన్మృత్యోర్ముక్షీయ మామృతాత్ ||",
+      "roman": "Om tryambakam yajāmahe, sugandhim pushti-vardhanam,\nurvārukam iva bandhanān, mrityor mukshīya māmritāt.",
+      "meaning": "We worship the three-eyed one, the sweet-smelling one who makes all life grow. A ripe cucumber comes off its stem by itself. May he free us from death in the same way, and not from the life that has no end.",
+      "reflection": "Call or visit someone who is not well."
+    },
+    {
+      "id": "gita-6-5",
+      "source": "Bhagavad Gita 6.5",
+      "sa": "उद्धरेदात्मनात्मानं नात्मानमवसादयेत् ।\nआत्मैव ह्यात्मनो बन्धुरात्मैव रिपुरात्मनः ॥",
+      "te": "ఉద్ధరేదాత్మనాత్మానం నాత్మానమవసాదయేత్ |\nఆత్మైవ హ్యాత్మనో బంధురాత్మైవ రిపురాత్మనః ||",
+      "roman": "Uddhared ātmanātmānam, nātmānam avasādayet,\nātmaiva hyātmano bandhur, ātmaiva ripur ātmanah.",
+      "meaning": "Lift yourself up by your own effort. Do not let yourself fall. You are your own friend, and you can also be your own enemy.",
+      "reflection": "When you make a mistake, talk to yourself the way you talk to a good friend."
+    },
+    {
+      "id": "ya-kundendu",
+      "source": "Prayer to Saraswati",
+      "sa": "या कुन्देन्दुतुषारहारधवला या शुभ्रवस्त्रावृता\nया वीणावरदण्डमण्डितकरा या श्वेतपद्मासना ।\nया ब्रह्माच्युतशङ्करप्रभृतिभिर्देवैः सदा पूजिता\nसा मां पातु सरस्वती भगवती निःशेषजाड्यापहा ॥",
+      "te": "యా కుందేందుతుషారహారధవలా యా శుభ్రవస్త్రావృతా\nయా వీణావరదండమండితకరా యా శ్వేతపద్మాసనా |\nయా బ్రహ్మాచ్యుతశంకరప్రభృతిభిర్దేవైః సదా పూజితా\nసా మాం పాతు సరస్వతీ భగవతీ నిఃశేషజాడ్యాపహా ||",
+      "roman": "Yā kundendu-tushāra-hāra-dhavalā, yā shubhra-vastrāvritā,\nyā vīnā-vara-danda-mandita-karā, yā shveta-padmāsanā,\nyā Brahmāchyuta-Shankara-prabhritibhir devaih sadā pūjitā,\nsā mām pātu Sarasvatī bhagavatī, nihshesha-jādyāpahā.",
+      "meaning": "She is white like jasmine, the moon and fresh snow. She wears white, holds a veena and sits on a white lotus. Brahma, Vishnu, Shiva and all the gods bow to her. May Saraswati look after me and clear the dullness from my mind.",
+      "reflection": "Read two pages of a book, on paper if you can."
+    },
+    {
+      "id": "shubham-karoti",
+      "source": "Evening lamp prayer",
+      "sa": "शुभं करोति कल्याणमारोग्यं धनसम्पदा ।\nशत्रुबुद्धिविनाशाय दीपज्योतिर्नमोऽस्तु ते ॥",
+      "te": "శుభం కరోతి కల్యాణమారోగ్యం ధనసంపదా |\nశత్రుబుద్ధివినాశాయ దీపజ్యోతిర్నమోఽస్తు తే ||",
+      "roman": "Shubham karoti kalyānam, ārogyam dhana-sampadā,\nshatru-buddhi-vināshāya, dīpa-jyotir namo'stu te.",
+      "meaning": "The light of the lamp brings good things, health and wealth. It takes away thoughts of hate. I bow to this light.",
+      "reflection": "Light one lamp at dusk and switch off the TV for five minutes."
+    },
+    {
+      "id": "akashat-patitam",
+      "source": "Prayer to Keshava",
+      "sa": "आकाशात् पतितं तोयं यथा गच्छति सागरम् ।\nसर्वदेवनमस्कारः केशवं प्रति गच्छति ॥",
+      "te": "ఆకాశాత్ పతితం తోయం యథా గచ్ఛతి సాగరమ్ |\nసర్వదేవనమస్కారః కేశవం ప్రతి గచ్ఛతి ||",
+      "roman": "Ākāshāt patitam toyam, yathā gachchhati sāgaram,\nsarva-deva-namaskārah, Keshavam prati gachchhati.",
+      "meaning": "Rain falls from the sky and reaches the sea in the end. In the same way, a bow to any god reaches Keshava, who is Vishnu.",
+      "reflection": "Your friend may pray in another way. The bow goes to the same place."
+    },
+    {
+      "id": "gita-17-15",
+      "source": "Bhagavad Gita 17.15",
+      "sa": "अनुद्वेगकरं वाक्यं सत्यं प्रियहितं च यत् ।\nस्वाध्यायाभ्यसनं चैव वाङ्मयं तप उच्यते ॥",
+      "te": "అనుద్వేగకరం వాక్యం సత్యం ప్రియహితం చ యత్ |\nస్వాధ్యాయాభ్యసనం చైవ వాఙ్మయం తప ఉచ్యతే ||",
+      "roman": "Anudvega-karam vākyam, satyam priya-hitam cha yat,\nsvādhyāyābhyasanam chaiva, vān-mayam tapa uchyate.",
+      "meaning": "Speak words that hurt no one, words that are true, kind and useful. Read the sacred texts often. This is the discipline of speech.",
+      "reflection": "Before you send an angry message, read it once and ask: is it true, is it kind, will it help?"
+    },
+    {
+      "id": "manojavam",
+      "source": "Rama Raksha Stotram, prayer to Hanuman",
+      "sa": "मनोजवं मारुततुल्यवेगं\nजितेन्द्रियं बुद्धिमतां वरिष्ठम् ।\nवातात्मजं वानरयूथमुख्यं\nश्रीरामदूतं शरणं प्रपद्ये ॥",
+      "te": "మనోజవం మారుతతుల్యవేగం\nజితేంద్రియం బుద్ధిమతాం వరిష్ఠమ్ |\nవాతాత్మజం వానరయూథముఖ్యం\nశ్రీరామదూతం శరణం ప్రపద్యే ||",
+      "roman": "Manojavam māruta-tulya-vegam,\njitendriyam buddhimatām varishtham,\nvātātmajam vānara-yūtha-mukhyam,\nshrī-Rāma-dūtam sharanam prapadye.",
+      "meaning": "He is as fast as the mind and as fast as the wind. He rules his senses and is first among the wise. I go for shelter to Hanuman, son of the wind god, chief of the vanaras and messenger of Rama.",
+      "reflection": "Hanuman was the strongest one there, and he was happy to carry a message. Do one small job at home without telling anyone."
+    },
+    {
+      "id": "saha-navavatu",
+      "source": "Shanti mantra, Taittiriya Upanishad",
+      "sa": "ॐ सह नाववतु । सह नौ भुनक्तु । सह वीर्यं करवावहै ।\nतेजस्वि नावधीतमस्तु मा विद्विषावहै ।\nॐ शान्तिः शान्तिः शान्तिः ॥",
+      "te": "ఓం సహ నావవతు | సహ నౌ భునక్తు | సహ వీర్యం కరవావహై |\nతేజస్వి నావధీతమస్తు మా విద్విషావహై |\nఓం శాంతిః శాంతిః శాంతిః ||",
+      "roman": "Om. Saha nāvavatu, saha nau bhunaktu, saha vīryam karavāvahai,\ntejasvi nāvadhītam astu, mā vidvishāvahai.\nOm shāntih shāntih shāntih.",
+      "meaning": "May God protect both of us, teacher and student. May he feed both of us. May we work together with strength. May our study shine. May we never hate each other. Om, peace, peace, peace.",
+      "reflection": "Say it before a class, a meeting or a hard talk with a teenager."
+    },
+    {
+      "id": "namastestu-mahamaye",
+      "source": "Mahalakshmi Ashtakam, first verse",
+      "sa": "नमस्तेऽस्तु महामाये श्रीपीठे सुरपूजिते ।\nशङ्खचक्रगदाहस्ते महालक्ष्मि नमोऽस्तु ते ॥",
+      "te": "నమస్తేఽస్తు మహామాయే శ్రీపీఠే సురపూజితే |\nశంఖచక్రగదాహస్తే మహాలక్ష్మి నమోఽస్తు తే ||",
+      "roman": "Namaste'stu mahāmāye, shrī-pīthe sura-pūjite,\nshankha-chakra-gadā-haste, Mahālakshmi namo'stu te.",
+      "meaning": "Mahamaya, you sit on the Sri Peetham, your holy seat, and the gods worship you. You hold a conch, a chakram and a gada (mace). Mahalakshmi, I bow to you.",
+      "reflection": "Elders say Lakshmi likes a clean house where people do not shout. Clear one shelf."
+    },
+    {
+      "id": "gita-2-14",
+      "source": "Bhagavad Gita 2.14",
+      "sa": "मात्रास्पर्शास्तु कौन्तेय शीतोष्णसुखदुःखदाः ।\nआगमापायिनोऽनित्यास्तांस्तितिक्षस्व भारत ॥",
+      "te": "మాత్రాస్పర్శాస్తు కౌంతేయ శీతోష్ణసుఖదుఃఖదాః |\nఆగమాపాయినోఽనిత్యాస్తాంస్తితిక్షస్వ భారత ||",
+      "roman": "Mātrā-sparshās tu Kaunteya, shītoshna-sukha-duhkhadāh,\nāgamāpāyino'nityās, tāms titikshasva Bhārata.",
+      "meaning": "Heat and cold, pleasure and pain come when the senses touch the world. They come and they go. They do not stay. Bear them, Arjuna.",
+      "reflection": "Think of something that worried you last year. Where is it now?"
+    },
+    {
+      "id": "gurur-brahma",
+      "source": "Guru Stotram",
+      "sa": "गुरुर्ब्रह्मा गुरुर्विष्णुः गुरुर्देवो महेश्वरः ।\nगुरुः साक्षात् परब्रह्म तस्मै श्रीगुरवे नमः ॥",
+      "te": "గురుర్బ్రహ్మా గురుర్విష్ణుః గురుర్దేవో మహేశ్వరః |\nగురుః సాక్షాత్ పరబ్రహ్మ తస్మై శ్రీగురవే నమః ||",
+      "roman": "Gurur Brahmā gurur Vishnuh, gurur devo Maheshvarah,\nguruh sākshāt para-brahma, tasmai shrī-gurave namah.",
+      "meaning": "The guru is Brahma. The guru is Vishnu. The guru is Shiva. The guru is the highest truth, standing in front of us. I bow to that guru.",
+      "reflection": "Think of a teacher who changed something for you. If you still have the number, call."
+    },
+    {
+      "id": "udyamena",
+      "source": "Hitopadesha, on effort",
+      "sa": "उद्यमेन हि सिध्यन्ति कार्याणि न मनोरथैः ।\nन हि सुप्तस्य सिंहस्य प्रविशन्ति मुखे मृगाः ॥",
+      "te": "ఉద్యమేన హి సిధ్యంతి కార్యాణి న మనోరథైః |\nన హి సుప్తస్య సింహస్య ప్రవిశంతి ముఖే మృగాః ||",
+      "roman": "Udyamena hi sidhyanti, kāryāni na manorathaih,\nna hi suptasya simhasya, pravishanti mukhe mrigāh.",
+      "meaning": "Work gets done by effort. Wishing does not do it. No deer walks into the mouth of a sleeping lion.",
+      "reflection": "Write down one wish. Under it, write what you will do about it before tonight."
+    },
+    {
+      "id": "shantakaram",
+      "source": "Vishnu Sahasranama, opening prayer",
+      "sa": "शान्ताकारं भुजगशयनं पद्मनाभं सुरेशं\nविश्वाकारं गगनसदृशं मेघवर्णं शुभाङ्गम् ।\nलक्ष्मीकान्तं कमलनयनं योगिहृद्ध्यानगम्यं\nवन्दे विष्णुं भवभयहरं सर्वलोकैकनाथम् ॥",
+      "te": "శాంతాకారం భుజగశయనం పద్మనాభం సురేశం\nవిశ్వాకారం గగనసదృశం మేఘవర్ణం శుభాంగమ్ |\nలక్ష్మీకాంతం కమలనయనం యోగిహృద్ధ్యానగమ్యం\nవందే విష్ణుం భవభయహరం సర్వలోకైకనాథమ్ ||",
+      "roman": "Shāntākāram bhujaga-shayanam padma-nābham suresham,\nvishvākāram gagana-sadrisham megha-varnam shubhāngam,\nLakshmī-kāntam kamala-nayanam yogi-hrid-dhyāna-gamyam,\nvande Vishnum bhava-bhaya-haram sarva-lokaika-nātham.",
+      "meaning": "I bow to Vishnu, the lord of all worlds. He is calm. He rests on a serpent, and a lotus grows from his navel. The whole world is his form. He is wide like the sky and dark like a rain cloud. Lakshmi loves him, yogis find him in meditation, and he removes the fear of this life.",
+      "reflection": "He is calm even on a snake. Wait one full minute before you answer someone who made you angry."
+    },
+    {
+      "id": "gita-4-24",
+      "source": "Bhagavad Gita 4.24",
+      "sa": "ब्रह्मार्पणं ब्रह्म हविर्ब्रह्माग्नौ ब्रह्मणा हुतम् ।\nब्रह्मैव तेन गन्तव्यं ब्रह्मकर्मसमाधिना ॥",
+      "te": "బ్రహ్మార్పణం బ్రహ్మ హవిర్బ్రహ్మాగ్నౌ బ్రహ్మణా హుతమ్ |\nబ్రహ్మైవ తేన గంతవ్యం బ్రహ్మకర్మసమాధినా ||",
+      "roman": "Brahmārpanam brahma havir, brahmāgnau brahmanā hutam,\nbrahmaiva tena gantavyam, brahma-karma-samādhinā.",
+      "meaning": "Brahman is the one God who is in everything. The giving is Brahman, and what we give is Brahman. The fire is Brahman, and so is the one who offers. A person who sees Brahman in every act reaches Brahman.",
+      "reflection": "Many families say this before food. Say it once and eat the first few bites without a screen."
+    },
+    {
+      "id": "ya-devi-shakti",
+      "source": "Devi Mahatmyam, chapter 5",
+      "sa": "या देवी सर्वभूतेषु शक्तिरूपेण संस्थिता ।\nनमस्तस्यै नमस्तस्यै नमस्तस्यै नमो नमः ॥",
+      "te": "యా దేవీ సర్వభూతేషు శక్తిరూపేణ సంస్థితా |\nనమస్తస్యై నమస్తస్యై నమస్తస్యై నమో నమః ||",
+      "roman": "Yā devī sarva-bhūteshu, shakti-rūpena samsthitā,\nnamas tasyai namas tasyai, namas tasyai namo namah.",
+      "meaning": "The Goddess lives in every being as strength. I bow to her, I bow to her, again and again I bow to her.",
+      "reflection": "She is in the woman who cleans your building too. Learn her name if you do not know it."
+    },
+    {
+      "id": "satyam-bruyat",
+      "source": "Manusmriti 4.138",
+      "sa": "सत्यं ब्रूयात् प्रियं ब्रूयान्न ब्रूयात् सत्यमप्रियम् ।\nप्रियं च नानृतं ब्रूयादेष धर्मः सनातनः ॥",
+      "te": "సత్యం బ్రూయాత్ ప్రియం బ్రూయాన్న బ్రూయాత్ సత్యమప్రియమ్ |\nప్రియం చ నానృతం బ్రూయాదేష ధర్మః సనాతనః ||",
+      "roman": "Satyam brūyāt priyam brūyān, na brūyāt satyam apriyam,\npriyam cha nānritam brūyād, esha dharmah sanātanah.",
+      "meaning": "Speak the truth, and speak it kindly. Do not say a truth that hurts. Do not say a sweet thing that is false. This is the dharma that never changes.",
+      "reflection": "When the truth may hurt, wait for a quiet time and tell the person alone."
+    },
+    {
+      "id": "vagarthaviva",
+      "source": "Raghuvamsham of Kalidasa, first verse",
+      "sa": "वागर्थाविव सम्पृक्तौ वागर्थप्रतिपत्तये ।\nजगतः पितरौ वन्दे पार्वतीपरमेश्वरौ ॥",
+      "te": "వాగర్థావివ సంపృక్తౌ వాగర్థప్రతిపత్తయే |\nజగతః పితరౌ వందే పార్వతీపరమేశ్వరౌ ||",
+      "roman": "Vāgarthāviva sampriktau, vāgartha-pratipattaye,\njagatah pitarau vande, Pārvatī-Parameshvarau.",
+      "meaning": "Parvati and Shiva, the parents of the world, are joined like a word and its meaning. I bow to them, so that I may understand words and what they mean.",
+      "reflection": "A couple is like a word and its meaning. Tell your husband or wife one thing you are thankful for."
+    },
+    {
+      "id": "gita-9-22",
+      "source": "Bhagavad Gita 9.22",
+      "sa": "अनन्याश्चिन्तयन्तो मां ये जनाः पर्युपासते ।\nतेषां नित्याभियुक्तानां योगक्षेमं वहाम्यहम् ॥",
+      "te": "అనన్యాశ్చింతయంతో మాం యే జనాః పర్యుపాసతే |\nతేషాం నిత్యాభియుక్తానాం యోగక్షేమం వహామ్యహమ్ ||",
+      "roman": "Ananyāsh chintayanto mām, ye janāh paryupāsate,\nteshām nityābhiyuktānām, yoga-kshemam vahāmyaham.",
+      "meaning": "Some people think of me and nothing else, and worship me at all times. I bring them what they need and I guard what they have.",
+      "reflection": "Our word yogakshemam (well-being) comes from here. Ask an elder about their yogakshemam, and listen to the full answer."
+    },
+    {
+      "id": "vakratunda",
+      "source": "Vakratunda prayer to Ganesha",
+      "sa": "वक्रतुण्ड महाकाय सूर्यकोटिसमप्रभ ।\nनिर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा ॥",
+      "te": "వక్రతుండ మహాకాయ సూర్యకోటిసమప్రభ |\nనిర్విఘ్నం కురు మే దేవ సర్వకార్యేషు సర్వదా ||",
+      "roman": "Vakratunda mahākāya, sūrya-koti-samaprabha,\nnirvighnam kuru me deva, sarva-kāryeshu sarvadā.",
+      "meaning": "Lord with the curved trunk and the big body, you are as bright as a crore of suns. Please keep obstacles away from all my work, always.",
+      "reflection": "Choose one job you have delayed for weeks. Do the first ten minutes of it."
+    },
+    {
+      "id": "asato-ma",
+      "source": "Brihadaranyaka Upanishad 1.3.28",
+      "sa": "असतो मा सद्गमय ।\nतमसो मा ज्योतिर्गमय ।\nमृत्योर्मामृतं गमय ॥",
+      "te": "అసతో మా సద్గమయ |\nతమసో మా జ్యోతిర్గమయ |\nమృత్యోర్మామృతం గమయ ||",
+      "roman": "Asato mā sad gamaya,\ntamaso mā jyotir gamaya,\nmrityor māmritam gamaya.",
+      "meaning": "Lead me from what is false to what is true. Lead me from darkness to light. Lead me from death to what does not die.",
+      "reflection": "Say the second line in the evening, when you light the lamp."
+    },
+    {
+      "id": "vasudeva-sutam",
+      "source": "Krishnashtakam, first verse",
+      "sa": "वसुदेवसुतं देवं कंसचाणूरमर्दनम् ।\nदेवकीपरमानन्दं कृष्णं वन्दे जगद्गुरुम् ॥",
+      "te": "వసుదేవసుతం దేవం కంసచాణూరమర్దనమ్ |\nదేవకీపరమానందం కృష్ణం వందే జగద్గురుమ్ ||",
+      "roman": "Vasudeva-sutam devam, Kamsa-Chānūra-mardanam,\nDevakī-paramānandam, Krishnam vande jagad-gurum.",
+      "meaning": "Krishna is the son of Vasudeva. He defeated Kamsa and Chanura, and he was the great joy of Devaki. I bow to him, the teacher of the world.",
+      "reflection": "The teacher of the world is also called his mother's joy. Spend ten minutes with your mother, or phone her."
+    },
+    {
+      "id": "gita-3-21",
+      "source": "Bhagavad Gita 3.21",
+      "sa": "यद्यदाचरति श्रेष्ठस्तत्तदेवेतरो जनः ।\nस यत्प्रमाणं कुरुते लोकस्तदनुवर्तते ॥",
+      "te": "యద్యదాచరతి శ్రేష్ఠస్తత్తదేవేతరో జనః |\nస యత్ప్రమాణం కురుతే లోకస్తదనువర్తతే ||",
+      "roman": "Yad yad ācharati shreshthas, tat tad evetaro janah,\nsa yat pramānam kurute, lokas tad anuvartate.",
+      "meaning": "What a respected person does, others also do. People follow the example that he or she sets.",
+      "reflection": "Children forget what we say and copy what we do. Notice one habit of yours that a child has picked up."
+    },
+    {
+      "id": "annapurne",
+      "source": "Annapurna Stotram",
+      "sa": "अन्नपूर्णे सदापूर्णे शङ्करप्राणवल्लभे ।\nज्ञानवैराग्यसिद्ध्यर्थं भिक्षां देहि च पार्वति ॥",
+      "te": "అన్నపూర్ణే సదాపూర్ణే శంకరప్రాణవల్లభే |\nజ్ఞానవైరాగ్యసిద్ధ్యర్థం భిక్షాం దేహి చ పార్వతి ||",
+      "roman": "Annapūrne sadāpūrne, Shankara-prāna-vallabhe,\njnāna-vairāgya-siddhyartham, bhikshām dehi cha Pārvati.",
+      "meaning": "Annapurna, you are always full. You are as dear to Shiva as his own life. Parvati, give me food as bhiksha (alms), so that I may gain wisdom and want less.",
+      "reflection": "Take only as much rice as you can finish."
+    },
+    {
+      "id": "tvameva-mata",
+      "source": "Pandava Gita",
+      "sa": "त्वमेव माता च पिता त्वमेव\nत्वमेव बन्धुश्च सखा त्वमेव ।\nत्वमेव विद्या द्रविणं त्वमेव\nत्वमेव सर्वं मम देवदेव ॥",
+      "te": "త్వమేవ మాతా చ పితా త్వమేవ\nత్వమేవ బంధుశ్చ సఖా త్వమేవ |\nత్వమేవ విద్యా ద్రవిణం త్వమేవ\nత్వమేవ సర్వం మమ దేవదేవ ||",
+      "roman": "Tvam eva mātā cha pitā tvam eva,\ntvam eva bandhush cha sakhā tvam eva,\ntvam eva vidyā dravinam tvam eva,\ntvam eva sarvam mama deva-deva.",
+      "meaning": "You are my mother and you are my father. You are my family and my friend. You are my learning and my wealth. God of gods, you are everything to me.",
+      "reflection": "Mother, father, family, friend. Thank one person from this list."
+    },
+    {
+      "id": "japakusuma",
+      "source": "Navagraha Stotram, verse to Surya",
+      "sa": "जपाकुसुमसङ्काशं काश्यपेयं महाद्युतिम् ।\nतमोऽरिं सर्वपापघ्नं प्रणतोऽस्मि दिवाकरम् ॥",
+      "te": "జపాకుసుమసంకాశం కాశ్యపేయం మహాద్యుతిమ్ |\nతమోఽరిం సర్వపాపఘ్నం ప్రణతోఽస్మి దివాకరమ్ ||",
+      "roman": "Japā-kusuma-sankāsham, Kāshyapeyam mahā-dyutim,\ntamo'rim sarva-pāpa-ghnam, pranato'smi divākaram.",
+      "meaning": "He is red like a hibiscus flower. He is the son of Kashyapa and his light is great. He is the enemy of darkness and he removes all sins. I bow to the Sun.",
+      "reflection": "Stand in the morning sun for five minutes before the day's work."
+    },
+    {
+      "id": "gita-4-7",
+      "source": "Bhagavad Gita 4.7",
+      "sa": "यदा यदा हि धर्मस्य ग्लानिर्भवति भारत ।\nअभ्युत्थानमधर्मस्य तदात्मानं सृजाम्यहम् ॥",
+      "te": "యదా యదా హి ధర్మస్య గ్లానిర్భవతి భారత |\nఅభ్యుత్థానమధర్మస్య తదాత్మానం సృజామ్యహమ్ ||",
+      "roman": "Yadā yadā hi dharmasya, glānir bhavati Bhārata,\nabhyutthānam adharmasya, tadātmānam srijāmyaham.",
+      "meaning": "Whenever dharma grows weak and wrong grows strong, Arjuna, I come into the world myself.",
+      "reflection": "Krishna does not wait for someone else to come. Speak up when you see something unfair."
+    },
+    {
+      "id": "kausalya-supraja",
+      "source": "Venkateswara Suprabhatam, first verse",
+      "sa": "कौसल्या सुप्रजा राम पूर्वा सन्ध्या प्रवर्तते ।\nउत्तिष्ठ नरशार्दूल कर्तव्यं दैवमाह्निकम् ॥",
+      "te": "కౌసల్యా సుప్రజా రామ పూర్వా సంధ్యా ప్రవర్తతే |\nఉత్తిష్ఠ నరశార్దూల కర్తవ్యం దైవమాహ్నికమ్ ||",
+      "roman": "Kausalyā suprajā Rāma, pūrvā sandhyā pravartate,\nuttishtha nara-shārdūla, kartavyam daivam āhnikam.",
+      "meaning": "Rama, good son of Kausalya, the first light is here. Get up, best of men. The day's prayers are waiting for you.",
+      "reflection": "In the Ramayana, sage Vishwamitra wakes young Rama with these words. Wake the children at home as gently."
+    },
+    {
+      "id": "purnamadah",
+      "source": "Shanti mantra, Isha Upanishad",
+      "sa": "ॐ पूर्णमदः पूर्णमिदं पूर्णात् पूर्णमुदच्यते ।\nपूर्णस्य पूर्णमादाय पूर्णमेवावशिष्यते ॥",
+      "te": "ఓం పూర్ణమదః పూర్ణమిదం పూర్ణాత్ పూర్ణముదచ్యతే |\nపూర్ణస్య పూర్ణమాదాయ పూర్ణమేవావశిష్యతే ||",
+      "roman": "Om pūrnam adah pūrnam idam, pūrnāt pūrnam udachyate,\npūrnasya pūrnam ādāya, pūrnam evāvashishyate.",
+      "meaning": "That (God) is full. This (the world) is full. The full comes out of the full. Take the full away from the full, and the full still remains.",
+      "reflection": "One lamp lights another and loses nothing. Teach somebody a thing you know."
+    },
+    {
+      "id": "arunam-karuna",
+      "source": "Lalita Sahasranama, opening prayer",
+      "sa": "अरुणां करुणातरङ्गिताक्षीं\nधृतपाशाङ्कुशपुष्पबाणचापाम् ।\nअणिमादिभिरावृतां मयूखै-\nरहमित्येव विभावये भवानीम् ॥",
+      "te": "అరుణాం కరుణాతరంగితాక్షీం\nధృతపాశాంకుశపుష్పబాణచాపామ్ |\nఅణిమాదిభిరావృతాం మయూఖై-\nరహమిత్యేవ విభావయే భవానీమ్ ||",
+      "roman": "Arunām karunā-tarangitākshīm,\ndhrita-pāshānkusha-pushpa-bāna-chāpām,\nanimādibhir āvritām mayūkhair,\naham ityeva vibhāvaye Bhavānīm.",
+      "meaning": "I think of Bhavani. She is red like the dawn, and her eyes move with waves of kindness. She holds a pasham (rope), an ankusham (elephant hook), and a bow with arrows of flowers. Rays of light stand around her. I feel that she and I are one.",
+      "reflection": "Her arrows are flowers. You can be firm with someone and still not hurt them."
+    },
+    {
+      "id": "apadam-apahartaram",
+      "source": "Prayer to Rama in a hard time",
+      "sa": "आपदामपहर्तारं दातारं सर्वसम्पदाम् ।\nलोकाभिरामं श्रीरामं भूयो भूयो नमाम्यहम् ॥",
+      "te": "ఆపదామపహర్తారం దాతారం సర్వసంపదామ్ |\nలోకాభిరామం శ్రీరామం భూయో భూయో నమామ్యహమ్ ||",
+      "roman": "Āpadām apahartāram, dātāram sarva-sampadām,\nlokābhirāmam Shrīrāmam, bhūyo bhūyo namāmyaham.",
+      "meaning": "He takes away dangers and gives every good thing. The whole world loves to see him. I bow to Sri Rama again and again.",
+      "reflection": "Many elders say this when bad news comes. Learn it on a good day, so that you have it ready."
+    },
+    {
+      "id": "saraswati-namastubhyam",
+      "source": "Prayer before study",
+      "sa": "सरस्वति नमस्तुभ्यं वरदे कामरूपिणि ।\nविद्यारम्भं करिष्यामि सिद्धिर्भवतु मे सदा ॥",
+      "te": "సరస్వతి నమస్తుభ్యం వరదే కామరూపిణి |\nవిద్యారంభం కరిష్యామి సిద్ధిర్భవతు మే సదా ||",
+      "roman": "Sarasvati namas tubhyam, varade kāma-rūpini,\nvidyārambham karishyāmi, siddhir bhavatu me sadā.",
+      "meaning": "Saraswati, I bow to you. You give what we ask for and take any form you like. I am going to start my study. May I always do well in it.",
+      "reflection": "Teach it to a child. It takes ten seconds before the book is opened."
+    },
+    {
+      "id": "sarve-bhavantu",
+      "source": "Shanti prayer for everyone",
+      "sa": "सर्वे भवन्तु सुखिनः सर्वे सन्तु निरामयाः ।\nसर्वे भद्राणि पश्यन्तु मा कश्चिद्दुःखभाग्भवेत् ॥",
+      "te": "సర్వే భవంతు సుఖినః సర్వే సంతు నిరామయాః |\nసర్వే భద్రాణి పశ్యంతు మా కశ్చిద్దుఃఖభాగ్భవేత్ ||",
+      "roman": "Sarve bhavantu sukhinah, sarve santu nirāmayāh,\nsarve bhadrāni pashyantu, mā kashchid duhkha-bhāg bhavet.",
+      "meaning": "May everyone be happy. May everyone be free from illness. May everyone see good things. May no one have a share of sorrow.",
+      "reflection": "Say it once for your family. Then say it once for a person you find hard to like."
+    }
+  ],
+  "japa": [
+    {
+      "id": "namah-shivaya",
+      "name": "Om Namah Shivaya",
+      "sa": "ॐ नमः शिवाय",
+      "te": "ఓం నమః శివాయ",
+      "roman": "Om namah Shivāya",
+      "about": "The mantra of Shiva. After Om it has five letters: na, mah, shi, va, ya. People of all ages say it, at any time of the day."
+    },
+    {
+      "id": "namo-narayanaya",
+      "name": "Om Namo Narayanaya",
+      "sa": "ॐ नमो नारायणाय",
+      "te": "ఓం నమో నారాయణాయ",
+      "roman": "Om namo Nārāyanāya",
+      "about": "The eight-letter mantra of Narayana, who is Vishnu. In many Sri Vaishnava families an acharya (guru) teaches it first."
+    },
+    {
+      "id": "namo-vasudevaya",
+      "name": "Om Namo Bhagavate Vasudevaya",
+      "sa": "ॐ नमो भगवते वासुदेवाय",
+      "te": "ఓం నమో భగవతే వాసుదేవాయ",
+      "roman": "Om namo bhagavate Vāsudevāya",
+      "about": "The twelve-letter mantra of Krishna, the son of Vasudeva. The Bhagavatam opens with these words."
+    },
+    {
+      "id": "rama-taraka",
+      "name": "Sri Rama Jaya Rama",
+      "sa": "श्री राम जय राम जय जय राम",
+      "te": "శ్రీ రామ జయ రామ జయ జయ రామ",
+      "roman": "Shrī Rāma jaya Rāma jaya jaya Rāma",
+      "about": "Thirteen letters with the name of Rama three times. Jaya means victory. Small children learn it quickly."
+    },
+    {
+      "id": "ganapati",
+      "name": "Om Gam Ganapataye Namah",
+      "sa": "ॐ गं गणपतये नमः",
+      "te": "ఓం గం గణపతయే నమః",
+      "roman": "Om gam Ganapataye namah",
+      "about": "The mantra of Ganesha from the Ganapathi Atharvashirsha. People say it before new work, an exam or a trip."
+    },
+    {
+      "id": "hare-rama",
+      "name": "Hare Rama Hare Krishna",
+      "sa": "हरे राम हरे राम राम राम हरे हरे ।\nहरे कृष्ण हरे कृष्ण कृष्ण कृष्ण हरे हरे ॥",
+      "te": "హరే రామ హరే రామ రామ రామ హరే హరే |\nహరే కృష్ణ హరే కృష్ణ కృష్ణ కృష్ణ హరే హరే ||",
+      "roman": "Hare Rāma Hare Rāma Rāma Rāma Hare Hare,\nHare Krishna Hare Krishna Krishna Krishna Hare Hare.",
+      "about": "Sixteen names from the Kali Santarana Upanishad. Many people sing it in a group. Some start with the Hare Krishna line."
+    },
+    {
+      "id": "mahalakshmi",
+      "name": "Om Sri Mahalakshmyai Namah",
+      "sa": "ॐ श्री महालक्ष्म्यै नमः",
+      "te": "ఓం శ్రీ మహాలక్ష్మ్యై నమః",
+      "roman": "Om Shrī Mahālakshmyai namah",
+      "about": "A bow to Mahalakshmi. It is often said on Friday evening, after the lamp is lit."
+    },
+    {
+      "id": "venkatesaya",
+      "name": "Om Namo Venkatesaya",
+      "sa": "ॐ नमो वेङ्कटेशाय",
+      "te": "ఓం నమో వేంకటేశాయ",
+      "roman": "Om namo Venkateshāya",
+      "about": "The mantra you hear all over Tirumala. Many people say it on Saturdays, and while they climb the steps on foot."
+    },
+    {
+      "id": "mrityunjaya",
+      "name": "Maha Mrityunjaya mantra",
+      "sa": "ॐ त्र्यम्बकं यजामहे सुगन्धिं पुष्टिवर्धनम् ।\nउर्वारुकमिव बन्धनान्मृत्योर्मुक्षीय मामृतात् ॥",
+      "te": "ఓం త్ర్యంబకం యజామహే సుగంధిం పుష్టివర్ధనమ్ |\nఉర్వారుకమివ బంధనాన్మృత్యోర్ముక్షీయ మామృతాత్ ||",
+      "roman": "Om tryambakam yajāmahe, sugandhim pushti-vardhanam,\nurvārukam iva bandhanān, mrityor mukshīya māmritāt.",
+      "about": "A prayer to Shiva from the Rigveda. Families say it on birthdays and when someone is ill. It is not a treatment, so please follow the doctor too."
+    },
+    {
+      "id": "gayatri",
+      "name": "Gayatri mantra",
+      "sa": "ॐ भूर्भुवः स्वः ।\nतत्सवितुर्वरेण्यं भर्गो देवस्य धीमहि ।\nधियो यो नः प्रचोदयात् ॥",
+      "te": "ఓం భూర్భువః స్వః |\nతత్సవితుర్వరేణ్యం భర్గో దేవస్య ధీమహి |\nధియో యో నః ప్రచోదయాత్ ||",
+      "roman": "Om bhūr bhuvah svah,\ntat savitur varenyam, bhargo devasya dhīmahi,\ndhiyo yo nah prachodayāt.",
+      "about": "A Rigveda prayer to the light of the Sun. By custom a guru or father teaches it at the upanayanam. Ask your elders what your family does. Many Telugu pandits say suvah in place of svah."
+    }
+  ]
+}

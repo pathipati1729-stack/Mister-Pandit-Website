@@ -1,0 +1,98 @@
+{
+  "crumb": "Wedding dates {year}",
+  "nav": "Wedding dates {year}",
+  "title": "Telugu marriage muhurtham dates {year}",
+  "description": "Telugu wedding days in {year} with weekday, tithi, nakshatram and hours for Hyderabad. {n} first-choice days, and how to check them for your own town.",
+  "h1": "Marriage muhurtham dates in {year}",
+  "lede": "On these days the star, the tithi, the weekday and the Telugu month are all good for a wedding. The hours are for {place}.",
+  "count": "{n} first-choice days",
+  "find": "Find days for our birth stars",
+  "print": "Print the dates",
+  "strip": "Wedding days in each month of {year}",
+  "days": "{n} days",
+  "day": "1 day",
+  "noDays": "None",
+  "night": "{day} night",
+  "nightNote": "The hours after midnight belong to the day before, as in printed Panchangams.",
+  "seeDay": "See the full day",
+  "more": {
+    "title": "Dates not in this list",
+    "text": [
+      "This is the short list. We kept only the days that pass every rule, so there are not many.",
+      "Printed Panchangams have more days. They also use weekends and a second group of stars, tithis and months. Many families marry on those days too.",
+      "The muhurtham finder shows both groups. Give it your town and your birth stars, and it checks the days for the two of you."
+    ],
+    "link": "Open the muhurtham finder"
+  },
+  "months": {
+    "title": "Which Telugu months have weddings",
+    "month": "Telugu month",
+    "dates": "Dates in {year}",
+    "use": "Weddings",
+    "first": "First choice",
+    "second": "Second choice",
+    "none": "Not used",
+    "note": "Weddings also stop while the Sun is in Dhanu or Meena. They stop in Moudhyam too, when Guru or Shukra is too close to the Sun to be seen. We left out those days.",
+    "until": "until {day}",
+    "from": "from {day}"
+  },
+  "next": {
+    "title": "What the pandit checks next",
+    "steps": [
+      {
+        "title": "The lagna",
+        "text": "The lagna is the rising rashi. It lasts about two hours. Within it the pandit fixes the minute for jeelakarra bellam."
+      },
+      {
+        "title": "Both birth stars",
+        "text": "A day can be good for everyone and still not suit the bride or the groom. The pandit compares the star of the day with yours."
+      },
+      {
+        "title": "The hall and the family",
+        "text": "Ask for two or three dates. Then check them with the hall, the photographer and both families before you print the card."
+      }
+    ]
+  },
+  "questions": "Questions families ask",
+  "faq": [
+    {
+      "q": "How many Telugu wedding days are there in {year}?",
+      "a": "By the strict rules we count {n} first-choice days for {place}: {list}. Printed Panchangams list more, because they also use second-choice days."
+    },
+    {
+      "q": "Is there a muhurtham on a Saturday or Sunday?",
+      "a": "Yes, but in the old rule the weekend is a second choice for weddings. Many families still choose it, because guests are free. The muhurtham finder shows those days too."
+    },
+    {
+      "q": "Which months have no Telugu weddings?",
+      "a": "Ashadham, Bhadrapadam and Pushyam. Weddings also stop while the Sun is in Dhanu or Meena, and in Moudhyam."
+    },
+    {
+      "q": "Our pandit gave a date that is not in this list. Is it wrong?",
+      "a": "No. Panchangams follow different rules, and the pandit also sees both horoscopes. Go with your pandit's date."
+    },
+    {
+      "q": "Can we use these hours outside India?",
+      "a": "No, the hours change with the place. Choose your own town in the muhurtham finder."
+    }
+  ],
+  "links": [
+    [
+      "Kundali matching",
+      "/kundali/matching"
+    ],
+    [
+      "Telugu wedding rituals in simple words",
+      "/guides/wedding-rituals-explained"
+    ],
+    [
+      "Guide to vivaham",
+      "/pujas/vivaham"
+    ],
+    [
+      "Plan the wedding puja",
+      "/book?puja=vivaham"
+    ]
+  ],
+  "linksTitle": "For your wedding"
+}
