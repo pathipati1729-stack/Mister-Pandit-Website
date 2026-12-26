@@ -42,6 +42,14 @@
   .hero-title h1 { max-width: 9.6em; }
   .hero-more .btn { width: auto; }
 }
+/* A phone held sideways: the wide picture, with the words on its plain wall. */
+@media (min-width: 560px) and (max-width: 859px) and (min-aspect-ratio: 1201/1000) {
+  .hero-view { aspect-ratio: auto; height: max(290px, calc(100svh - 86px)); }
+  .hero-view img { object-position: 50% 24%; }
+  .hero-title > * { max-width: 41vw; }
+  .hero-title h1 { font-size: clamp(1.5rem, 4.1vw, 2.125rem); }
+  .lamp-switch { justify-self: start; margin-left: var(--gut); }
+}
 @media (min-width: 860px) {
   .hero { grid-template-rows: minmax(48px, 1fr) auto auto minmax(76px, 1.2fr) 18px; min-height: clamp(590px, 47vw, 880px); }
   .hero-view { position: absolute; inset: 0 0 18px; }

@@ -38,7 +38,7 @@ export function photo(ctx, subject, { sizes = "(min-width: 900px) 50vw, 100vw", 
     loading: eager ? false : "lazy", decoding: eager ? false : "async", fetchpriority: eager ? "high" : false,
   })}>`;
   return html`<div class="ph ${eager ? "top-photo" : ""} ${cls}">${upright
-    ? html`<picture><source${attrs({ media: "(max-width: 859px)", srcset: set(upright), sizes: "100vw", width: upright.w, height: upright.h, "data-flames": upright.flames })}>${image}</picture>` : image}</div>`;
+    ? html`<picture><source${attrs({ media: "(max-width: 559px), (max-width: 859px) and (max-aspect-ratio: 6/5)", srcset: set(upright), sizes: "100vw", width: upright.w, height: upright.h, "data-flames": upright.flames })}>${image}</picture>` : image}</div>`;
 }
 
 export const button = (href, label, { kind = "line", icon: ic, cls = "" } = {}) =>
